@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 3496898718162418841}
   - component: {fileID: 8999601438401302004}
   - component: {fileID: 278079194696100187}
-  - component: {fileID: 3996601040628089551}
+  - component: {fileID: 7849571206257996019}
   m_Layer: 0
   m_Name: PlayerCamera
   m_TagString: MainCamera
@@ -110,7 +110,7 @@ MonoBehaviour:
   clampToLevel: 0
   levelMin: {x: 0, y: 0}
   levelMax: {x: 32, y: 20}
---- !u!114 &3996601040628089551
+--- !u!114 &7849571206257996019
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -119,13 +119,17 @@ MonoBehaviour:
   m_GameObject: {fileID: 2915199555346089524}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6a160d838ff8b4b4693ac20007e008c7, type: 3}
+  m_Script: {fileID: 11500000, guid: c88f5cead0c0b2a4eb05b5900433f8d1, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Unity.2D.PixelPerfect::UnityEngine.U2D.PixelPerfectCamera
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.PixelPerfectCamera
+  m_ComponentVersion: 1
   m_AssetsPPU: 16
   m_RefResolutionX: 320
   m_RefResolutionY: 240
-  m_UpscaleRT: 1
+  m_CropFrame: 0
+  m_GridSnapping: 2
+  m_FilterMode: 0
+  m_UpscaleRT: 0
   m_PixelSnapping: 0
   m_CropFrameX: 0
   m_CropFrameY: 0

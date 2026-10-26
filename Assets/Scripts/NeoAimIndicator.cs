@@ -10,7 +10,8 @@ public sealed class NeoAimIndicator : MonoBehaviour
     {
         line = new GameObject("Dirección de apuntado").AddComponent<LineRenderer>();
         line.transform.SetParent(transform);
-        material = new Material(Shader.Find("Sprites/Default"));
+        // Aim feedback stays readable at night: unlit, ignores Light2D.
+        material = new Material(Shader.Find("Universal Render Pipeline/2D/Sprite-Unlit-Default") ?? Shader.Find("Sprites/Default"));
         line.sharedMaterial = material;
         line.startColor = line.endColor = new Color(1,.85f,.25f);
         line.startWidth = line.endWidth = .045f;

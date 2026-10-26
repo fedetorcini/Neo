@@ -146,8 +146,8 @@ public static class NeoRoomAuthoring
         var camera=cameraGo.GetComponent<Camera>(); camera.orthographic=true; camera.orthographicSize=7.5f; camera.backgroundColor=new Color(.2f,.4f,.3f);
         camera.allowHDR=false; camera.allowMSAA=false; camera.allowDynamicResolution=false;
         if(UnityEngine.Rendering.GraphicsSettings.currentRenderPipeline!=null) throw new InvalidOperationException("La sala usa el renderizado Built-in de Neo.");
-        var pixels=cameraGo.AddComponent<UnityEngine.U2D.PixelPerfectCamera>();
-        pixels.assetsPPU=16; pixels.refResolutionX=320; pixels.refResolutionY=240; pixels.upscaleRT=true; pixels.cropFrameX=false; pixels.cropFrameY=false;
+        var pixels=cameraGo.AddComponent<UnityEngine.Rendering.Universal.PixelPerfectCamera>();
+        pixels.assetsPPU=16; pixels.refResolutionX=320; pixels.refResolutionY=240; pixels.gridSnapping=UnityEngine.Rendering.Universal.PixelPerfectCamera.GridSnapping.UpscaleRenderTexture; pixels.cropFrame=UnityEngine.Rendering.Universal.PixelPerfectCamera.CropFrame.None;
         cameraGo.transform.position=new Vector3(12,8,-10);
         cameraGo.transform.SetParent(humanGo.transform, true);
         cameraGo.transform.localPosition=new Vector3(0,0,-10);
@@ -173,7 +173,7 @@ public static class NeoRoomAuthoring
         foreach(var actor in UnityEngine.Object.FindObjectsByType<NeoGridMotor>(FindObjectsInactive.Include,FindObjectsSortMode.None))
             actor.gameObject.SetActive(true);
         foreach(var component in UnityEngine.Object.FindObjectsByType<MonoBehaviour>(FindObjectsInactive.Include,FindObjectsSortMode.None))
-            if(component is not UnityEngine.U2D.PixelPerfectCamera) UnityEngine.Object.DestroyImmediate(component);
+            if(component is not UnityEngine.Rendering.Universal.PixelPerfectCamera) UnityEngine.Object.DestroyImmediate(component);
         foreach(var collider in UnityEngine.Object.FindObjectsByType<Collider2D>(FindObjectsInactive.Include,FindObjectsSortMode.None))
             UnityEngine.Object.DestroyImmediate(collider);
         foreach(var animator in UnityEngine.Object.FindObjectsByType<Animator>(FindObjectsSortMode.None)) animator.updateMode=AnimatorUpdateMode.UnscaledTime;

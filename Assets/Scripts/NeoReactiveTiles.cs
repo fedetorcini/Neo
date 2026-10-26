@@ -190,7 +190,7 @@ public sealed class NeoReactiveTiles : MonoBehaviour
         {
             if (rippleMaterial == null)
             {
-                var shader = Shader.Find("Sprites/Default");
+                var shader = Shader.Find("Universal Render Pipeline/2D/Sprite-Lit-Default") ?? Shader.Find("Sprites/Default");
                 if (shader == null) return null;
                 rippleMaterial = new Material(shader);
             }
