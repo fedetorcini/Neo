@@ -1,0 +1,1 @@
+65536 shared-edge pixels checked across 2048 adjacent-cell configurations; 376 sprite IDs preserved; current scene layout unchanged. Historical full-inventory audit excludes this result: legacy PondExtras.png has been removed from the project.

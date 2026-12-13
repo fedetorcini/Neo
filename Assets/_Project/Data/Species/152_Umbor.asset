@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326fda6d9b9ab3043b86439aa35638cc, type: 3}
+  m_Name: 152_Umbor
+  m_EditorClassIdentifier: Assembly-CSharp::NeoCreatureSpecies
+  number: 152
+  displayName: Umbor
+  primaryKind: 13
+  secondaryKind: 0
+  sizeClass: 1
+  canvasPixels: {x: 32, y: 32}
+  footprint: {x: 1, y: 1}
+  silhouette: Cola deshilachada en humo
+  description: Zorrito de sombra; respeta a quien no duda.
+  evolvesTo: {fileID: 0}
+  evolutionLevel: 0
+  evolutionMethod: 
+  frames:
+  - {fileID: -8961297121169125511, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: 5534115119931006011, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: 6820419266772246768, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: 5404404312967293609, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: -2056126818399535341, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: 2214915975831266703, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: 2504721575690132456, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: -8407061337963492899, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: 7968685884974358067, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: 7558009690177054221, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: -7231244574591817964, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: 2391913381427975874, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: -3563834506364685018, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: -4494695756724407618, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: 5578248643095105792, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: 1464488306792225819, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: -310164527244528289, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: 9146466518500228905, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: 287493516125475271, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: -4752325087105517887, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: 1175847587018606822, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: 6585261547554416820, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: 8832033418259860783, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: -397634848581158984, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: 8834762843913065303, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: -1030197092023417140, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: 245652938173467788, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: 5122354125178079515, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: -3980105251540573426, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  - {fileID: -3179563406837122047, guid: 5cda68dc3a9d07f46811357310516e5d, type: 3}
+  controller: {fileID: 9100000, guid: 4abee062c3a42be4f87f31ca05448b70, type: 2}
+  prefab: {fileID: 6188599250547529669, guid: 0593bbd24d4d0e94fae9e5afcc4676b7, type: 3}

@@ -1,0 +1,2 @@
+18 actual palette cells match the two complete 3x3 rocks.
+Layout conservado; 1825 sprites conservan GUID, fileID, nombre y tamaño físico.

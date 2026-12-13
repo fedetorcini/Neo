@@ -1,0 +1,111 @@
+// Execute with Unity CLI script eval_file in Play, on a fresh scene preview.
+// Requires NEO_DEMO_SAVE_PATH to point inside this project's Temp folder.
+var director = UnityEngine.Object.FindAnyObjectByType<NeoForestStoryDirector>();
+if (director.encounter.boulders.Length > 0) throw new System.Exception("Use NeoNarrowPassSmoke.cs for the landslide layout.");
+var flow = director.Flow;
+var path = System.Environment.GetEnvironmentVariable("NEO_DEMO_SAVE_PATH");
+if (string.IsNullOrEmpty(path) || !System.IO.Path.GetFullPath(path).StartsWith(System.IO.Path.GetFullPath("Temp") + System.IO.Path.DirectorySeparatorChar))
+    throw new System.Exception("Configure an isolated Temp save before this test.");
+var report = "docs/validation/forest-story/runtime-checks.txt";
+System.IO.File.WriteAllText(report, "");
+void Check(bool condition, string message)
+{
+    System.IO.File.AppendAllText(report, (condition ? "PASS " : "FAIL ") + message + "\n");
+    if (!condition) throw new System.Exception(message);
+}
+UnityEngine.UI.Button Choice(string prefix) => UnityEngine.Object.FindObjectsByType<UnityEngine.UI.Button>(UnityEngine.FindObjectsSortMode.None).First(b => b.name.StartsWith(prefix));
+System.Collections.IEnumerator Run()
+{
+    director.intro.enabled = false;
+    flow.CancelStoryPresentation();
+    director.controller.GameplayInputLocked = false;
+    var human = director.human.GetComponent<NeoGridMotor>();
+    var partner = director.loan.creature;
+    var motor = partner.GetComponent<NeoGridMotor>();
+    var actor = partner.GetComponent<Interactable>();
+    var elder = director.loan.GetComponent<NeoMedallionElder>();
+    human.Teleport(NeoGridBoard.Center(new UnityEngine.Vector2Int(65,-19)));
+    director.loan.loanLines = System.Array.Empty<string>();
+    yield return new UnityEngine.WaitForSecondsRealtime(.3f);
+    elder.Interact(director.human.GetComponent<Interactable>());
+    Check(director.Progress.creatureLoaned && director.controller.PartnerCount == 1, "Loan grants one controllable partner");
+    director.loan.Restore();
+    Check(director.controller.PartnerCount == 1, "Restore never duplicates partner");
+    director.practice.Interact(director.human.GetComponent<Interactable>());
+    Check(!director.practice.IsMoving, "Human cannot push");
+    director.controller.SelectPartnerByIndex(0);
+    motor.Teleport(NeoGridBoard.Center(director.practice.initialCell + UnityEngine.Vector2Int.left));
+    human.Teleport(NeoGridBoard.Center(director.practice.solutionCell + UnityEngine.Vector2Int.right));
+    director.practice.Interact(actor);
+    Check(!director.practice.IsMoving, "Occupied destination rejects push");
+    human.Teleport(NeoGridBoard.Center(new UnityEngine.Vector2Int(60,-19)));
+    director.practice.Interact(actor);
+    yield return new UnityEngine.WaitForSeconds(.4f);
+    Check(director.Progress.practiceSolved, "Practice push settles and persists");
+    Check(motor.Step(UnityEngine.Vector2.right), "Freed cell accepts movement");
+    yield return new UnityEngine.WaitForSeconds(.3f);
+    Check(motor.Cell == director.practice.initialCell, "Actor crosses freed cell");
+    director.controller.ReturnControlToHuman();
+    director.encounter.trappedLines = System.Array.Empty<string>();
+    director.encounter.rescuedLines = System.Array.Empty<string>();
+    var trigger = UnityEngine.Object.FindObjectsByType<NeoStoryTrigger>(UnityEngine.FindObjectsSortMode.None).First(t => t.storyEvent == NeoStoryTrigger.StoryEvent.Encounter);
+    human.Teleport(trigger.transform.position);
+    float deadline = UnityEngine.Time.unscaledTime + 15;
+    while ((!director.Progress.encounterSeen || director.encounter.Playing) && UnityEngine.Time.unscaledTime < deadline) yield return null;
+    Check(director.Progress.encounterSeen && !director.encounter.Playing && director.encounter.log.gameObject.activeSelf, "Trigger completes chase, shake and fall");
+    Check(!director.controller.GameplayInputLocked && director.controller.mainCamera.enabled, "Sequence releases camera and control");
+    director.controller.SelectPartnerByIndex(0);
+    partner.RestoreEnergy();
+    var log = director.encounter.log;
+    human.Teleport(NeoGridBoard.Center(log.initialCell + UnityEngine.Vector2Int.left * 2));
+    motor.Teleport(NeoGridBoard.Center(log.initialCell + UnityEngine.Vector2Int.left));
+    partner.GetComponent<NeoCreatureAbilities>().canPushLogs = false;
+    log.Interact(actor);
+    Check(!log.IsMoving, "Species alone cannot grant log pushing");
+    partner.GetComponent<NeoCreatureAbilities>().canPushLogs = true;
+    log.Interact(actor);
+    yield return new UnityEngine.WaitForSeconds(.4f);
+    Check(director.Progress.draconiaRescued && director.Progress.rescueDecision == NeoStoryDecision.Positive, "Rescue records positive decision");
+    Check(!log.board.Blocked(log.initialCell), "Rescue frees passage");
+    Check(director.encounter.draconia.GetComponent<PartnerAI>() == null && director.encounter.rivalCreature.GetComponent<PartnerAI>() == null, "Rival party never becomes controllable");
+    director.controller.ReturnControlToHuman();
+    human.Teleport(NeoGridBoard.Center(new UnityEngine.Vector2Int(65,-19)));
+    flow.TryCollectMedallion(); flow.AcceptMedallionQuest();
+    yield return new UnityEngine.WaitForSecondsRealtime(.3f);
+    elder.Interact(director.human.GetComponent<Interactable>());
+    Choice("Conservar").onClick.Invoke();
+    Check(!flow.MedallionProgress.Returned && director.Progress.medallionDecision == NeoStoryDecision.Pending, "Keeping for now stays pending");
+    yield return new UnityEngine.WaitForSecondsRealtime(.3f);
+    elder.returning = System.Array.Empty<string>(); elder.riverHint = System.Array.Empty<string>();
+    int rewards = 0; elder.onReward.AddListener(() => rewards++);
+    elder.Interact(director.human.GetComponent<Interactable>());
+    Choice("Devolver").onClick.Invoke();
+    Check(flow.MedallionProgress.Returned && director.Progress.medallionDecision == NeoStoryDecision.Positive && rewards == 1, "Return commits before hint, rewards once");
+    Check(!flow.TryReturnMedallion(), "Repeated return cannot grant again");
+    yield return new UnityEngine.WaitForSecondsRealtime(.3f);
+    director.CloseForest(); Choice("Seguir explorando").onClick.Invoke();
+    Check(!director.Progress.forestClosed, "Cancel exit preserves open decisions");
+    yield return new UnityEngine.WaitForSecondsRealtime(.3f);
+    director.CloseForest(); Choice("Continuar").onClick.Invoke();
+    Check(director.Progress.forestClosed && director.Progress.rescueDecision == NeoStoryDecision.Positive, "Confirmed exit closes decisions");
+    // Prepare another encounter only in this disposable preview to exercise cancellation.
+    director.Progress.forestClosed = false; director.Progress.encounterSeen = false;
+    director.Progress.draconiaRescued = false; director.Progress.rescueDecision = NeoStoryDecision.Pending;
+    director.encounter.Restore();
+    yield return new UnityEngine.WaitForSecondsRealtime(.3f);
+    director.encounter.BeginEncounter();
+    yield return new UnityEngine.WaitForSeconds(.2f);
+    director.encounter.enabled = false;
+    Check(!director.controller.GameplayInputLocked && !DemoBootstrap.IsPaused && director.controller.mainCamera.enabled, "Cancellation restores camera, UI and input");
+    director.encounter.enabled = true;
+    director.Progress.Rescue(); director.encounter.Restore();
+    typeof(DemoBootstrap).GetField("explorationPresentation",System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.NonPublic).SetValue(flow,false);
+    director.Commit();
+    Check(System.IO.File.Exists(path), "Normal save path writes isolated file");
+    object[] arguments = { null };
+    bool loaded = (bool)typeof(DemoBootstrap).GetMethod("TryReadSave",System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.NonPublic).Invoke(flow,arguments);
+    Check(loaded, "Written version 5 save reads successfully");
+    System.IO.File.AppendAllText(report,"COMPLETE\n");
+}
+director.StartCoroutine(Run());
+return "Runtime checks started; read docs/validation/forest-story/runtime-checks.txt";

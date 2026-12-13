@@ -1,0 +1,32 @@
+[
+  {
+    "name": "CasaTejas",
+    "source": "C:\\Users\\fedet\\.codex\\generated_images\\01a18490-9667-70f3-be23-48bdf862ee27\\exec-9e640af3-b32b-485e-94a0-89f9e740dca8.png",
+    "nativeSize": [
+      96,
+      128
+    ],
+    "tileSize": 32,
+    "sourceBounds": [
+      13,
+      117,
+      1074,
+      1331
+    ]
+  },
+  {
+    "name": "CabanaAnciano",
+    "source": "C:\\Users\\fedet\\.codex\\generated_images\\01a18490-9667-70f3-be23-48bdf862ee27\\exec-c2c747bd-81e7-4113-b082-a8083b38883b.png",
+    "nativeSize": [
+      160,
+      160
+    ],
+    "tileSize": 32,
+    "sourceBounds": [
+      56,
+      58,
+      1208,
+      1196
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+{
+    "creatureLoaned": true,
+    "encounterSeen": true,
+    "draconiaRescued": true,
+    "practiceSolved": true,
+    "forestClosed": true,
+    "rescueDecision": 1,
+    "medallionDecision": 1,
+    "hasCheckpoint": true,
+    "humanCell": {
+        "x": 65,
+        "y": -19
+    }
+}

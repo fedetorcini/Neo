@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326fda6d9b9ab3043b86439aa35638cc, type: 3}
+  m_Name: 148_Sauceano
+  m_EditorClassIdentifier: Assembly-CSharp::NeoCreatureSpecies
+  number: 148
+  displayName: Sauceano
+  primaryKind: 3
+  secondaryKind: 17
+  sizeClass: 5
+  canvasPixels: {x: 192, y: 192}
+  footprint: {x: 6, y: 3}
+  silhouette: Ramas de sauce como melena
+  description: "Guardi\xE1n del r\xEDo."
+  evolvesTo: {fileID: 0}
+  evolutionLevel: 0
+  evolutionMethod: 
+  frames:
+  - {fileID: -1936678396255109375, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: 1355985332, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: 37925046, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: 746910898, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: 1442173108, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: -839811293, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: 36831149, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: -1185779346, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: 2039011444, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: 41614862, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: -375085735, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: -489399173, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: -1729984245, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: -1601758597, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: 1926367785, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: 1837125903, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: 1952955439, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: 1461296360, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: 106221467, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: -1341416283, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: -324896749, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: -997088780, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: -1788075076, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: 715747233, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: 1132221630, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: -1951233617, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: 971218065, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: -210735906, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: -1439115780, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  - {fileID: -202765911, guid: 304a47bdd16535646be7b3d3e2d43a60, type: 3}
+  controller: {fileID: 9100000, guid: 497ca650ea5f9644598164292b858699, type: 2}
+  prefab: {fileID: 9162754507668381739, guid: 3fd69eb574f061f4b9be1de348ad6884, type: 3}

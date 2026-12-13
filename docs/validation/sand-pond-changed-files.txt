@@ -1,0 +1,6 @@
+Assets\Sprites\AniamtedTiles\Pallete1.png
+Assets\Sprites\AniamtedTiles\PathExtras.png
+Assets\Sprites\AniamtedTiles\PathNarrow.png
+Assets\Sprites\AniamtedTiles\Pond.asset
+Assets\Sprites\AniamtedTiles\PondExtras.png
+Assets\Sprites\AniamtedTiles\PondExtras.png.meta

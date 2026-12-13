@@ -1,0 +1,3 @@
+PASS: 13 sprite IDs preserved; 9 clips and 36 sampled keys; 6 FPS walking; existing visual prefab connected.
+PASS: preview validation did not save/change the active scene or stop the user's Play session.
+Source has twelve native poses; thirteenth compatibility slot holds front idle, including front action fallback.

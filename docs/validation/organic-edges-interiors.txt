@@ -1,0 +1,1 @@
+31543 changed border pixels; 325640 interior/background pixels verified unchanged across 423 sprites and animation frames. Existing GUID/local IDs verified by path and pond seam validations.

@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326fda6d9b9ab3043b86439aa35638cc, type: 3}
+  m_Name: 004_Pedrugo
+  m_EditorClassIdentifier: Assembly-CSharp::NeoCreatureSpecies
+  number: 4
+  displayName: Pedrugo
+  primaryKind: 6
+  secondaryKind: 7
+  sizeClass: 1
+  canvasPixels: {x: 32, y: 32}
+  footprint: {x: 1, y: 1}
+  silhouette: "Pu\xF1os de piedra"
+  description: Entrena golpeando troncos.
+  evolvesTo: {fileID: 11400000, guid: c9af4559911e7c94084be9be390b736a, type: 2}
+  evolutionLevel: 28
+  evolutionMethod: 
+  frames:
+  - {fileID: 2841247892616731099, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: -1352168690984546935, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: -2701182601035817810, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: 5408044008563013789, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: 4033915157626850217, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: 7760886176815443394, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: -7454316372769632775, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: -8734279385296187462, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: 3534471904907812776, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: 6447140234498204372, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: -7615423031262034353, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: 5743780110649972835, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: -7831877147985478105, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: -6131386002298197960, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: 2526736418981015238, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: 5605712446572436357, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: -2759093702775391149, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: 1422524456039741674, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: 4593670793705199687, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: -6006289479054382306, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: 8745048273034688858, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: 2952786700775002192, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: -5896070745120682760, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: -4387309241123380680, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: -1448467170720186646, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: 4223473715780321906, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: -7315846271873962938, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: -1015316700071700893, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: 6435502337757173964, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  - {fileID: 831415170, guid: 519d90c36c2210f4cac403c9264b89bd, type: 3}
+  controller: {fileID: 9100000, guid: f60c557242c4c39458ff2cfdef13219b, type: 2}
+  prefab: {fileID: 4186067343644206940, guid: 8d160c5e91efc6045b13b31bdf63d024, type: 3}

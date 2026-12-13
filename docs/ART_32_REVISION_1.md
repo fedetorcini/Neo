@@ -8,6 +8,10 @@ Las imágenes generadas tienen espacios desiguales entre filas y figuras. `tools
 
 Los cuatro fotogramas de caminata del explorador duran 0,25 segundos a 16 FPS. Se eliminó la clave final repetida para que el último paso no quede retenido durante un intervalo adicional. La velocidad del motor sigue siendo 5 unidades por segundo.
 
+**Revisión posterior (26 de octubre):** en las caminatas generadas las piernas se fundían en un solo pie (frente y espalda) y los brazos quedaban más pegados que en reposo, así que el cuerpo cambiaba de ancho al arrancar. Se copió la estructura de la caminata del jugador de 16 px (Red): reposo, paso, reposo, paso con la otra pierna, a 6 FPS (0,67 segundos), con el cuerpo elevado en cada paso. De frente y de espalda se rehicieron las columnas 3 a 6 de `Explorer.png` a partir de la pose de reposo: el cuerpo sube 3 y 2 píxeles, un pie queda apoyado y el otro se levanta 2. El costado conserva los cuadros generados originales, porque separar sus piernas desplazando partes cortaba la bota trasera. La constante es `NeoVisual32Reference.ExplorerWalkFps`.
+
+Pendiente: los brazos todavía no se balancean y el costado necesita piernas dibujadas a mano. Red mueve claramente el brazo opuesto al pie que avanza; eso requiere cuadros dibujados, no desplazamientos de la pose de reposo. El encargo para regenerarlos está en `docs/CAMINATA_EXPLORADOR_CODEX.md`.
+
 Granugo conserva su lienzo de 64 × 64 y su posición visual, pero la huella pasa a 2 × 1. Se actualizó también el prefab Machoke y su generador para que la corrección no se pierda al regenerarlo. El posicionamiento del dibujo ahora depende de la altura del lienzo, independientemente de las casillas ocupadas.
 
 ## Prompts finales

@@ -1,0 +1,1220 @@
+{
+  "scope": "Assets/Pallete used by Visual32BosqueDelCauce",
+  "tiles": [
+    {
+      "tile": "Assets/Pallete/EscaleraHorizontal.asset",
+      "tileGuid": "cdbce05911be09345b6ea6ad427c8870",
+      "texture": "Assets/Sprites/EscaleraHorizontalPerspectiva.png",
+      "sprite": "EscaleraHorizontalPerspectiva",
+      "spriteGuid": "22520a21ad4b7f344a46e194448c6e51",
+      "fileId": "21300000",
+      "destinationRect": [
+        0.0,
+        0.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          416,
+          64,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_1.asset",
+      "tileGuid": "16bebc7c4bc9a534fbdd0e9fabed6897",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_1",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "-893249821",
+      "destinationRect": [
+        32.0,
+        2016.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "Assets/Visual32/Art/Terrain.png",
+        "rect": [
+          0,
+          32,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_104.asset",
+      "tileGuid": "e852f3809cf7fdd4f99c8785e7b7e675",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_104",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "1172732740",
+      "destinationRect": [
+        0.0,
+        1600.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          288,
+          160,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_106.asset",
+      "tileGuid": "c94b0d15af11ecf4bb6fff3c2c468c1f",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_106",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "928594987",
+      "destinationRect": [
+        64.0,
+        1600.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          352,
+          160,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_107.asset",
+      "tileGuid": "c093539a59acca34c8c00ff7bdc950d3",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_107",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "1264473614",
+      "destinationRect": [
+        96.0,
+        1600.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          384,
+          160,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_112.asset",
+      "tileGuid": "332b99989f6274a499948fc762a6c558",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_112",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "156790008",
+      "destinationRect": [
+        0.0,
+        1568.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          416,
+          160,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_114.asset",
+      "tileGuid": "7021274a25648934bb36af2f2cb23a29",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_114",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "-1355942857",
+      "destinationRect": [
+        64.0,
+        1568.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          480,
+          160,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_115.asset",
+      "tileGuid": "7fa6033774836514a8bd05c11f6908af",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_115",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "1271587905",
+      "destinationRect": [
+        96.0,
+        1568.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          0,
+          128,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_116.asset",
+      "tileGuid": "7baa1af4e4ef9b1478443ef38ec46f84",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_116",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "-1116221562",
+      "destinationRect": [
+        128.0,
+        1568.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          32,
+          128,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_117.asset",
+      "tileGuid": "7ac1dab11ec10a94daecf223c1bd18a9",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_117",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "289792375",
+      "destinationRect": [
+        160.0,
+        1568.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          64,
+          128,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_120.asset",
+      "tileGuid": "df61c0ce6be3881488f3b27f706a08f6",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_120",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "-1204240953",
+      "destinationRect": [
+        0.0,
+        1536.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          96,
+          128,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_121.asset",
+      "tileGuid": "4163054ac177feb4a99d0cd2822d1a97",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_121",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "-402858413",
+      "destinationRect": [
+        32.0,
+        1536.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          128,
+          128,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_122.asset",
+      "tileGuid": "12a865f7856fbad4bbd510144feb9cd5",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_122",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "1402873789",
+      "destinationRect": [
+        64.0,
+        1536.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          160,
+          128,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_123.asset",
+      "tileGuid": "794607c4b8b71574592e37e9bd394e95",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_123",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "-1771660943",
+      "destinationRect": [
+        96.0,
+        1536.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          192,
+          128,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_124.asset",
+      "tileGuid": "392132fecbc411646a96a422321a39df",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_124",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "1841410462",
+      "destinationRect": [
+        128.0,
+        1536.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          224,
+          128,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_125.asset",
+      "tileGuid": "a7dcc90e4c193304ea7fe01cd71ae598",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_125",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "-1754052223",
+      "destinationRect": [
+        160.0,
+        1536.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          256,
+          128,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_136.asset",
+      "tileGuid": "ff2575469a0d4fb4e9f9dca60574bd32",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_136",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "110709987",
+      "destinationRect": [
+        0.0,
+        1472.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          288,
+          128,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_137.asset",
+      "tileGuid": "1ea956ddae8b0bf498c06733b5fa335b",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_137",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "2040698049",
+      "destinationRect": [
+        32.0,
+        1472.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          320,
+          128,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_144.asset",
+      "tileGuid": "432b6b5f962de9a499929fe9a809778c",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_144",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "-396250981",
+      "destinationRect": [
+        0.0,
+        1440.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          352,
+          128,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_145.asset",
+      "tileGuid": "8194e2aabf340674386442a58d8b030b",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_145",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "735470128",
+      "destinationRect": [
+        32.0,
+        1440.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          384,
+          128,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_2.asset",
+      "tileGuid": "00e9aea8bd0dd514bac0d6a9e843d106",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_2",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "420961594",
+      "destinationRect": [
+        64.0,
+        2016.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "Assets/Visual32/Art/Terrain.png",
+        "rect": [
+          0,
+          32,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_207.asset",
+      "tileGuid": "df1b0c2d810b24445b78f38ec317facd",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_207",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "-1331757843",
+      "destinationRect": [
+        224.0,
+        1216.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          64,
+          96,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_211.asset",
+      "tileGuid": "d03692d978e47eb4aa06274386655bcf",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_211",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "1149569397",
+      "destinationRect": [
+        96.0,
+        1184.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          128,
+          96,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_212.asset",
+      "tileGuid": "1fbd60adee3d8184ca97a8ac01905cdb",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_212",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "2139633294",
+      "destinationRect": [
+        128.0,
+        1184.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          160,
+          96,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_289.asset",
+      "tileGuid": "6f9a784873a992a4faddb421126b7fde",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_289",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "1195235279",
+      "destinationRect": [
+        32.0,
+        864.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "Assets/Visual32/Art/Terrain.png",
+        "method": "Native grass and path materials through original sprite mask",
+        "grassRect": [
+          0,
+          32,
+          32,
+          32
+        ],
+        "pathRect": [
+          32,
+          32,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_292.asset",
+      "tileGuid": "37a901454635e464facf9cc309799e1b",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_292",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "-1530283378",
+      "destinationRect": [
+        128.0,
+        864.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          352,
+          96,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_380.asset",
+      "tileGuid": "5a5ea6ca9f70ace42a407b9cb985a9e0",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_380",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "1728097776",
+      "destinationRect": [
+        128.0,
+        512.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          384,
+          96,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_470.asset",
+      "tileGuid": "7df100cbc1ba0ec45a9342c4f04087b3",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_470",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "-458384186",
+      "destinationRect": [
+        192.0,
+        160.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "Assets/Visual32/Art/Tree.png",
+        "rect": [
+          0,
+          64,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_471.asset",
+      "tileGuid": "6950bde8f2a62694e8a8587faabaaba3",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_471",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "-1997288974",
+      "destinationRect": [
+        224.0,
+        160.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "Assets/Visual32/Art/Tree.png",
+        "rect": [
+          32,
+          64,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_478.asset",
+      "tileGuid": "7ef37314f2e0c184a958f573b5d659a6",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_478",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "936527073",
+      "destinationRect": [
+        192.0,
+        128.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "Assets/Visual32/Art/Tree.png",
+        "rect": [
+          0,
+          32,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_486.asset",
+      "tileGuid": "3adc373c32d3a4c45aaae00520557a66",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_486",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "652280922",
+      "destinationRect": [
+        192.0,
+        96.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "Assets/Visual32/Art/Tree.png",
+        "rect": [
+          0,
+          0,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Pallete1_487.asset",
+      "tileGuid": "3f9a97c3b7e7e5840a7f5fef1975aac6",
+      "texture": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+      "sprite": "Pallete1_487",
+      "spriteGuid": "af684c56ac5754b469200456e5ad66a2",
+      "fileId": "2139015781",
+      "destinationRect": [
+        224.0,
+        96.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "Assets/Visual32/Art/Tree.png",
+        "rect": [
+          32,
+          0,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Tilesets/Hanging bridge_24.asset",
+      "tileGuid": "9d3be6e364293654c9b0288c13c99816",
+      "texture": "Assets/Sprites/Hanging bridge.png",
+      "sprite": "Hanging bridge_24",
+      "spriteGuid": "c6d7264b979d4fc4a825de817a86aac7",
+      "fileId": "2116216704",
+      "destinationRect": [
+        256.0,
+        64.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-bridge.png",
+        "logicalAtlasPixels": [
+          32,
+          96
+        ],
+        "rect": [
+          0,
+          64,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Tilesets/Hanging bridge_25.asset",
+      "tileGuid": "4c96b6163d3bc3d409c98baa6ceeb183",
+      "texture": "Assets/Sprites/Hanging bridge.png",
+      "sprite": "Hanging bridge_25",
+      "spriteGuid": "c6d7264b979d4fc4a825de817a86aac7",
+      "fileId": "-1260911767",
+      "destinationRect": [
+        256.0,
+        32.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-bridge.png",
+        "logicalAtlasPixels": [
+          32,
+          96
+        ],
+        "rect": [
+          0,
+          32,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Tilesets/Hanging bridge_26.asset",
+      "tileGuid": "dbb9a7017e1236e48971a8b41fd293a6",
+      "texture": "Assets/Sprites/Hanging bridge.png",
+      "sprite": "Hanging bridge_26",
+      "spriteGuid": "c6d7264b979d4fc4a825de817a86aac7",
+      "fileId": "1457830867",
+      "destinationRect": [
+        256.0,
+        0.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-bridge.png",
+        "logicalAtlasPixels": [
+          32,
+          96
+        ],
+        "rect": [
+          0,
+          0,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Tilesets/RockExtras_10.asset",
+      "tileGuid": "280dc3747c14de945b2e17ef35afa1fa",
+      "texture": "Assets/Sprites/AniamtedTiles/RockExtras.png",
+      "sprite": "RockExtras_10",
+      "spriteGuid": "5dcd7ab64223f224b95ad65bb2f3f772",
+      "fileId": "737923808",
+      "destinationRect": [
+        32.0,
+        96.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          352,
+          64,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Tilesets/RockExtras_11.asset",
+      "tileGuid": "ada47b7863fe60b428420e51f446317b",
+      "texture": "Assets/Sprites/AniamtedTiles/RockExtras.png",
+      "sprite": "RockExtras_11",
+      "spriteGuid": "5dcd7ab64223f224b95ad65bb2f3f772",
+      "fileId": "-410522740",
+      "destinationRect": [
+        64.0,
+        96.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          384,
+          64,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Tilesets/RockExtras_5.asset",
+      "tileGuid": "687c38f218dd58f46b2f46627facd2f6",
+      "texture": "Assets/Sprites/AniamtedTiles/RockExtras.png",
+      "sprite": "RockExtras_5",
+      "spriteGuid": "5dcd7ab64223f224b95ad65bb2f3f772",
+      "fileId": "420941669",
+      "destinationRect": [
+        0.0,
+        128.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          256,
+          64,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Tilesets/RockExtras_7.asset",
+      "tileGuid": "173128619342b704493c23db01e4beae",
+      "texture": "Assets/Sprites/AniamtedTiles/RockExtras.png",
+      "sprite": "RockExtras_7",
+      "spriteGuid": "5dcd7ab64223f224b95ad65bb2f3f772",
+      "fileId": "-1727155459",
+      "destinationRect": [
+        64.0,
+        128.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          288,
+          64,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Tilesets/RockExtras_9.asset",
+      "tileGuid": "c7714c71760f6374d9e7898f5b1f0525",
+      "texture": "Assets/Sprites/AniamtedTiles/RockExtras.png",
+      "sprite": "RockExtras_9",
+      "spriteGuid": "5dcd7ab64223f224b95ad65bb2f3f772",
+      "fileId": "571628959",
+      "destinationRect": [
+        0.0,
+        96.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "docs/design/environment32/generated-terrain.png",
+        "logicalAtlasPixels": [
+          512,
+          256
+        ],
+        "rect": [
+          320,
+          64,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/Tilesets/safari zzone part 1_178.asset",
+      "tileGuid": "9ce23b4bf2f1c824482a08be35d71593",
+      "texture": "Assets/Pallete/Tilesets/safari zzone part 1.png",
+      "sprite": "safari zzone part 1_178",
+      "spriteGuid": "a04c589684807e6438d9224ec89a7386",
+      "fileId": "-1460321414",
+      "destinationRect": [
+        64.0,
+        800.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "Assets/Visual32/Art/Terrain.png",
+        "rect": [
+          0,
+          32,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/treeForeground_0.asset",
+      "tileGuid": "02ab74ba708dfa447bb39a9a8afc0dbe",
+      "texture": "Assets/Sprites/AniamtedTiles/treeForeground.png",
+      "sprite": "treeForeground_0",
+      "spriteGuid": "d1440929d8742324e8f264a39a62f32a",
+      "fileId": "-1818134660",
+      "destinationRect": [
+        0.0,
+        32.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "Assets/Visual32/Art/Tree.png",
+        "rect": [
+          0,
+          64,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/treeForeground_1.asset",
+      "tileGuid": "fe9fe8fe5883c1448a4837d57cfb81d1",
+      "texture": "Assets/Sprites/AniamtedTiles/treeForeground.png",
+      "sprite": "treeForeground_1",
+      "spriteGuid": "d1440929d8742324e8f264a39a62f32a",
+      "fileId": "1501329044",
+      "destinationRect": [
+        32.0,
+        32.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "Assets/Visual32/Art/Tree.png",
+        "rect": [
+          32,
+          64,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/treeForeground_2.asset",
+      "tileGuid": "83db14254098c6e4b9accf4c16f4db8a",
+      "texture": "Assets/Sprites/AniamtedTiles/treeForeground.png",
+      "sprite": "treeForeground_2",
+      "spriteGuid": "d1440929d8742324e8f264a39a62f32a",
+      "fileId": "397647307",
+      "destinationRect": [
+        0.0,
+        0.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "Assets/Visual32/Art/Tree.png",
+        "rect": [
+          0,
+          32,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "tile": "Assets/Pallete/treeForeground_3.asset",
+      "tileGuid": "fd2b58d8ec5591c41bb85e40c2ca31f4",
+      "texture": "Assets/Sprites/AniamtedTiles/treeForeground.png",
+      "sprite": "treeForeground_3",
+      "spriteGuid": "d1440929d8742324e8f264a39a62f32a",
+      "fileId": "1289656317",
+      "destinationRect": [
+        32.0,
+        0.0,
+        32,
+        32
+      ],
+      "pixelsPerUnit": 32,
+      "art": {
+        "image": "Assets/Visual32/Art/Tree.png",
+        "rect": [
+          32,
+          32,
+          32,
+          32
+        ]
+      }
+    }
+  ]
+}

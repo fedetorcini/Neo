@@ -1,0 +1,1 @@
+4248 changed pixels, confined to the nine sand-rock cells. Layout conservado; 1825 sprites conservan GUID, fileID, nombre y tamaño físico.

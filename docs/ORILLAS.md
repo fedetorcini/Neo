@@ -30,7 +30,7 @@ Después de cambiar una plantilla: botón **Hornear plantilla** en el Inspector 
 
 ## Bosque del Cauce
 
-La playa junto a Psyduck (x 46–56, y 13–20) reemplazó 86 casillas pintadas a mano con tiles estáticos de Pallete1 por `PlayaArena` sobre arena. Colliders: 26 casillas de la banda profunda; las dos bandas de orilla se caminan. Revisado con una captura de Edit; la animación (4 frames, 3 por segundo) se ve en Play.
+La playa junto a Psyduck (x 46–56, y 13–20) reemplazó 86 casillas pintadas a mano con tiles estáticos de Pallete1 por `PlayaArena` sobre arena. Colliders sincronizados con `walkableBands = 1`: se pisa la primera banda y bloquean las dos más profundas. Revisado con una captura de Edit; la animación (4 frames, 3 por segundo) se ve en Play.
 
 ## Reacción al pisar
 

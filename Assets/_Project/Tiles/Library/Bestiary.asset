@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18b41d9b3baf9af408f1d78d9b0dd2b6, type: 3}
+  m_Name: Bestiary
+  m_EditorClassIdentifier: Assembly-CSharp::NeoCreatureBestiary
+  species:
+  - {fileID: 11400000, guid: e088e22d3bef59741bf1599e22f57b2a, type: 2}
+  - {fileID: 11400000, guid: c0a8d27d93509f6458c451ed5e8285a3, type: 2}
+  - {fileID: 11400000, guid: c90b6ce17d12052488749049e795a4a4, type: 2}
+  - {fileID: 11400000, guid: ed80f8539f315ab47baf771ed1b1ff10, type: 2}
+  - {fileID: 11400000, guid: c9af4559911e7c94084be9be390b736a, type: 2}
+  - {fileID: 11400000, guid: d25c924bfc856ea4895958eeb51b6da1, type: 2}
+  - {fileID: 11400000, guid: 2da22a69217c46643b7b931236ebd59a, type: 2}
+  - {fileID: 11400000, guid: 0d970609f1297b743b136b43f5bae56e, type: 2}
+  - {fileID: 11400000, guid: a400c5ae41a84f841866e51bacfecb6e, type: 2}
+  - {fileID: 11400000, guid: c8715a70ceca4134b8bb7672b8739eda, type: 2}
+  - {fileID: 11400000, guid: b0cf81c15700cb344b18ba325bc71b6a, type: 2}
+  - {fileID: 11400000, guid: b35c2ff7068d83a4eb0323a04a6dcf8a, type: 2}
+  - {fileID: 11400000, guid: 481c09cec577ca242b91195f08036a38, type: 2}
+  - {fileID: 11400000, guid: 6f98057e76e0bb94d97e24850a291f08, type: 2}
+  - {fileID: 11400000, guid: 30b0b5bcfbf2da648980eaf8c4951ce1, type: 2}
+  - {fileID: 11400000, guid: e3ade46f72cfdde409c01c5a4a85df69, type: 2}
+  - {fileID: 11400000, guid: 018b71f8f73e09c478277d2edb55a998, type: 2}

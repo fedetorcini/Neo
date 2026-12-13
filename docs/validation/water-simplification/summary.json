@@ -1,0 +1,23 @@
+{
+  "tilesBefore": 61,
+  "tilesAfter": 44,
+  "waterArtSpritesBefore": 1097,
+  "waterArtSpritesAfter": 971,
+  "editableCommonBasesBefore": 128,
+  "editableCommonBasesAfter": 6,
+  "forestCellsUnchanged": 10289,
+  "validatedRiverCells": 688,
+  "forestFileUnchanged": true,
+  "playmode": "PASS: 12443 frames reales; 18.00 segundos de juego; 16 frames distintos en ambas cascadas; más de 10 ciclos a 10 FPS.\nPASS: 1310720 bytes RGBA de atlas, estables durante la prueba.\nEscena aislada sin actores ni guardado del jugador.\n",
+  "baseEdit": "PASS: editar Agua.png y reimportar actualiza ambos perfiles automáticamente, sin editar otras hojas. Base original restaurada en finally.\n",
+  "retiredReferenceCheck": {
+    "retiredGuidsChecked": 35,
+    "referencesToRetiredAssets": []
+  },
+  "backup": "Backups/WaterSimplification-20261029",
+  "notes": [
+    "RiverBanks32.png retained: terrain dependency TierraHumeda.",
+    "Existing unrelated A* HTTP/update and Editor UI errors remain; no new river/compositor errors after baseline.",
+    "No Windows player build was requested or produced."
+  ]
+}

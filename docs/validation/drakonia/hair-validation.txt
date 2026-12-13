@@ -1,0 +1,4 @@
+PASS: each walking head is byte-identical to its facing idle head after a one-pixel translation.
+PASS: bottom rows 23-31 byte-identical in all thirteen poses.
+PASS: no new palette colors.
+PASS: thirteen Unity sprite IDs retained and thirty-six animation keys sampled with no empty sprites.

@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326fda6d9b9ab3043b86439aa35638cc, type: 3}
+  m_Name: 151_Albor
+  m_EditorClassIdentifier: Assembly-CSharp::NeoCreatureSpecies
+  number: 151
+  displayName: Albor
+  primaryKind: 15
+  secondaryKind: 0
+  sizeClass: 1
+  canvasPixels: {x: 32, y: 32}
+  footprint: {x: 1, y: 1}
+  silhouette: Cola como llama dorada
+  description: Zorrito de luz; se acerca a quien ayuda a otros.
+  evolvesTo: {fileID: 0}
+  evolutionLevel: 0
+  evolutionMethod: 
+  frames:
+  - {fileID: 2593881680426081797, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: 4788642445206228861, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: 8753865490446222291, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: 4444372217909226533, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: -4953365541592200787, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: 2392603851455254671, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: -6145084152455895566, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: 3063784448560989677, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: 5516018646701135565, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: 3361193085144709624, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: 67741858928527786, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: -4179291546132973295, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: -2831868370233807354, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: -2443525708286193112, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: -415059036142234941, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: 3856273285077491163, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: 7845233051750351806, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: -7086767436189704613, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: -4091659210198481652, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: -2315663409896226495, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: 3804098417029775388, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: -2523488958704536092, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: 3954185275120801991, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: 3416928498766630449, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: -8765890467584127452, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: -8787082098935845861, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: 5378377882457987768, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: -5729263633917421461, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: 6675478736008469703, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  - {fileID: -7790776743904429568, guid: 269929c7145ee534c8f0586065715adc, type: 3}
+  controller: {fileID: 9100000, guid: 03b97fc7e371df8409272061796bb622, type: 2}
+  prefab: {fileID: 2213495987704630256, guid: 72912b5b6b6dc30469c6590227c4441a, type: 3}

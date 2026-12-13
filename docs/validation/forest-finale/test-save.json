@@ -1,0 +1,44 @@
+{
+    "version": 5,
+    "scene": "Visual32BosqueDelCauce",
+    "forest": {
+        "stage": 0,
+        "checkpoint": "forest_entry",
+        "bossCheckpoint": false
+    },
+    "medallion": {
+        "accepted": true,
+        "collected": true,
+        "returned": true
+    },
+    "forestStory": {
+        "creatureLoaned": true,
+        "encounterSeen": true,
+        "draconiaRescued": true,
+        "practiceSolved": true,
+        "forestClosed": true,
+        "rescueDecision": 1,
+        "medallionDecision": 1,
+        "hasCheckpoint": true,
+        "humanCell": {
+            "x": 30,
+            "y": -9
+        },
+        "rescueBoulderCells": [
+            {
+                "x": 39,
+                "y": 1
+            },
+            {
+                "x": 40,
+                "y": 1
+            }
+        ]
+    },
+    "roomTutorialStep": 0,
+    "checkpoint": "forest_entry",
+    "tutorialComplete": false,
+    "completedPuzzles": [],
+    "pikachuCaptured": false,
+    "bossDefeated": false
+}

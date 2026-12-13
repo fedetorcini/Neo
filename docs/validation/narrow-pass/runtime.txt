@@ -1,0 +1,36 @@
+PASS Pass is open before attack
+PASS Pursuing creature visibly attacks before earthquake
+PASS Both tree fall and rock fall animate
+PASS Chase and earthquake finish
+PASS Rival party reaches narrow pass
+PASS Trees and rocks become physical blockers
+PASS Sequence restores camera and input
+PASS Human cannot move landslide rocks
+PASS Pushing requires explicit boulder ability
+PASS Occupied target prevents push
+PASS Fallen trees cannot be pushed
+PASS Creature starts cardinal push (39, -2)
+PASS Rock settles one cell north
+PASS Creature steps into vacated rock cell
+PASS Creature starts cardinal push (39, -1)
+PASS Rock settles one cell north
+PASS Creature steps into vacated rock cell
+PASS Creature starts cardinal push (39, 0)
+PASS Rock settles one cell north
+PASS One cleared rock does not finish both-rock objective
+PASS Partial rock progress recorded independently
+PASS Partial progress written to isolated save
+PARTIAL_READY
+PASS Controller interaction dispatch reaches landslide boulder
+PASS Continue does not replay chase or duplicate partner
+PASS Continue restores partial stone positions
+PASS Creature starts cardinal push (40, -1)
+PASS Rock settles one cell north
+PASS Creature steps into vacated rock cell
+PASS Creature starts cardinal push (40, 0)
+PASS Rock settles one cell north
+PASS Both stones cleared rescue rival and record light decision
+PASS Trees remain fallen after rescue
+PASS Narrow pass opens after clearing stones
+PASS Companion navigates through cleared pass
+COMPLETE

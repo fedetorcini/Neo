@@ -1,0 +1,3 @@
+var inv=UnityEngine.JsonUtility.FromJson<NeoEnvironment32Audit.Inventory>(NeoOrganizedFiles.ReadAllText(NeoEnvironment32Audit.ReportPath));var item=inv.textures.Find(t=>t.path.EndsWith("/Pallete1.png"));
+var t=new UnityEngine.Texture2D(2,2);t.LoadImage(NeoOrganizedFiles.ReadAllBytes(System.IO.Path.Combine(inv.backup,item.path)));
+var s=item.sprites.Find(s=>s.name=="Pallete1_292");var counts=new System.Collections.Generic.Dictionary<string,int>();foreach(var c in t.GetPixels((int)s.rect.x,(int)s.rect.y,16,16)){var k=UnityEngine.ColorUtility.ToHtmlStringRGBA(c);if(!counts.ContainsKey(k))counts[k]=0;counts[k]++;}UnityEngine.Object.DestroyImmediate(t);return counts;

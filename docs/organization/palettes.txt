@@ -1,0 +1,6 @@
+01 Terreno: 35 cells; GridPalette=1
+02 Rocas y escaleras: 84 cells; GridPalette=1
+03 Vegetacion: 40 cells; GridPalette=1
+04 Agua y orillas: 89 cells; GridPalette=1
+05 Objetos: 27 cells; GridPalette=1
+06 Colisiones: 3 cells; GridPalette=1

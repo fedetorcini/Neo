@@ -1,0 +1,1 @@
+16 frames; 270 píxeles de agua animada; 754 píxeles de piedra estática por tile.

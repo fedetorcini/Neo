@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326fda6d9b9ab3043b86439aa35638cc, type: 3}
+  m_Name: 032_Caudalon
+  m_EditorClassIdentifier: Assembly-CSharp::NeoCreatureSpecies
+  number: 32
+  displayName: "Caudal\xF3n"
+  primaryKind: 3
+  secondaryKind: 0
+  sizeClass: 2
+  canvasPixels: {x: 64, y: 48}
+  footprint: {x: 2, y: 1}
+  silhouette: Branquias rosadas
+  description: Ajolote grande del cauce.
+  evolvesTo: {fileID: 0}
+  evolutionLevel: 0
+  evolutionMethod: 
+  frames:
+  - {fileID: 584048778653153316, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: 1198656866, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: -1580069244, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: 358927331, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: -926703189, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: 2111286752, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: -1019359808, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: 466940704, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: -1860689660, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: 1011753239, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: -1062976274, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: 675175978, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: 1619935913, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: -858164468, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: 742892621, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: 466875312, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: -866832362, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: 1284573097, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: 594550854, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: 139380652, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: -1648024176, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: 774336711, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: -2090378497, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: -1597855670, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: -602900015, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: 478409177, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: 1470305916, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: -1325533019, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: 505589033, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  - {fileID: -1657053663, guid: 8672946ac684a164cb86509cc8d748ca, type: 3}
+  controller: {fileID: 9100000, guid: 939a7ec67e9670d4dadf93cf1bc8e2d9, type: 2}
+  prefab: {fileID: 1366660863805293613, guid: fe93f9c301687714faff8da8c28fff6d, type: 3}

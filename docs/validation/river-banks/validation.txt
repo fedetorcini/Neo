@@ -1,0 +1,6 @@
+N0: luminancia 0.339; velocidad 3.50 FPS.
+N1: luminancia 0.436; velocidad 5.50 FPS.
+N2: luminancia 0.533; velocidad 8.00 FPS.
+N3: luminancia 0.608; velocidad 10.00 FPS.
+PASS: pasto, tierra y arena detectados; franjas graduales y continuas entre celdas. 359 celdas sin sprites vacíos ni colisión visual; caché estable.
+PASS: los niveles bajos son progresivamente más oscuros; velocidad de cada tramo uniforme por nivel.

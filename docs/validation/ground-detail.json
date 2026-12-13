@@ -1,0 +1,25 @@
+{
+  "backup": "Backups/GroundDetail/20261027-202330",
+  "layout": "A7700F5295B9F31D769F0B3FB511166FC9E005355F62B106CB9B69E5EBF16073",
+  "pathPixels": 36923,
+  "sandPixels": 11894,
+  "rockPixels": 24255,
+  "files": [
+    "Assets/_Project/Art/Environment/Shared/Pallete1.png",
+    "Assets/_Project/Art/Environment/Sheets/MountainNarrow.png",
+    "Assets/_Project/Art/Environment/Sheets/MountainStairs.png",
+    "Assets/_Project/Art/Environment/Sheets/Path32Pieces.asset",
+    "Assets/_Project/Art/Environment/Sheets/PathExtras.png",
+    "Assets/_Project/Art/Environment/Sheets/PathNarrow.png",
+    "Assets/_Project/Art/Visual32/Terrain.png"
+  ],
+  "layoutUnchanged": true,
+  "alphaAndCellBordersPreserved": true,
+  "verifiedPngChangedPixels": 35061,
+  "allImportMetadataUnchanged": true,
+  "spriteReferencesAndRectsUnchanged": true,
+  "grassAndWaterPngPixelsUnchanged": true,
+  "alphaAndPngTileEdgesUnchanged": true,
+  "visualReview": true,
+  "passed": true
+}

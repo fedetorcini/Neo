@@ -1,0 +1,1 @@
+Pond frames=8; frame before=2; now=7; animation time 2.798529 -> 7.795852

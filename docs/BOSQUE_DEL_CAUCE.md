@@ -83,7 +83,7 @@ Todo lo que queda al noroeste del río se reconstruye con **Neo › Autoría ›
 | Lugar | Qué es |
 | --- | --- |
 | Sendero del Cauce | Del puente hacia el oeste y luego al norte (PathTile, 2 de ancho). |
-| Peñón | Cresta de roca (`Mountain`) de borde a río, en y 30–32 con dos lomas; solo se cruza por la escalera tallada `EscaleraMontana` (x 17–18, ver abajo). |
+| Peñón | Acantilado de borde a río en y 30–31 (`Pallete1_124` arriba, `Pallete1_145` abajo); el claro es el terreno alto. Solo se cruza por la escalera (`Pallete1_207`, x 17–18; ver abajo). |
 | Claro de los Beedrill | Óvalo con centro de arena, anillo de pasto alto y flores. Los tres Beedrill viven aquí; la Poké Ball oeste está escondida en el pasto (6, 41). |
 | Mirador del río | Ramal al noreste hasta un claro frente a la cascada. |
 | Laguna del Bosque | `LagoPasto` (ver [ORILLAS.md](ORILLAS.md)), con juncos y un claro al norte; todo su agua bloquea. |
@@ -93,19 +93,19 @@ El contorno del río ahora bloquea en todo su recorrido y en ambas orillas, salv
 
 Validación (`docs/design/orilla-oeste-validacion.txt`): desde la entrada (39, 4) se llega a pie al puente, la escalera, el claro, el mirador, la laguna, la Poké Ball y los tres Beedrill; con la escalera cerrada el claro queda inaccesible. En Play se subió la escalera caminando y los Beedrill pasean en el claro. Los lugares del este siguen alcanzables salvo (59, 18), un bolsillo entre rocas que ya estaba cerrado antes de estos cambios.
 
-### Escalera tallada en el Peñón
+### El Peñón como acantilado
 
-Antes la escalera era una baldosa gris (`Pallete1_207`) entre dos remates redondeados de `Mountain`: parecía metida entre dos piedras y no subía a ningún lado, porque el pasto de los dos lados se leía a la misma altura.
+El Peñón era una cresta de `Mountain` de tres filas, y eso no funcionaba. `Mountain` es un bloque de roca con cima propia: la cima rosada quedaba por encima del pasto del norte, así que desde el claro parecía que uno estaba debajo de la montaña. La escalera, metida entre dos remates redondeados, subía a ningún lado. Un primer intento (`EscaleraMontana`, tallada dentro de `Mountain`) no resolvía eso de fondo.
 
-Ahora es `EscaleraMontana` (`Assets/Sprites/AniamtedTiles/`), un RuleTile que elige su pieza según dónde está dentro de la escalera. Los escalones suben solo por la **cara** de la roca (la fila de abajo). Arriba sigue un sendero tallado en la cima, que llega al claro a la misma altura: así se entiende que el claro está más alto que el sendero del sur. Las mejillas del corte usan la misma textura de la roca.
+Ahora es un **acantilado**, igual que las repisas armadas a mano en el resto del mapa: dos filas de pared (`Pallete1_124` arriba y `Pallete1_145` abajo) y el pasto del claro llega directo a su borde superior. Así se lee que el claro es el terreno alto. La escalera `Pallete1_207` ocupa toda la pared en x 17–18. Las lomas y la fila y 32 pasaron a ser pasto de la meseta.
 
-`Mountain` y `PathTile` ahora son `NeoFriendRuleTile`: un RuleTile con una lista `friends` de tiles que cuentan como propios en las reglas This / Not This. Por eso la roca sigue de corrido hasta la escalera en vez de cerrarse en remates, y el sendero llega a los escalones sin cortarse. Sirve para cualquier ancho (1, 2, 3 o más columnas) y alto de cresta.
+`PathTile` es `NeoFriendRuleTile` (un RuleTile con una lista `friends` de tiles que cuentan como propios en sus reglas) y tiene a `Pallete1_207` como amigo: el sendero llega derecho a los escalones en vez de cerrarse en punta. Esto vale para todas las escaleras del mapa.
 
-- Para pintar otra escalera: pintar `EscaleraMontana` atravesando una cresta de `Mountain`, de arriba a abajo. Dejar libres esas casillas en `Colliders`.
-- Para retocar el dibujo: `python tools/generate_mountain_stairs.py` regenera `MountainStairs.png`, que también se puede editar en Aseprite. Después, **Neo › Tiles › Crear escalera de montaña** reimporta las piezas y rearma las reglas sin perder las referencias.
-- Las escaleras de los otros acantilados del mapa (repisas armadas a mano con `Pallete1_124/145`) siguen con `Pallete1_207`.
+Lo aplicó la receta de la orilla oeste (`NeoWestBankAuthoring`, ya actualizada) sobre la escena. Colisiones: la pared bloquea en `Colliders` y la escalera queda libre (son las únicas 4 casillas libres de la pared). Medido en Edit: desde el sendero sur se llega al claro (12, 38); con la escalera cerrada, no. No se probó en Play. Copia previa: `Assets/Scenes/Reference/AntesDelAcantiladoPenon_20261025.unity`.
 
-![Escalera tallada](design/evidencias/penon-escalera-tallada.png)
+`EscaleraMontana` sigue en el proyecto porque la usa la receta del Salto Partido (orilla este, ver abajo), pero tiene el mismo problema que tenía el Peñón. En la escena, esas 4 casillas (x 26–27, y 10–11) quedaron con `Pallete1_207`.
+
+![Peñón como acantilado](design/evidencias/penon-acantilado.png)
 
 ## Ríos con niveles
 

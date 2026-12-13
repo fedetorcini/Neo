@@ -1,0 +1,1 @@
+PASS: 13 sprites, nine animation clips, 36 sampled keys, visual prefab. Current scene not saved or modified.

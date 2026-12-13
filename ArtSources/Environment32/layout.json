@@ -1,0 +1,2757 @@
+{
+  "groups": [
+    {
+      "name": "terrain",
+      "source": "",
+      "generated": "docs/design/environment32/generated-terrain.png",
+      "columns": 16,
+      "rows": 8,
+      "slots": [
+        {
+          "sprite": {
+            "name": "safari zzone part 1_178",
+            "guid": "a04c589684807e6438d9224ec89a7386",
+            "path": "Assets/Pallete/Tilesets/safari zzone part 1.png",
+            "fileId": -1460321414,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 32.0,
+              "y": 400.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 0,
+          "row": 0
+        },
+        {
+          "sprite": {
+            "name": "MountainNarrow_0",
+            "guid": "d25a61376d22233438c7f959f075497c",
+            "path": "Assets/Sprites/AniamtedTiles/MountainNarrow.png",
+            "fileId": 1393174638,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 0.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 1,
+          "row": 0
+        },
+        {
+          "sprite": {
+            "name": "MountainNarrow_1",
+            "guid": "d25a61376d22233438c7f959f075497c",
+            "path": "Assets/Sprites/AniamtedTiles/MountainNarrow.png",
+            "fileId": -826208314,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 16.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 2,
+          "row": 0
+        },
+        {
+          "sprite": {
+            "name": "MountainNarrow_2",
+            "guid": "d25a61376d22233438c7f959f075497c",
+            "path": "Assets/Sprites/AniamtedTiles/MountainNarrow.png",
+            "fileId": 1770837977,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 32.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 3,
+          "row": 0
+        },
+        {
+          "sprite": {
+            "name": "MountainNarrow_3",
+            "guid": "d25a61376d22233438c7f959f075497c",
+            "path": "Assets/Sprites/AniamtedTiles/MountainNarrow.png",
+            "fileId": -414088391,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 48.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 4,
+          "row": 0
+        },
+        {
+          "sprite": {
+            "name": "MountainNarrow_4",
+            "guid": "d25a61376d22233438c7f959f075497c",
+            "path": "Assets/Sprites/AniamtedTiles/MountainNarrow.png",
+            "fileId": 703296098,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 64.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 5,
+          "row": 0
+        },
+        {
+          "sprite": {
+            "name": "MountainNarrow_5",
+            "guid": "d25a61376d22233438c7f959f075497c",
+            "path": "Assets/Sprites/AniamtedTiles/MountainNarrow.png",
+            "fileId": -167788555,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 80.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 6,
+          "row": 0
+        },
+        {
+          "sprite": {
+            "name": "MountainNarrow_6",
+            "guid": "d25a61376d22233438c7f959f075497c",
+            "path": "Assets/Sprites/AniamtedTiles/MountainNarrow.png",
+            "fileId": -1959018749,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 96.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 7,
+          "row": 0
+        },
+        {
+          "sprite": {
+            "name": "MountainNarrow_7",
+            "guid": "d25a61376d22233438c7f959f075497c",
+            "path": "Assets/Sprites/AniamtedTiles/MountainNarrow.png",
+            "fileId": 514303227,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 112.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 8,
+          "row": 0
+        },
+        {
+          "sprite": {
+            "name": "MountainNarrow_8",
+            "guid": "d25a61376d22233438c7f959f075497c",
+            "path": "Assets/Sprites/AniamtedTiles/MountainNarrow.png",
+            "fileId": -1301280384,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 128.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 9,
+          "row": 0
+        },
+        {
+          "sprite": {
+            "name": "MountainNarrow_9",
+            "guid": "d25a61376d22233438c7f959f075497c",
+            "path": "Assets/Sprites/AniamtedTiles/MountainNarrow.png",
+            "fileId": -797648805,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 144.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 10,
+          "row": 0
+        },
+        {
+          "sprite": {
+            "name": "MountainNarrow_10",
+            "guid": "d25a61376d22233438c7f959f075497c",
+            "path": "Assets/Sprites/AniamtedTiles/MountainNarrow.png",
+            "fileId": 1247377062,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 160.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 11,
+          "row": 0
+        },
+        {
+          "sprite": {
+            "name": "MountainNarrow_11",
+            "guid": "d25a61376d22233438c7f959f075497c",
+            "path": "Assets/Sprites/AniamtedTiles/MountainNarrow.png",
+            "fileId": 626020209,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 176.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 12,
+          "row": 0
+        },
+        {
+          "sprite": {
+            "name": "MountainNarrow_12",
+            "guid": "d25a61376d22233438c7f959f075497c",
+            "path": "Assets/Sprites/AniamtedTiles/MountainNarrow.png",
+            "fileId": 2037794518,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 192.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 13,
+          "row": 0
+        },
+        {
+          "sprite": {
+            "name": "MountainNarrow_13",
+            "guid": "d25a61376d22233438c7f959f075497c",
+            "path": "Assets/Sprites/AniamtedTiles/MountainNarrow.png",
+            "fileId": 1712787569,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 208.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 14,
+          "row": 0
+        },
+        {
+          "sprite": {
+            "name": "MountainNarrow_14",
+            "guid": "d25a61376d22233438c7f959f075497c",
+            "path": "Assets/Sprites/AniamtedTiles/MountainNarrow.png",
+            "fileId": -1042441569,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 224.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 15,
+          "row": 0
+        },
+        {
+          "sprite": {
+            "name": "MountainNarrow_15",
+            "guid": "d25a61376d22233438c7f959f075497c",
+            "path": "Assets/Sprites/AniamtedTiles/MountainNarrow.png",
+            "fileId": -1416844145,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 240.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 0,
+          "row": 1
+        },
+        {
+          "sprite": {
+            "name": "MountainNarrow_16",
+            "guid": "d25a61376d22233438c7f959f075497c",
+            "path": "Assets/Sprites/AniamtedTiles/MountainNarrow.png",
+            "fileId": 1432483217,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 256.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 1,
+          "row": 1
+        },
+        {
+          "sprite": {
+            "name": "MountainNarrow_17",
+            "guid": "d25a61376d22233438c7f959f075497c",
+            "path": "Assets/Sprites/AniamtedTiles/MountainNarrow.png",
+            "fileId": -313293475,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 272.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 2,
+          "row": 1
+        },
+        {
+          "sprite": {
+            "name": "MountainNarrow_18",
+            "guid": "d25a61376d22233438c7f959f075497c",
+            "path": "Assets/Sprites/AniamtedTiles/MountainNarrow.png",
+            "fileId": 1851213039,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 288.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 3,
+          "row": 1
+        },
+        {
+          "sprite": {
+            "name": "MountainNarrow_19",
+            "guid": "d25a61376d22233438c7f959f075497c",
+            "path": "Assets/Sprites/AniamtedTiles/MountainNarrow.png",
+            "fileId": -1479339544,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 304.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 4,
+          "row": 1
+        },
+        {
+          "sprite": {
+            "name": "MountainNarrow_20",
+            "guid": "d25a61376d22233438c7f959f075497c",
+            "path": "Assets/Sprites/AniamtedTiles/MountainNarrow.png",
+            "fileId": -1853668117,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 320.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 5,
+          "row": 1
+        },
+        {
+          "sprite": {
+            "name": "MountainNarrow_21",
+            "guid": "d25a61376d22233438c7f959f075497c",
+            "path": "Assets/Sprites/AniamtedTiles/MountainNarrow.png",
+            "fileId": 433622095,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 336.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 6,
+          "row": 1
+        },
+        {
+          "sprite": {
+            "name": "MountainStairs_0",
+            "guid": "319e10610d752164ca5c26f843608ccc",
+            "path": "Assets/Sprites/AniamtedTiles/MountainStairs.png",
+            "fileId": 8004733220610095503,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 0.0,
+              "y": 48.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 7,
+          "row": 1
+        },
+        {
+          "sprite": {
+            "name": "MountainStairs_1",
+            "guid": "319e10610d752164ca5c26f843608ccc",
+            "path": "Assets/Sprites/AniamtedTiles/MountainStairs.png",
+            "fileId": -1333279208,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 16.0,
+              "y": 48.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 8,
+          "row": 1
+        },
+        {
+          "sprite": {
+            "name": "MountainStairs_2",
+            "guid": "319e10610d752164ca5c26f843608ccc",
+            "path": "Assets/Sprites/AniamtedTiles/MountainStairs.png",
+            "fileId": -1642978194,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 32.0,
+              "y": 48.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 9,
+          "row": 1
+        },
+        {
+          "sprite": {
+            "name": "MountainStairs_3",
+            "guid": "319e10610d752164ca5c26f843608ccc",
+            "path": "Assets/Sprites/AniamtedTiles/MountainStairs.png",
+            "fileId": 393420410,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 48.0,
+              "y": 48.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 10,
+          "row": 1
+        },
+        {
+          "sprite": {
+            "name": "MountainStairs_4",
+            "guid": "319e10610d752164ca5c26f843608ccc",
+            "path": "Assets/Sprites/AniamtedTiles/MountainStairs.png",
+            "fileId": -1665400887,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 0.0,
+              "y": 32.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 11,
+          "row": 1
+        },
+        {
+          "sprite": {
+            "name": "MountainStairs_5",
+            "guid": "319e10610d752164ca5c26f843608ccc",
+            "path": "Assets/Sprites/AniamtedTiles/MountainStairs.png",
+            "fileId": -1597588976,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 16.0,
+              "y": 32.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 12,
+          "row": 1
+        },
+        {
+          "sprite": {
+            "name": "MountainStairs_6",
+            "guid": "319e10610d752164ca5c26f843608ccc",
+            "path": "Assets/Sprites/AniamtedTiles/MountainStairs.png",
+            "fileId": 1779857970,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 32.0,
+              "y": 32.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 13,
+          "row": 1
+        },
+        {
+          "sprite": {
+            "name": "MountainStairs_7",
+            "guid": "319e10610d752164ca5c26f843608ccc",
+            "path": "Assets/Sprites/AniamtedTiles/MountainStairs.png",
+            "fileId": 300054904,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 48.0,
+              "y": 32.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 14,
+          "row": 1
+        },
+        {
+          "sprite": {
+            "name": "MountainStairs_8",
+            "guid": "319e10610d752164ca5c26f843608ccc",
+            "path": "Assets/Sprites/AniamtedTiles/MountainStairs.png",
+            "fileId": 460261476,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 0.0,
+              "y": 16.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 15,
+          "row": 1
+        },
+        {
+          "sprite": {
+            "name": "MountainStairs_9",
+            "guid": "319e10610d752164ca5c26f843608ccc",
+            "path": "Assets/Sprites/AniamtedTiles/MountainStairs.png",
+            "fileId": -1527340229,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 16.0,
+              "y": 16.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 0,
+          "row": 2
+        },
+        {
+          "sprite": {
+            "name": "MountainStairs_10",
+            "guid": "319e10610d752164ca5c26f843608ccc",
+            "path": "Assets/Sprites/AniamtedTiles/MountainStairs.png",
+            "fileId": 1203659978,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 32.0,
+              "y": 16.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 1,
+          "row": 2
+        },
+        {
+          "sprite": {
+            "name": "MountainStairs_11",
+            "guid": "319e10610d752164ca5c26f843608ccc",
+            "path": "Assets/Sprites/AniamtedTiles/MountainStairs.png",
+            "fileId": 1924598619,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 48.0,
+              "y": 16.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 2,
+          "row": 2
+        },
+        {
+          "sprite": {
+            "name": "MountainStairs_12",
+            "guid": "319e10610d752164ca5c26f843608ccc",
+            "path": "Assets/Sprites/AniamtedTiles/MountainStairs.png",
+            "fileId": -1605458034,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 0.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 3,
+          "row": 2
+        },
+        {
+          "sprite": {
+            "name": "MountainStairs_13",
+            "guid": "319e10610d752164ca5c26f843608ccc",
+            "path": "Assets/Sprites/AniamtedTiles/MountainStairs.png",
+            "fileId": -2094174264,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 16.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 4,
+          "row": 2
+        },
+        {
+          "sprite": {
+            "name": "MountainStairs_14",
+            "guid": "319e10610d752164ca5c26f843608ccc",
+            "path": "Assets/Sprites/AniamtedTiles/MountainStairs.png",
+            "fileId": -639186483,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 32.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 5,
+          "row": 2
+        },
+        {
+          "sprite": {
+            "name": "MountainStairs_15",
+            "guid": "319e10610d752164ca5c26f843608ccc",
+            "path": "Assets/Sprites/AniamtedTiles/MountainStairs.png",
+            "fileId": -1562653632,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 48.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 6,
+          "row": 2
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_1",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": -893249821,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 16.0,
+              "y": 1008.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 7,
+          "row": 2
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_2",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": 420961594,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 32.0,
+              "y": 1008.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 8,
+          "row": 2
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_104",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": 1172732740,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 0.0,
+              "y": 800.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 9,
+          "row": 2
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_105",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": 488156148,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 16.0,
+              "y": 800.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 10,
+          "row": 2
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_106",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": 928594987,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 32.0,
+              "y": 800.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 11,
+          "row": 2
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_107",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": 1264473614,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 48.0,
+              "y": 800.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 12,
+          "row": 2
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_112",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": 156790008,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 0.0,
+              "y": 784.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 13,
+          "row": 2
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_113",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": 644939427,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 16.0,
+              "y": 784.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 14,
+          "row": 2
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_114",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": -1355942857,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 32.0,
+              "y": 784.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 15,
+          "row": 2
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_115",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": 1271587905,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 48.0,
+              "y": 784.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 0,
+          "row": 3
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_116",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": -1116221562,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 64.0,
+              "y": 784.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 1,
+          "row": 3
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_117",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": 289792375,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 80.0,
+              "y": 784.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 2,
+          "row": 3
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_120",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": -1204240953,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 0.0,
+              "y": 768.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 3,
+          "row": 3
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_121",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": -402858413,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 16.0,
+              "y": 768.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 4,
+          "row": 3
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_122",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": 1402873789,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 32.0,
+              "y": 768.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 5,
+          "row": 3
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_123",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": -1771660943,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 48.0,
+              "y": 768.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 6,
+          "row": 3
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_124",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": 1841410462,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 64.0,
+              "y": 768.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 7,
+          "row": 3
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_125",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": -1754052223,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 80.0,
+              "y": 768.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 8,
+          "row": 3
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_136",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": 110709987,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 0.0,
+              "y": 736.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 9,
+          "row": 3
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_137",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": 2040698049,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 16.0,
+              "y": 736.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 10,
+          "row": 3
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_144",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": -396250981,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 0.0,
+              "y": 720.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 11,
+          "row": 3
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_145",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": 735470128,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 16.0,
+              "y": 720.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 12,
+          "row": 3
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_190",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": 1046779708,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 96.0,
+              "y": 640.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 13,
+          "row": 3
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_191",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": -175191226,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 112.0,
+              "y": 640.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 14,
+          "row": 3
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_200",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": -1424594121,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 0.0,
+              "y": 608.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 15,
+          "row": 3
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_201",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": 483025740,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 16.0,
+              "y": 608.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 0,
+          "row": 4
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_202",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": 677665601,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 32.0,
+              "y": 608.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 1,
+          "row": 4
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_207",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": -1331757843,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 112.0,
+              "y": 608.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 2,
+          "row": 4
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_209",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": -1324775489,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 16.0,
+              "y": 592.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 3,
+          "row": 4
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_211",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": 1149569397,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 48.0,
+              "y": 592.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 4,
+          "row": 4
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_212",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": 2139633294,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 64.0,
+              "y": 592.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 5,
+          "row": 4
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_216",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": -2030288972,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 0.0,
+              "y": 576.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 6,
+          "row": 4
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_224",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": -47196154,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 0.0,
+              "y": 560.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 7,
+          "row": 4
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_280",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": -1276130981,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 0.0,
+              "y": 448.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 8,
+          "row": 4
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_288",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": 66181822,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 0.0,
+              "y": 432.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 9,
+          "row": 4
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_289",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": 1195235279,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 16.0,
+              "y": 432.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 10,
+          "row": 4
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_292",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": -1530283378,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 64.0,
+              "y": 432.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 11,
+          "row": 4
+        },
+        {
+          "sprite": {
+            "name": "Pallete1_380",
+            "guid": "af684c56ac5754b469200456e5ad66a2",
+            "path": "Assets/Sprites/AniamtedTiles/Pallete1.png",
+            "fileId": 1728097776,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 64.0,
+              "y": 256.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 12,
+          "row": 4
+        },
+        {
+          "sprite": {
+            "name": "PathExtras_0",
+            "guid": "c0965227a6d429d4ba99988daf35a332",
+            "path": "Assets/Sprites/AniamtedTiles/PathExtras.png",
+            "fileId": 189045966,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 0.0,
+              "y": 16.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 13,
+          "row": 4
+        },
+        {
+          "sprite": {
+            "name": "PathNarrow_0",
+            "guid": "01bfe4103584fdc4fbd33f76a73b2fad",
+            "path": "Assets/Sprites/AniamtedTiles/PathNarrow.png",
+            "fileId": 213070102,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 0.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 14,
+          "row": 4
+        },
+        {
+          "sprite": {
+            "name": "PathNarrow_1",
+            "guid": "01bfe4103584fdc4fbd33f76a73b2fad",
+            "path": "Assets/Sprites/AniamtedTiles/PathNarrow.png",
+            "fileId": 626020209,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 16.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 15,
+          "row": 4
+        },
+        {
+          "sprite": {
+            "name": "PathNarrow_2",
+            "guid": "01bfe4103584fdc4fbd33f76a73b2fad",
+            "path": "Assets/Sprites/AniamtedTiles/PathNarrow.png",
+            "fileId": 2037794518,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 32.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 0,
+          "row": 5
+        },
+        {
+          "sprite": {
+            "name": "PathNarrow_3",
+            "guid": "01bfe4103584fdc4fbd33f76a73b2fad",
+            "path": "Assets/Sprites/AniamtedTiles/PathNarrow.png",
+            "fileId": 1712787569,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 48.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 1,
+          "row": 5
+        },
+        {
+          "sprite": {
+            "name": "PathNarrow_4",
+            "guid": "01bfe4103584fdc4fbd33f76a73b2fad",
+            "path": "Assets/Sprites/AniamtedTiles/PathNarrow.png",
+            "fileId": -1042441569,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 64.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 2,
+          "row": 5
+        },
+        {
+          "sprite": {
+            "name": "PathNarrow_5",
+            "guid": "01bfe4103584fdc4fbd33f76a73b2fad",
+            "path": "Assets/Sprites/AniamtedTiles/PathNarrow.png",
+            "fileId": -1416844145,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 80.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 3,
+          "row": 5
+        },
+        {
+          "sprite": {
+            "name": "PathNarrow_6",
+            "guid": "01bfe4103584fdc4fbd33f76a73b2fad",
+            "path": "Assets/Sprites/AniamtedTiles/PathNarrow.png",
+            "fileId": 1432483217,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 96.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 4,
+          "row": 5
+        },
+        {
+          "sprite": {
+            "name": "PondExtras_0",
+            "guid": "0734037d05fe8b145a7a1f4ef53a22fa",
+            "path": "Assets/Sprites/AniamtedTiles/PondExtras.png",
+            "fileId": 63687613,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 0.0,
+              "y": 16.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 5,
+          "row": 5
+        },
+        {
+          "sprite": {
+            "name": "PondExtras_1",
+            "guid": "0734037d05fe8b145a7a1f4ef53a22fa",
+            "path": "Assets/Sprites/AniamtedTiles/PondExtras.png",
+            "fileId": 601208142,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 16.0,
+              "y": 16.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 6,
+          "row": 5
+        },
+        {
+          "sprite": {
+            "name": "PondExtras_2",
+            "guid": "0734037d05fe8b145a7a1f4ef53a22fa",
+            "path": "Assets/Sprites/AniamtedTiles/PondExtras.png",
+            "fileId": -146649647,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 32.0,
+              "y": 16.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 7,
+          "row": 5
+        },
+        {
+          "sprite": {
+            "name": "RockExtras_5",
+            "guid": "5dcd7ab64223f224b95ad65bb2f3f772",
+            "path": "Assets/Sprites/AniamtedTiles/RockExtras.png",
+            "fileId": 420941669,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 0.0,
+              "y": 64.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 8,
+          "row": 5
+        },
+        {
+          "sprite": {
+            "name": "RockExtras_7",
+            "guid": "5dcd7ab64223f224b95ad65bb2f3f772",
+            "path": "Assets/Sprites/AniamtedTiles/RockExtras.png",
+            "fileId": -1727155459,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 32.0,
+              "y": 64.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 9,
+          "row": 5
+        },
+        {
+          "sprite": {
+            "name": "RockExtras_9",
+            "guid": "5dcd7ab64223f224b95ad65bb2f3f772",
+            "path": "Assets/Sprites/AniamtedTiles/RockExtras.png",
+            "fileId": 571628959,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 0.0,
+              "y": 48.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 10,
+          "row": 5
+        },
+        {
+          "sprite": {
+            "name": "RockExtras_10",
+            "guid": "5dcd7ab64223f224b95ad65bb2f3f772",
+            "path": "Assets/Sprites/AniamtedTiles/RockExtras.png",
+            "fileId": 737923808,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 16.0,
+              "y": 48.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 11,
+          "row": 5
+        },
+        {
+          "sprite": {
+            "name": "RockExtras_11",
+            "guid": "5dcd7ab64223f224b95ad65bb2f3f772",
+            "path": "Assets/Sprites/AniamtedTiles/RockExtras.png",
+            "fileId": -410522740,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 32.0,
+              "y": 48.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 12,
+          "row": 5
+        },
+        {
+          "sprite": {
+            "name": "EscaleraHorizontalPerspectiva",
+            "guid": "22520a21ad4b7f344a46e194448c6e51",
+            "path": "Assets/Sprites/EscaleraHorizontalPerspectiva.png",
+            "fileId": 21300000,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 0.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 13,
+          "row": 5
+        },
+        {
+          "sprite": {
+            "name": "Hanging bridge_24",
+            "guid": "c6d7264b979d4fc4a825de817a86aac7",
+            "path": "Assets/Sprites/Hanging bridge.png",
+            "fileId": 2116216704,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 128.0,
+              "y": 32.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 14,
+          "row": 5
+        },
+        {
+          "sprite": {
+            "name": "Hanging bridge_25",
+            "guid": "c6d7264b979d4fc4a825de817a86aac7",
+            "path": "Assets/Sprites/Hanging bridge.png",
+            "fileId": -1260911767,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 128.0,
+              "y": 16.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 15,
+          "row": 5
+        },
+        {
+          "sprite": {
+            "name": "Hanging bridge_26",
+            "guid": "c6d7264b979d4fc4a825de817a86aac7",
+            "path": "Assets/Sprites/Hanging bridge.png",
+            "fileId": 1457830867,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 128.0,
+              "y": 0.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 0,
+          "row": 6
+        },
+        {
+          "sprite": {
+            "name": "tallgrass_0",
+            "guid": "261f0ea29333622408c05d958c414476",
+            "path": "Assets/Sprites/tallgrass.png",
+            "fileId": 1356061746,
+            "rect": {
+              "serializedVersion": "2",
+              "x": 0.0,
+              "y": 16.0,
+              "width": 16.0,
+              "height": 16.0
+            },
+            "pivot": {
+              "x": 8.0,
+              "y": 8.0
+            },
+            "border": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "ppu": 16.0
+          },
+          "column": 1,
+          "row": 6
+        }
+      ]
+    }
+  ]
+}

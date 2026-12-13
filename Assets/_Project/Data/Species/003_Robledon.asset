@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326fda6d9b9ab3043b86439aa35638cc, type: 3}
+  m_Name: 003_Robledon
+  m_EditorClassIdentifier: Assembly-CSharp::NeoCreatureSpecies
+  number: 3
+  displayName: "Robled\xF3n"
+  primaryKind: 2
+  secondaryKind: 8
+  sizeClass: 3
+  canvasPixels: {x: 96, y: 96}
+  footprint: {x: 3, y: 1}
+  silhouette: "Copa de \xE1rbol en el lomo"
+  description: "Guardi\xE1n lento que da sombra al bosque."
+  evolvesTo: {fileID: 0}
+  evolutionLevel: 0
+  evolutionMethod: 
+  frames:
+  - {fileID: -4145430004951933953, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: 992356053, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: -1688509829, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: 1163915947, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: -456387607, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: 1003321229, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: 694330445, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: 1920586846, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: 1301429037, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: -969270320, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: -1758307527, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: -1397298853, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: -1197470708, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: 1102490450, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: -1666377299, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: -1758888015, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: -2138857803, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: 697371410, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: -279935869, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: 2007250570, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: 718653255, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: 1970554518, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: 1215147450, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: -220425005, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: -462150761, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: -692654858, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: -1193200778, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: -270712313, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: -59767706, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  - {fileID: 1273268880, guid: 797937f73ceb18349898ff812973b12b, type: 3}
+  controller: {fileID: 9100000, guid: 645dbe1e927a4584c8baaa00ebe094ba, type: 2}
+  prefab: {fileID: 886184183750317810, guid: 8af2e1abae618564ab5dfb6ade3f09ab, type: 3}

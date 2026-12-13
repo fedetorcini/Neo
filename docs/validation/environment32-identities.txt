@@ -1,0 +1,1 @@
+Layout conservado; 1825 sprites conservan GUID, fileID, nombre y tamaño físico. Pivotes y bordes físicos comprobados: 1825

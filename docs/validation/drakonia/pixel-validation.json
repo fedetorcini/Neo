@@ -1,0 +1,135 @@
+{
+  "source": "ArtSources\\Characters\\Templates\\HGSS-Trainers-Overworld.png",
+  "source_sha256": "572dd56015202905e69f94132dce8299d82c6ce8a576335bbccc4d34da45bba4",
+  "source_block": [
+    864,
+    768,
+    96,
+    128
+  ],
+  "source_pose_map": [
+    8,
+    5,
+    11,
+    2,
+    0,
+    10,
+    6,
+    3,
+    9,
+    4,
+    1,
+    7,
+    5
+  ],
+  "cell_size": [
+    32,
+    32
+  ],
+  "sheet_size": [
+    416,
+    32
+  ],
+  "native_pixel_size": true,
+  "resampling": "none",
+  "integer_alignment": {
+    "front_back": [
+      5,
+      -3
+    ],
+    "left": [
+      3,
+      -3
+    ],
+    "right": [
+      5,
+      -3
+    ]
+  },
+  "alpha_and_silhouettes_preserved": true,
+  "head_pixels_preserved_after_palette_edit": true,
+  "frames": 13,
+  "costume_edits": "wrap collar, covered sleeves, silver obi and back knot; alpha unchanged",
+  "unique_source_poses": 12,
+  "action_front": "front idle; source has no separate expression",
+  "bounds": [
+    [
+      6,
+      2,
+      24,
+      28
+    ],
+    [
+      7,
+      3,
+      24,
+      27
+    ],
+    [
+      7,
+      2,
+      25,
+      28
+    ],
+    [
+      6,
+      2,
+      23,
+      28
+    ],
+    [
+      7,
+      3,
+      24,
+      27
+    ],
+    [
+      8,
+      2,
+      25,
+      28
+    ],
+    [
+      7,
+      3,
+      23,
+      27
+    ],
+    [
+      7,
+      2,
+      24,
+      27
+    ],
+    [
+      7,
+      2,
+      24,
+      27
+    ],
+    [
+      6,
+      2,
+      23,
+      27
+    ],
+    [
+      7,
+      3,
+      23,
+      27
+    ],
+    [
+      6,
+      2,
+      23,
+      27
+    ],
+    [
+      7,
+      3,
+      24,
+      27
+    ]
+  ]
+}

@@ -1,0 +1,45 @@
+Palette grid remains 1 x 1
+GridPalette subasset preserved
+Palette contains 45 original entries + 37 house pieces
+CasaTejas native size exact
+CasaTejas pixel art import settings
+CasaTejas tile row=0 col=0 correct sprite, scale, transform, no physics
+CasaTejas tile row=0 col=1 correct sprite, scale, transform, no physics
+CasaTejas tile row=0 col=2 correct sprite, scale, transform, no physics
+CasaTejas tile row=1 col=0 correct sprite, scale, transform, no physics
+CasaTejas tile row=1 col=1 correct sprite, scale, transform, no physics
+CasaTejas tile row=1 col=2 correct sprite, scale, transform, no physics
+CasaTejas tile row=2 col=0 correct sprite, scale, transform, no physics
+CasaTejas tile row=2 col=1 correct sprite, scale, transform, no physics
+CasaTejas tile row=2 col=2 correct sprite, scale, transform, no physics
+CasaTejas tile row=3 col=0 correct sprite, scale, transform, no physics
+CasaTejas tile row=3 col=1 correct sprite, scale, transform, no physics
+CasaTejas tile row=3 col=2 correct sprite, scale, transform, no physics
+CabanaAnciano native size exact
+CabanaAnciano pixel art import settings
+CabanaAnciano tile row=0 col=0 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=0 col=1 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=0 col=2 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=0 col=3 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=0 col=4 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=1 col=0 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=1 col=1 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=1 col=2 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=1 col=3 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=1 col=4 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=2 col=0 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=2 col=1 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=2 col=2 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=2 col=3 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=2 col=4 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=3 col=0 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=3 col=1 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=3 col=2 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=3 col=3 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=3 col=4 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=4 col=0 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=4 col=1 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=4 col=2 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=4 col=3 correct sprite, scale, transform, no physics
+CabanaAnciano tile row=4 col=4 correct sprite, scale, transform, no physics
+Live map cells preserved

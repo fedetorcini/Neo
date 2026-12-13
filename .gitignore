@@ -58,3 +58,9 @@ sysinfo.txt
 # Crashlytics generated file
 crashlytics-build.properties
 
+# Local backups and Unity crash recovery scenes
+/[Bb]ackups/
+/[Aa]ssets/_Recovery/
+/[Aa]ssets/_Recovery.meta
+
+

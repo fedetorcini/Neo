@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: RocaCascada_8
+  m_EditorClassIdentifier: Unity.2D.Tilemap.Extras::UnityEngine.Tilemaps.AnimatedTile
+  m_AnimatedSprites:
+  - {fileID: 1385814834, guid: e61f56a22535d604991739cd52e96f25, type: 3}
+  - {fileID: -1688810066, guid: e61f56a22535d604991739cd52e96f25, type: 3}
+  - {fileID: -717827809, guid: e61f56a22535d604991739cd52e96f25, type: 3}
+  - {fileID: -1352069979, guid: e61f56a22535d604991739cd52e96f25, type: 3}
+  - {fileID: -1765301614, guid: e61f56a22535d604991739cd52e96f25, type: 3}
+  - {fileID: 315565555, guid: e61f56a22535d604991739cd52e96f25, type: 3}
+  - {fileID: -2002333349, guid: e61f56a22535d604991739cd52e96f25, type: 3}
+  - {fileID: -191265190, guid: e61f56a22535d604991739cd52e96f25, type: 3}
+  - {fileID: 879931740, guid: e61f56a22535d604991739cd52e96f25, type: 3}
+  - {fileID: -422325726, guid: e61f56a22535d604991739cd52e96f25, type: 3}
+  - {fileID: -1395373628, guid: e61f56a22535d604991739cd52e96f25, type: 3}
+  - {fileID: 1214619017, guid: e61f56a22535d604991739cd52e96f25, type: 3}
+  - {fileID: -48978410, guid: e61f56a22535d604991739cd52e96f25, type: 3}
+  - {fileID: -1805501612, guid: e61f56a22535d604991739cd52e96f25, type: 3}
+  - {fileID: 1848505123, guid: e61f56a22535d604991739cd52e96f25, type: 3}
+  - {fileID: 868596024, guid: e61f56a22535d604991739cd52e96f25, type: 3}
+  m_MinSpeed: 10
+  m_MaxSpeed: 10
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 0
+  m_TileAnimationFlags: 0

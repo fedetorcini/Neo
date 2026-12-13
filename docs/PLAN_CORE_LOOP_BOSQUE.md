@@ -1,6 +1,28 @@
 # Bosque del Cauce: historia, lógica y primera vuelta del core loop
 
-Estado: propuesta de diseño, 25 de octubre de 2026. No es una descripción de funcionalidades ya integradas en el bosque.
+Estado: plan actualizado el 26 de octubre de 2026. No es una descripción de funcionalidades ya integradas en el bosque.
+
+Seguimiento: la primera implementación está documentada en [IMPLEMENTACION_CORE_LOOP_VISUAL32.md](IMPLEMENTACION_CORE_LOOP_VISUAL32.md), con informes de integración, conservación del ambiente y build. La revisión manual de ritmo y recorrido en Windows permanece pendiente.
+
+## Escena objetivo y conservación del ambiente
+
+La historia se implementará en **Visual32 Bosque del Cauce**, escena `Assets/Scenes/Visual32BosqueDelCauce.unity`. La escena anterior `BosqueDelCauce.unity` queda como referencia; no es el destino de esta implementación.
+
+**La historia y la lógica se adaptan al mapa existente. El ambiente solo se modifica si es estrictamente imprescindible para completar el core loop.** Conservar composición, escala Visual32, terreno, vegetación, agua, montañas, caminos, puente, decoración y colisiones estáticas existentes. No repintar tilemaps, regenerar el bosque ni ejecutar herramientas de autoría que reconstruyan el ambiente como parte de la integración.
+
+Ubicar personajes, encuentros, disparadores y checkpoints en espacios ya disponibles, verificando sus huellas y rutas antes de fijar las posiciones. Las ubicaciones del recorrido narrativo son funciones del mapa, no autorización para construir claros, abrir senderos o desplazar elementos existentes. Si una situación no cabe, reubicarla o adaptar su puesta en escena primero.
+
+La roca del rescate y los elementos eléctricos serán objetos de misión localizados, con estados propios de ocupación. Reutilizar instalaciones y accesos existentes; no añadir una compuerta arbitraria sobre un camino para obligar al jugador a completar la historia. Si no existe un acceso adecuado, el relé habilitará el servicio del refugio y la siguiente etapa mediante su interacción, sin levantar una barrera nueva en el paisaje.
+
+Solo después de descartar reubicación, ajuste de huellas y adaptación de la interacción podrá proponerse una modificación ambiental mínima. Documentar la necesidad, las celdas u objetos afectados y comprobar visualmente el resultado. Las diferencias de la escena deben permitir distinguir los objetos de misión de cualquier excepción ambiental.
+
+## Decisiones de implementación confirmadas
+
+- Jugar inicia la aventura en `Visual32BosqueDelCauce`; Continuar restaura la escena y el progreso de la partida. Conservar la compatibilidad de partidas anteriores con su escena original.
+- Reutilizar el combate actual en tiempo real, el control directo de compañeros y la energía, adaptando los recursos al aspecto y escala Visual32 de la escena objetivo.
+- Para esta demo, la captura de Pikachu es garantizada al alcanzar como máximo el 25 % de salud. Su salud no baja de 1 HP. El guardabosques entrega una Poké Ball tras el rescate; solo se consume en una captura válida, una única vez. Intentar capturar antes del umbral muestra una indicación y no consume el objeto. La captura probabilística queda fuera de esta entrega.
+- Reutilizar el guardado central con formato versión 4 para el capítulo. Las partidas válidas de versión 3 continúan en `DemoLevel1`, sin trasladar artificialmente su historia al bosque.
+- Checkpoints tras el rescate, tras la captura y antes de Electrode. Guardar también la activación eléctrica, la victoria final y el cierre. Reintentar restaura salud y energía completas, conserva compañeros y consecuencias confirmadas y reinicia los encuentros pendientes.
 
 ## Objetivo confirmado por el autor
 
@@ -63,7 +85,7 @@ Para los capítulos posteriores, cada compañero debería aportar una personalid
 
 La capacidad eléctrica resuelve una instalación, no una supuesta debilidad de Electrode a la electricidad. El combate y cualquier sistema de tipos deben definirse expresamente; no inferir reglas que el proyecto todavía no implementa.
 
-El bosque actual aporta senderos, río, puente, claros y lagunas. Antes de colocar obstáculos de misión hay que elegir las celdas concretas y comprobar el recorrido de ambos actores. No mover el puente ni bloquear rutas existentes por defecto. El relé/compuerta necesita una instalación visible: no una puerta sin explicación en medio de los árboles.
+El bosque Visual32 actual aporta los espacios para este recorrido. Elegir las celdas de cada situación a partir de su composición y comprobar el recorrido de ambos actores. Conservar el puente y las rutas existentes. El relé debe asociarse a una instalación reconocible; la compuerta solo se contempla si el mapa ya ofrece un acceso apropiado. En caso contrario se restablece el servicio del refugio sin modificar el terreno ni cerrar un sendero existente.
 
 ## Qué existe y qué todavía hay que integrar
 
@@ -131,7 +153,7 @@ Los nombres finales de estos prefabs no son una API acordada. Los assets visuale
 
 Prioridad funcional: idle/caminata del jugador y compañeros; ataque/daño/derrota cuando corresponda; roca móvil reconocible; guardabosques; aviso de ataque; feedback de captura; estado visible del relé y del acceso; punto de descanso.
 
-El proyecto ya contiene buena parte de los sprites de personajes y combate. Debemos verificar los frames concretos antes de pedir material nuevo. Lo más probable que requiera arte adicional es el relé, su acceso y una composición clara del campamento. Podemos probar la lógica con recursos existentes y reemplazar los provisionales después.
+El proyecto ya contiene buena parte de los sprites de personajes y combate. Debemos verificar los frames, escala y pivotes adecuados para Visual32 antes de pedir material nuevo. Si hace falta arte para el relé o un punto de descanso, será un objeto localizado que encaje en un espacio disponible; no requiere recomponer el ambiente ni construir un campamento nuevo. Podemos probar la lógica con recursos existentes y reemplazar los provisionales después.
 
 Retratos de diálogo, cinematográficas, voces, más variantes ambientales y nuevas especies no bloquean la primera vuelta. No son requisitos para empezar.
 
@@ -141,11 +163,11 @@ Reutilizar el guardado central, ampliando su formato con una migración explíci
 
 Persistir IDs estables de capítulo/encuentro/objeto, compañeros obtenidos, captura única, posición/estado de la roca, acceso, encuentro final, recompensa y checkpoint. Al cargar, reconstruir un estado seguro y coherente, no restaurar a un actor en medio de un ataque o sobre otra huella.
 
-Reintentar Electrode conserva a los compañeros ya obtenidos. Reiniciar el puzzle no borra toda la misión. Hay que fijar y comunicar qué salud y energía se recuperan en cada reintento. Probar sin sobrescribir la partida normal del autor.
+Reintentar Electrode conserva a los compañeros ya obtenidos. Reiniciar el puzzle no borra toda la misión y solo está disponible antes de completar el rescate. Cada reintento recupera salud y energía completas en un checkpoint seguro. Probar sin sobrescribir la partida normal del autor.
 
 ## Orden de construcción
 
-1. Fijar este contrato de core loop y marcar en el mapa existente entrada, rescate, encuentro de captura, acceso, encuentro final y campamento. Comprobar recorridos y puntos seguros antes de decorar.
+1. Registrar una referencia visual y del estado ambiental de `Visual32BosqueDelCauce`. Localizar entrada, rescate, encuentro de captura, instalación eléctrica, encuentro final y descanso dentro de los espacios existentes. Comprobar recorridos y puntos seguros sin repintar ni reconstruir el mapa.
 2. Conectar una primera pasada completa de principio a fin con arte provisional disponible y acciones reales: control, empuje, combate, captura, nueva habilidad y cierre. No reemplazar estas acciones por botones de «misión completada». El objetivo de entrega sigue siendo el ciclo entero.
 3. Conectar persistencia, derrota/reintento, reinicio local y eventos que no puedan duplicarse. Recuperar lo útil del prototipo sin reconstruir el bosque en Play.
 4. Ajustar comportamiento, claridad de objetivos, ataques y tutorial. Una instrucción nueva por situación; después permitir que el jugador aplique lo aprendido.
@@ -156,6 +178,7 @@ No fijar todavía una duración ni una fecha de cierre: requieren medir un recor
 ## Cuándo estará completo
 
 - Una partida nueva puede recorrer todos los momentos hasta el campamento usando entradas reales.
+- La aventura se integra en `Visual32BosqueDelCauce`, con recursos coherentes con Visual32 y el ambiente conservado. Comparar el estado inicial y final; cualquier modificación ambiental imprescindible debe estar localizada y justificada.
 - El jugador entiende la necesidad de cambiar de compañero y demuestra dos capacidades distintas.
 - Se realiza un combate y una captura reales, y la captura incorpora correctamente al nuevo compañero.
 - Se resuelve el encuentro final, con posibilidad de perder y reintentar sin repetir capturas ni recompensas.
@@ -170,4 +193,4 @@ Las decisiones imprescindibles para proponer el capítulo ya fueron delegadas: c
 
 Si existen, serán útiles: la formulación exacta del core loop hablado fuera de estos documentos; ideas/nombres de la historia que debamos respetar; referencias del tono; y rutas a sprites, animaciones o prefabs propios que no estén ya dentro de Neo. Son insumos para ajustar esta propuesta, no una exigencia de rehacer el diseño ni de volver a subir assets accesibles en el proyecto.
 
-Antes del acabado visual conviene elegir el aspecto del relé/acceso/campamento y confirmar si se conservan los nombres/personajes propuestos. Para una campaña posterior harán falta la meta del protagonista, el conflicto general y el papel de los compañeros; no hace falta resolver toda esa campaña para construir este tutorial.
+Antes del acabado visual conviene comprobar que relé, acceso y punto de descanso encajen en los espacios y recursos existentes de Visual32, y confirmar si se conservan los nombres/personajes propuestos. Para una campaña posterior harán falta la meta del protagonista, el conflicto general y el papel de los compañeros; no hace falta resolver toda esa campaña para construir este tutorial.

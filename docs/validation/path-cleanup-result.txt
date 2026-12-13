@@ -1,0 +1,1 @@
+256 neighbor cases; 128 stair connections; 65536 matching shared-edge samples; 47 sprite IDs stable; cells, other tile transforms and collision configuration preserved.

@@ -1,0 +1,1 @@
+PASS: 754 píxeles inmóviles y 270 píxeles animados por pieza; ningún píxel de piedra se desplaza. 144 celdas sin sprites vacíos ni colliders en la capa visual. Cascada anterior y roca completa conservadas. El bosque fue guardado durante la preparación del arte, antes de crear la variante; ese guardado se conserva. No se restaura el hash inicial.

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88fd9204a2dc0c04e90ad76486f3e1f0, type: 3}
+  m_Name: Cascadas32_Perfil
+  m_EditorClassIdentifier: Assembly-CSharp::NeoRiverVisualProfile
+  pixelsPerCell: 32
+  materials: {fileID: 11400000, guid: e787f1ea2f2f8cb4aa92c313c4cd6139, type: 2}
+  rockFrames: []
+  cornerSupport: 0
+  continuousRockFace: 0
+  environment: {fileID: 11400000, guid: 08fd941063a182740984d4762f4b3321, type: 2}

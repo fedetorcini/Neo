@@ -1,0 +1,7 @@
+PASS: 10289 celdas idénticas: posiciones, GUID, colisiones, colores y transformaciones. Cambios sin guardar preservados: True.
+PASS: 688 celdas del río real con sprite de 32 px, perfil válido y collider None.
+PASS: 16 frames animados; espejados horizontales exactos en ambos estilos; labio e impacto generados.
+PASS: secuencia rocosa conservada; 754 píxeles fijos, 270 animados.
+PASS: doce caídas de distintos anchos/alturas y cuatro detecciones laterales automáticas.
+PASS: caché estable al repetir refrescos del bosque.
+PASS: archivo del bosque sin cambios; reapertura aislada del bosque guardado sin sprites de río vacíos.

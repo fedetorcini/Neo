@@ -1,19 +1,22 @@
-# Plan aprobado: rework visual completo a 32 × 32
+# Plan visual: base de 16 píxeles por tile
 
 Fecha: 25 de octubre de 2026. Estado de este respaldo: implementación del rework todavía no iniciada. El punto de recuperación conserva el proyecto previo a la migración.
 
 ## Objetivo
 
-Renovar todo el proyecto funcional para que las criaturas originales, los personajes y el escenario se lean claramente al tamaño real de juego. La resolución base queda fijada en 32 × 32 por casilla; no se comparará con una base de 64 × 64.
+Renovar todo el proyecto funcional para que las criaturas originales, los personajes y el escenario se lean claramente al tamaño real de juego. El 26 de octubre el autor corrigió la base aprobada: **16 píxeles por tile, permitiendo cuadros mayores cuando hagan falta**. Esta decisión reemplaza el objetivo anterior de 32 píxeles por tile. El nombre del archivo se conserva para mantener los enlaces existentes.
 
 ## Estándar
 
-- Cada casilla conserva una unidad de mundo y pasa a 32 píxeles por unidad.
-- Criaturas pequeñas: 32 × 32; jugador y personajes altos: 32 × 48; cuerpos de dos casillas horizontales: 64 × 32; criaturas de 2 × 2: 64 × 64. El dibujo y la huella física son independientes.
-- Cámara de referencia: 640 × 360, ampliación entera, sin estiramiento y con márgenes donde sean necesarios.
+- Cada casilla conserva una unidad de mundo y se renderiza a 16 píxeles por unidad.
+- Corrección del 26 de octubre: **Pedrugo debe verse del mismo tamaño que el sprite original de Machop**, aproximadamente una casilla y un pequeño excedente lateral. Machop_0 mide 20 píxeles visibles de alto a 20 PPU: una casilla de altura. La medida se toma de la pose de pie, sin contar márgenes transparentes ni usar la pose más encogida para imponer aumentos de 2× o 3×. Las especies grandes conservan su tamaño natural; las muy pequeñas igualmente deben alcanzar una casilla visible.
+- Los cuadros de criatura pueden superar 16 × 16; se eligen según el cuerpo y los márgenes que necesitan todas sus poses. El dibujo y la huella física son independientes: ajustar la presencia visual no cambia automáticamente ocupación, colisiones ni puzzles.
+- Cámara de referencia: 320 × 180, ampliación entera, sin estiramiento y con márgenes donde sean necesarios. Las cámaras del bosque conservan su campo de visión al pasar de 640 × 480 a 320 × 240.
+- Las hojas fuente de mayor resolución ya producidas se conservan con sus subdivisiones e identificadores; la cámara las rasteriza sobre la base de 16 píxeles por tile. No se fuerza cada criatura a caber en un cuadro de 16 × 16 ni se duplica su tamaño físico por cambiar la densidad de la cámara.
 - Diseñar y revisar a resolución nativa. Ampliar o reducir automáticamente imágenes no cuenta como acabado final.
 - Frente, espalda y costado, con reflejo lateral cuando corresponda. Por orientación: dos poses de reposo, cuatro de movimiento y cuatro de ataque cuando la acción ya exista.
 - Revisar escalas heredadas y deformaciones procedurales para preservar nitidez.
+- La escala es proporcional y uniforme por hoja, conservando el apoyo y el tamaño entre orientaciones. Se elimina el requisito de ampliación entera que sobredimensionaba a las criaturas. La referencia de tamaño vigente es Machop, según la corrección del autor; Red deja de ser el mínimo obligatorio.
 
 ## Alcance
 

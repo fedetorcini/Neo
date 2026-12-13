@@ -1,0 +1,18 @@
+PASS: 176.093 fotogramas avanzados, 11.01 ciclos, 16 frames distintos. Tiempo de juego observado: 17.609 segundos.
+Atlas RGBA: 1048576 bytes, sin crecimiento.
+0.520,frame=5,animationTime=5.204
+0.621,frame=6,animationTime=6.208
+0.721,frame=7,animationTime=7.205
+0.820,frame=8,animationTime=8.200
+0.920,frame=9,animationTime=9.203
+1.021,frame=10,animationTime=10.208
+1.120,frame=11,animationTime=11.204
+1.220,frame=12,animationTime=12.200
+1.321,frame=13,animationTime=13.214
+1.421,frame=14,animationTime=14.210
+1.521,frame=15,animationTime=15.212
+1.620,frame=0,animationTime=0.203
+1.722,frame=1,animationTime=1.218
+1.822,frame=2,animationTime=2.219
+1.921,frame=3,animationTime=3.210
+2.022,frame=4,animationTime=4.218

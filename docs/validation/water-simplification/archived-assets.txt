@@ -1,0 +1,25 @@
+Assets/_Project/Scenes/Reference/Cascadas32_Muestra.unity
+Assets/_Project/Scenes/Reference/Cascadas32_Esquinas.unity
+Assets/_Project/Scenes/Reference/CascadaRocosa32_Muestra.unity
+Assets/_Project/Scenes/Reference/Rio32_OrillasYReposo.unity
+Assets/_Project/Scenes/Reference/Rio32_ProfundidadPorDistancia.unity
+Assets/_Project/Tiles/Water/RioBajo_N0.asset
+Assets/_Project/Tiles/Water/RioBajo_N1.asset
+Assets/_Project/Tiles/Water/RioBajo_N2.asset
+Assets/_Project/Tiles/Water/RioBajo_N3.asset
+Assets/_Project/Tiles/Water/Waterfalls32/Agua_N3.asset
+Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_DiagonalNE.asset
+Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_DiagonalNW.asset
+Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_DiagonalSE.asset
+Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_DiagonalSW.asset
+Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_ExteriorNE.asset
+Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_ExteriorNW.asset
+Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_ExteriorSE.asset
+Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_ExteriorSW.asset
+Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_InteriorNE.asset
+Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_InteriorNW.asset
+Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_InteriorSE.asset
+Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_InteriorSW.asset
+Assets/_Project/Art/Environment/Water/rio_cauce.png
+Assets/_Project/Art/Environment/Water/Waterfalls32/Cascadas32.png
+CONSERVADO por dependencias: Assets/_Project/Art/Environment/Water/Waterfalls32/RiverBanks32.png => Assets/_Project/Palettes/01 Terreno.prefab,Assets/_Project/Tiles/Terrain/TierraHumeda.asset

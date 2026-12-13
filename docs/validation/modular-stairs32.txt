@@ -1,0 +1,1 @@
+96 size/direction combinations, 840 painted cells, 1024 neighbor patterns; 16 original sprite IDs retained; all four directions connect to mountain/path; walkable visual tiles.

@@ -1,0 +1,4 @@
+Layout conservado; 1825 sprites conservan GUID, fileID, nombre y tamaño físico.
+Pond rotation matrices intentionally replaced by identity for consistent waves.
+47 states, 8 frames; 51 sand sprites; transparent boulder variant.
+Scene saved: false

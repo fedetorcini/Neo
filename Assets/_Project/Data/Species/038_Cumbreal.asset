@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326fda6d9b9ab3043b86439aa35638cc, type: 3}
+  m_Name: 038_Cumbreal
+  m_EditorClassIdentifier: Assembly-CSharp::NeoCreatureSpecies
+  number: 38
+  displayName: Cumbreal
+  primaryKind: 9
+  secondaryKind: 0
+  sizeClass: 3
+  canvasPixels: {x: 96, y: 64}
+  footprint: {x: 3, y: 1}
+  silhouette: Alas abiertas y cresta dorada
+  description: "Vigila desde las pe\xF1as."
+  evolvesTo: {fileID: 0}
+  evolutionLevel: 0
+  evolutionMethod: 
+  frames:
+  - {fileID: 1184386320466177206, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: -2129464822, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: -134517241, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: 1158757592, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: 384596045, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: -139492936, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: -1665660922, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: 1120720166, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: -593684030, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: 1485548076, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: 2063065629, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: 1935069361, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: 46534341, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: -1579561035, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: -760322481, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: 1004820423, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: -655012218, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: -673414980, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: -2058173188, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: -1357868571, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: 951644180, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: -1703499099, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: -1200847711, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: 1231880481, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: -600266480, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: -1821449910, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: 1772980250, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: 814139314, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: -2078908421, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  - {fileID: -1185126621, guid: e263207c5161ee442ba1db9c749b9125, type: 3}
+  controller: {fileID: 9100000, guid: 9338629a7f9428342a52981d32c15429, type: 2}
+  prefab: {fileID: 3031702853421937551, guid: ef42b5b0be35de244bf100ae4af3302c, type: 3}

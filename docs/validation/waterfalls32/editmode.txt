@@ -1,0 +1,5 @@
+PASS: 338 celdas nuevas, 6 tipos usados, 338 sprites de 32 px; colisión visual None.
+PASS: perfil completo, 16 frames por función; 144 composiciones compartidas; 9437184 bytes RGBA de atlas generados, estables tras refrescar.
+PASS: cascada legacy conserva 16 px, sin perfil y orientación automática.
+PASS: 47 estados de orilla con 16 frames y reutilización de caché; detección automática y tres orientaciones explícitas.
+16 capturas de frames reales del Tilemap; ejemplos adicionales en variants.png.

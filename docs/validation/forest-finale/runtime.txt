@@ -1,0 +1,70 @@
+PASS Intro and walk
+PASS Route (40, -39) to (66, -20)
+PASS Walked to (66, -20)
+Player (66, -20) active Explorador (PlayerAI) actor Explorador (Interactable) elder (66.50, -18.50, 0.00) loan AncianoDelColgante (NeoCreatureLoan) busy False
+PASS Granugo loan
+PASS Request accepted
+PASS Route (66, -20) to (61, -20)
+PASS Walked to (61, -20)
+PASS Practice boulder
+PASS Route (61, -20) to (33, -20)
+PASS Walked to (33, -20)
+pickup  active Explorador (PlayerAI) actor Explorador (Interactable)
+PASS Pick up pendant
+PASS Route (33, -20) to (66, -20)
+PASS Walked to (66, -20)
+PASS Offer return
+PASS Keep for now
+PASS Return and river clue
+PASS Route (66, -20) to (40, -14)
+PASS Walked to (40, -14)
+PASS Pass is open before attack
+PASS Enter encounter by walking
+PASS Pursuing creature visibly attacks before earthquake
+PASS Both tree fall and rock fall animate
+PASS Chase and earthquake finish
+PASS Rival party reaches narrow pass
+PASS Trees and rocks become physical blockers
+PASS Sequence restores camera and input
+PASS Human cannot move landslide rocks
+PASS Pushing requires explicit boulder ability
+PASS Occupied target prevents push
+PASS Fallen trees cannot be pushed
+PASS Creature starts cardinal push (39, -2)
+PASS Rock settles one cell north
+PASS Creature steps into vacated rock cell
+PASS Creature starts cardinal push (39, -1)
+PASS Rock settles one cell north
+PASS Creature steps into vacated rock cell
+PASS Creature starts cardinal push (39, 0)
+PASS Rock settles one cell north
+PASS One cleared rock does not finish both-rock objective
+PASS Partial rock progress recorded independently
+PASS Partial progress written to isolated save
+PARTIAL_READY
+PASS Continue does not replay chase or duplicate partner
+PASS Continue restores partial stone positions
+PASS Creature starts cardinal push (40, -2)
+PASS Rock settles one cell north
+PASS Creature steps into vacated rock cell
+PASS Creature starts cardinal push (40, -1)
+PASS Rock settles one cell north
+PASS Creature steps into vacated rock cell
+PASS Creature starts cardinal push (40, 0)
+PASS Rock settles one cell north
+PASS Both stones cleared rescue rival and record light decision
+PASS Trees remain fallen after rescue
+PASS Narrow pass opens after clearing stones
+PASS Companion navigates through cleared pass
+COMPLETE
+PASS Route (38, 1) to (28, -9)
+PASS Exit confirmation
+PASS Cancel exit
+PASS Route (30, -9) to (31, -9)
+PASS Walked to (31, -9)
+PASS Route (31, -9) to (28, -9)
+PASS Ending
+PASS Credits
+PASS Main menu
+PASS Continue closed save
+FINALE_COMPLETE

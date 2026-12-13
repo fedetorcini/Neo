@@ -1,0 +1,1 @@
+PASS: copied exact 352x64 traced sheet. Preserved 30 sprite GUID/fileID pairs and validated 36 animation keys. Backup: Backups/ExplorerRed-20261028-184055.

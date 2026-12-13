@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326fda6d9b9ab3043b86439aa35638cc, type: 3}
+  m_Name: 031_Gotin
+  m_EditorClassIdentifier: Assembly-CSharp::NeoCreatureSpecies
+  number: 31
+  displayName: "Got\xEDn"
+  primaryKind: 3
+  secondaryKind: 0
+  sizeClass: 0
+  canvasPixels: {x: 32, y: 32}
+  footprint: {x: 1, y: 1}
+  silhouette: Forma de gota
+  description: "Salta de las hojas al r\xEDo."
+  evolvesTo: {fileID: 11400000, guid: 0d970609f1297b743b136b43f5bae56e, type: 2}
+  evolutionLevel: 22
+  evolutionMethod: 
+  frames:
+  - {fileID: 3870760913006664059, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: -1486756904, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: 1404366674, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: -1864032179, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: 2089266178, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: -997354148, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: -1186561412, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: -1751222886, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: -820375582, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: 381821583, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: 859784436, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: -1260529961, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: -1867231978, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: -1843856833, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: 83970851, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: 1831457371, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: -2041748769, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: 750303593, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: 142793490, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: -2103614608, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: 606216562, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: 1843613770, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: -1539250197, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: -253100234, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: -1315505074, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: 1049592938, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: -660435065, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: 1266546827, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: -1767484946, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  - {fileID: 1725411532, guid: 96e3ac67c2f4cc44b91c46047e06acdb, type: 3}
+  controller: {fileID: 9100000, guid: f321365e6ba13f54cbe0062cbc7f77ae, type: 2}
+  prefab: {fileID: 7998696921693975186, guid: d68ad9a802e1b5e48b72ff81ac9473a7, type: 3}

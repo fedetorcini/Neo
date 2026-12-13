@@ -1,0 +1,56 @@
+{
+  "source": "Assets\\_Project\\Art\\Characters\\Characters\\Red_idle.png",
+  "target": "Assets\\_Project\\Art\\Characters\\Characters\\Explorer_Red_idle.png",
+  "source_sha256": "93747dd0cf52fbcae555afc9e48656cefa5540a82b439b3b4edd08e435b24ad0",
+  "dimensions": [
+    352,
+    64
+  ],
+  "sprite_rectangles_preserved": 20,
+  "alpha_byte_identical": true,
+  "non_costume_pixels_byte_identical": true,
+  "changed_costume_pixels": 1548,
+  "palette": {
+    "(248, 176, 32)": [
+      184,
+      176,
+      112
+    ],
+    "(184, 112, 32)": [
+      112,
+      104,
+      56
+    ],
+    "(192, 56, 56)": [
+      80,
+      112,
+      64
+    ],
+    "(240, 104, 72)": [
+      144,
+      160,
+      96
+    ],
+    "(184, 176, 208)": [
+      168,
+      128,
+      80
+    ],
+    "(152, 144, 176)": [
+      120,
+      88,
+      56
+    ],
+    "(144, 136, 168)": [
+      96,
+      72,
+      48
+    ],
+    "(232, 232, 248)": [
+      224,
+      216,
+      184
+    ]
+  },
+  "method": "Direct palette pixel edit, authorized by user; original untouched."
+}

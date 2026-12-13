@@ -1,0 +1,1 @@
+PASS: 300 celdas, 12 formas distintas con 16 frames, caché compartida, sin sprites vacíos ni colisión visual. Las ocho combinaciones automáticas exterior/interior comprobadas. 900/900 píxeles interiores coinciden con el agua celeste del bosque. Esquinas de caída y agua mantienen patrones de roca fijos.

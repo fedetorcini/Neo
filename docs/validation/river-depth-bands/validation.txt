@@ -1,0 +1,7 @@
+Banda 0: luminancia 0.608.
+Banda 1: luminancia 0.472.
+Banda 2: luminancia 0.339.
+PASS: 222 celdas coinciden con las bandas de NeoShoreTile; anchos 2/4/8 con bandas máximas 0/1/2.
+PASS: cambiar todo el suelo no altera ningún píxel del agua. 111 pares N0/N3 tienen exactamente el mismo dibujo. Sin mezcla de colores con el terreno.
+PASS: las bandas se oscurecen hacia el centro; no cambian colisiones ni velocidades por altura.
+PASS: espuma compuesta sobre agua opaca; no quedan píxeles semitransparentes que mezclen el suelo.

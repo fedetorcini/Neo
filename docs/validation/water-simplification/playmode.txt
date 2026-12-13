@@ -1,0 +1,3 @@
+PASS: 12443 frames reales; 18.00 segundos de juego; 16 frames distintos en ambas cascadas; más de 10 ciclos a 10 FPS.
+PASS: 1310720 bytes RGBA de atlas, estables durante la prueba.
+Escena aislada sin actores ni guardado del jugador.

@@ -1,0 +1,1 @@
+PASS: 144 sprites con IDs únicos; nueve piezas completas de 16 frames, 10 FPS, fase común, collider None. Bosque guardado idéntico.

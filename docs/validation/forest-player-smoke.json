@@ -1,0 +1,7 @@
+{
+  "executable": "Builds/ForestChapter/Neo.exe",
+  "startupObserved": true,
+  "exceptionsInStartupLog": 0,
+  "fullManualPlaythrough": false,
+  "note": "Engine initialized and process responded; game loop validated separately in Editor."
+}

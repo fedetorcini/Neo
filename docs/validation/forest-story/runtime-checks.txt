@@ -1,0 +1,26 @@
+PASS Loan grants one controllable partner
+PASS Restore never duplicates partner
+PASS Human cannot push
+PASS Occupied destination rejects push
+PASS Practice push settles and persists
+PASS Freed cell accepts movement
+PASS Actor crosses freed cell
+PASS Trigger completes chase, shake and fall
+PASS Sequence releases camera and control
+PASS Species alone cannot grant log pushing
+PASS Rescue records positive decision
+PASS Rescue frees passage
+PASS Rival party never becomes controllable
+PASS Keeping for now stays pending
+PASS Return commits before hint, rewards once
+PASS Repeated return cannot grant again
+PASS Cancel exit preserves open decisions
+PASS Confirmed exit closes decisions
+PASS Cancellation restores camera, UI and input
+PASS Normal save path writes isolated file
+PASS Written version 5 save reads successfully
+COMPLETE
+PASS Scene reload restores rescue, medallion and one partner
+PASS Astar navigation opens freed passage
+PASS Companion follows through freed passage into enclosure
+PASS Real player save unchanged; test override restored

@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326fda6d9b9ab3043b86439aa35638cc, type: 3}
+  m_Name: 005_Granugo
+  m_EditorClassIdentifier: Assembly-CSharp::NeoCreatureSpecies
+  number: 5
+  displayName: Granugo
+  primaryKind: 6
+  secondaryKind: 7
+  sizeClass: 2
+  canvasPixels: {x: 64, y: 64}
+  footprint: {x: 2, y: 1}
+  silhouette: Hombros enormes
+  description: "Coloso de granito con pu\xF1os de arcilla."
+  evolvesTo: {fileID: 11400000, guid: d25c924bfc856ea4895958eeb51b6da1, type: 2}
+  evolutionLevel: 0
+  evolutionMethod: Intercambio
+  frames:
+  - {fileID: -3480436738156206408, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: 633108304800130148, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: 6483975680707931703, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: 2549768814668823199, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: -4449974058325050184, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: -7759536921836973621, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: 585197657815585057, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: -6232751553425289945, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: 8708626513252024362, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: -1004407403786886525, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: -4187866500952898307, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: -8084824830647793246, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: 7798546505228773120, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: 3264939316266114663, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: -1246915508, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: 359918730, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: -54254139, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: 2015543876, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: -1756729129, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: 1980469388, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: -690845192, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: -152361851, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: -1727555851, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: 1050706465, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: 1496753787, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: -755738516, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: 1285470716, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: -591510138, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: -1953418491, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  - {fileID: 2056548107, guid: 429113ffed62db14398d9799d7496e86, type: 3}
+  controller: {fileID: 9100000, guid: 005a311e9b781344b8099cc2cedfdf64, type: 2}
+  prefab: {fileID: 1838432908986029267, guid: 8016c559ac5a3544caa13f78c1e5d8e2, type: 3}

@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326fda6d9b9ab3043b86439aa35638cc, type: 3}
+  m_Name: 001_Brotito
+  m_EditorClassIdentifier: Assembly-CSharp::NeoCreatureSpecies
+  number: 1
+  displayName: Brotito
+  primaryKind: 2
+  secondaryKind: 0
+  sizeClass: 0
+  canvasPixels: {x: 32, y: 32}
+  footprint: {x: 1, y: 1}
+  silhouette: Dos hojas en la cabeza
+  description: "Bulbo que brota en los claros h\xFAmedos."
+  evolvesTo: {fileID: 11400000, guid: c0a8d27d93509f6458c451ed5e8285a3, type: 2}
+  evolutionLevel: 16
+  evolutionMethod: 
+  frames:
+  - {fileID: 6950535587167478882, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: -1720428923, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: 8332614, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: -636509290, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: 426685039, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: 1128692685, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: -1444358450, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: 1668506120, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: 308386060, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: 1943147181, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: -863411837, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: -677951395, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: -141141061, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: 333406687, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: 23611774, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: 586930724, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: -1586882516, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: -285899313, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: 992930633, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: 128403201, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: 124937069, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: -907204787, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: 149136703, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: 263453178, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: 543907287, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: -1896958953, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: -299353044, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: -1023922218, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: -1270612834, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  - {fileID: -1977359936, guid: e4e4c1b48a075e34d94fbf7d4df4543f, type: 3}
+  controller: {fileID: 9100000, guid: 06efca41f519708478b9cc0694236409, type: 2}
+  prefab: {fileID: 979348496306901748, guid: 1babb7eaba3979949b0df8fd3a5e4a3e, type: 3}

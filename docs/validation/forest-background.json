@@ -1,0 +1,15 @@
+{
+  "scene": "Assets/_Project/Scenes/Playable/Visual32BosqueDelCauce.unity",
+  "backup": "Backups/ForestBackground/Visual32BosqueDelCauce-20261027-184822-225.unity",
+  "paintedCells": 11864,
+  "crownCells": 11556,
+  "protectedCells": 3112,
+  "margin": 32,
+  "existingTilesUnchanged": true,
+  "noNewWalkableCells": true,
+  "noNewColliders": true,
+  "sampledVoidCells": 200,
+  "navigationRemainsBlocked": true,
+  "visualReview": true,
+  "sceneSaved": true
+}

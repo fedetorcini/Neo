@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326fda6d9b9ab3043b86439aa35638cc, type: 3}
+  m_Name: 006_Montarazo
+  m_EditorClassIdentifier: Assembly-CSharp::NeoCreatureSpecies
+  number: 6
+  displayName: Montarazo
+  primaryKind: 6
+  secondaryKind: 7
+  sizeClass: 3
+  canvasPixels: {x: 96, y: 96}
+  footprint: {x: 3, y: 1}
+  silhouette: Musgo sobre los hombros
+  description: "Mueve pe\xF1ascos para abrir caminos."
+  evolvesTo: {fileID: 0}
+  evolutionLevel: 0
+  evolutionMethod: 
+  frames:
+  - {fileID: -8214903378840935350, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: -535660933, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: 952049147, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: 1140702654, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: -1652144918, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: 374708492, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: -1452219089, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: 556164892, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: 1237914310, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: 1159530076, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: -986415865, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: 1645210615, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: -631535206, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: 52147698, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: -1986495698, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: 1961553022, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: -1524686817, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: -2133844835, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: 258837428, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: 1519256762, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: 1645716418, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: 2059507713, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: -2073130145, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: 1349125871, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: 467986115, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: -1294230263, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: -17859632, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: -1411468245, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: 1804783218, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  - {fileID: -1469634743, guid: b5c1b9125089c7f459737c193019fc9c, type: 3}
+  controller: {fileID: 9100000, guid: 743918b1f54eee24bbdf5e394389daa9, type: 2}
+  prefab: {fileID: 4315892670286020711, guid: 542f8fa53573d684aaddde031b0b0e98, type: 3}

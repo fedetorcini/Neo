@@ -1,0 +1,2 @@
+PASS: 128 identificadores de sprites únicos.
+Compilación sin errores; bosque abierto sin guardar; prueba de Play finalizada.

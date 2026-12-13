@@ -1,7 +1,11 @@
 # Neo
 
-Proyecto Unity 2D en español para aprender a organizar, documentar y ampliar un juego existente. Neo es la base del trabajo; `SampleScene` conserva el prototipo original como referencia.
+Proyecto Unity 2D. La escena actual de trabajo es **Visual32BosqueDelCauce**.
 
-La entrega actual es la primera sala reconstruida. Su funcionamiento, herramientas y validación están en [docs/REPARACION_PASO_01.md](docs/REPARACION_PASO_01.md). El alcance de la demo completa está en [docs/DEMO_NIVEL_1.md](docs/DEMO_NIVEL_1.md).
+- [Bosque del Cauce · recorrido, decisiones y controles](docs/HISTORIA_BOSQUE_PROTOTIPO.md)
+- [Guía de carpetas, paletas y herramientas](docs/organization/README.md)
+- [Estado y validación de la reorganización](docs/organization/STATUS.md)
+- [Paletas de trabajo](Assets/_Project/Palettes)
+- [Escena del bosque](Assets/_Project/Scenes/Playable/Visual32BosqueDelCauce.unity)
 
-Para probarla en el Editor, abre `Assets/Scenes/DemoMenu.unity` y entra en Play. El menú carga `DemoLevel1`; `SampleScene` sigue disponible como escena del prototipo. En una build, `DemoMenu` es la primera escena de Build Settings.
+En Unity, usar **Neo → Proyecto → Paletas de trabajo**. `DemoMenu` conserva su lugar como primera escena de la build. El material histórico permanece recuperable en `Assets/_Archive` y `Backups`.

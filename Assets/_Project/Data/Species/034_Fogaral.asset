@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326fda6d9b9ab3043b86439aa35638cc, type: 3}
+  m_Name: 034_Fogaral
+  m_EditorClassIdentifier: Assembly-CSharp::NeoCreatureSpecies
+  number: 34
+  displayName: Fogaral
+  primaryKind: 4
+  secondaryKind: 0
+  sizeClass: 2
+  canvasPixels: {x: 64, y: 64}
+  footprint: {x: 2, y: 1}
+  silhouette: Melena de fuego
+  description: Marca su territorio con brasas.
+  evolvesTo: {fileID: 0}
+  evolutionLevel: 0
+  evolutionMethod: 
+  frames:
+  - {fileID: -2121378129245134100, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: -74962630, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: -197496931, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: -1741967928, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: -128348677, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: 1739268111, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: 1438206622, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: -743110128, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: 1512421958, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: 529244217, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: -1580119322, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: 124479574, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: 219391681, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: -40032370, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: 625318608, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: -81457667, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: -170287666, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: -534700974, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: -1350282479, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: -99888154, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: 1075873513, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: 995098410, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: -1689499323, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: -2067306678, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: -468505582, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: -1392389815, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: -415381781, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: 955347143, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: 224187687, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  - {fileID: 1556746890, guid: 306e782d3fc30de4285991d795884004, type: 3}
+  controller: {fileID: 9100000, guid: d8acb16f60ad41245af8029f236eb065, type: 2}
+  prefab: {fileID: 5542812604892913747, guid: 2b02d9cbc16af7d47810b442b3619cb1, type: 3}

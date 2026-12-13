@@ -1,0 +1,307 @@
+[
+  {
+    "path": "Assets/_Project/Tiles/Water/AnimatedRiverLilies.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/AnimatedRiverReeds.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/AnimatedRiverRock.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/LagoPasto.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Ocean.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Pallete1_211.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Pallete1_212.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/PlayaArena.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Rio_N0.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Rio_N1.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Rio_N2.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Rio_N3.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/RioBajo_N0.asset",
+    "keep": false,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/RioBajo_N1.asset",
+    "keep": false,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/RioBajo_N2.asset",
+    "keep": false,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/RioBajo_N3.asset",
+    "keep": false,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/River.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Visual32/River.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Agua_N0.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Agua_N1.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Agua_N2.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Agua_N3.asset",
+    "keep": false,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/AguaBaja_N0.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Cascada_Auto.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Cascada_Este.asset",
+    "keep": true,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Cascada_Frontal.asset",
+    "keep": true,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Cascada_Oeste.asset",
+    "keep": true,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/RocaCascada_0.asset",
+    "keep": true,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/RocaCascada_1.asset",
+    "keep": true,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/RocaCascada_2.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/RocaCascada_3.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/RocaCascada_4.asset",
+    "keep": true,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/RocaCascada_5.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/RocaCascada_6.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/RocaCascada_7.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/RocaCascada_8.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/RocaIsla_0.asset",
+    "keep": true,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/RocaIsla_1.asset",
+    "keep": true,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/RocaIsla_2.asset",
+    "keep": true,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/RocaIsla_3.asset",
+    "keep": true,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/RocaIsla_4.asset",
+    "keep": true,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/RocaIsla_5.asset",
+    "keep": true,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/RocaIsla_6.asset",
+    "keep": true,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/RocaIsla_7.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/RocaIsla_8.asset",
+    "keep": true,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_Auto.asset",
+    "keep": true,
+    "sceneDependency": true
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_DiagonalNE.asset",
+    "keep": false,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_DiagonalNW.asset",
+    "keep": false,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_DiagonalSE.asset",
+    "keep": false,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_DiagonalSW.asset",
+    "keep": false,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_Este.asset",
+    "keep": true,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_ExteriorNE.asset",
+    "keep": false,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_ExteriorNW.asset",
+    "keep": false,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_ExteriorSE.asset",
+    "keep": false,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_ExteriorSW.asset",
+    "keep": false,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_Frontal.asset",
+    "keep": true,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_InteriorNE.asset",
+    "keep": false,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_InteriorNW.asset",
+    "keep": false,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_InteriorSE.asset",
+    "keep": false,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_InteriorSW.asset",
+    "keep": false,
+    "sceneDependency": false
+  },
+  {
+    "path": "Assets/_Project/Tiles/Water/Waterfalls32/Rocosa/CascadaRocosa_Oeste.asset",
+    "keep": true,
+    "sceneDependency": false
+  }
+]

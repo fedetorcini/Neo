@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326fda6d9b9ab3043b86439aa35638cc, type: 3}
+  m_Name: 033_Chispin
+  m_EditorClassIdentifier: Assembly-CSharp::NeoCreatureSpecies
+  number: 33
+  displayName: "Chisp\xEDn"
+  primaryKind: 4
+  secondaryKind: 0
+  sizeClass: 0
+  canvasPixels: {x: 32, y: 32}
+  footprint: {x: 1, y: 1}
+  silhouette: Cola en llamas
+  description: Zorrito escondido en los troncos secos.
+  evolvesTo: {fileID: 11400000, guid: c8715a70ceca4134b8bb7672b8739eda, type: 2}
+  evolutionLevel: 24
+  evolutionMethod: 
+  frames:
+  - {fileID: 4005415762472856754, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: 1828581137, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: -1881023569, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: -232144010, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: 1506551265, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: -542306946, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: 1503697379, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: -1142327449, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: 980751858, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: 410512688, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: -365425095, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: -1911998696, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: 1115042932, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: 2086212981, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: 596586457, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: 1973675500, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: -139375382, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: -1518754016, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: 1247055159, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: 1062628274, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: -105924531, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: 2060063021, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: 600977048, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: 1100792445, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: 1633910552, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: 1128126317, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: 1524191428, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: 1853506369, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: 1448963287, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  - {fileID: -536702802, guid: 8e89acca571a6e347af9147aa577b50a, type: 3}
+  controller: {fileID: 9100000, guid: b125cc49edfe8eb43a68b8596a868e79, type: 2}
+  prefab: {fileID: 1258796819036357735, guid: 8599a0586562a224bb2f5de9ab8cab04, type: 3}

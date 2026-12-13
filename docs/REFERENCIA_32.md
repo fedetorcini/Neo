@@ -1,6 +1,8 @@
-# Referencia jugable de 32 × 32
+# Referencia jugable: base de 16 píxeles por tile
 
 Primera entrega del plan, 25 de octubre de 2026. La migración del catálogo y de todas las escenas **todavía no está terminada**.
+
+**Decisión vigente del 26 de octubre:** base de 16 píxeles por tile y cuadros mayores cuando hagan falta. Los nombres `Visual32` de carpetas, escenas y controladores son identificadores heredados y se conservan para no romper referencias. `NeoVisualStandard` define ahora 16 PPU y una referencia de 320 × 180. Las cámaras conservan el mismo campo de visión, con la mitad de resolución nativa. Las hojas fuente de 32 píxeles se conservan y se rasterizan a la base de 16; esto no agranda los sprites ni obliga a reducir cada cuadro a 16 × 16.
 
 ## Probar
 
@@ -15,7 +17,15 @@ La referencia contiene explorador, Lumin, Brispa, Pedrugo y Granugo; terreno, ca
 
 ![Referencia en juego, ampliación 2×](images/visual32-reference.png)
 
-## Qué se implementó
+## Tamaño mínimo revisado — 26 de octubre de 2026
+
+Corrección del autor: Pedrugo debe tener el mismo tamaño visible que el Machop original, aproximadamente una casilla y un pequeño excedente lateral. Se usa la altura de pie de Machop_0 (20 píxeles a 20 PPU = una casilla); Red ya no define el mínimo obligatorio. El espacio transparente no cuenta. Las criaturas grandes conservan su tamaño natural.
+
+`NeoCreatureVisualSizing` mide la pose de pie y aplica una escala proporcional, uniforme para todas las poses. Puede reducir los aumentos excesivos de la primera interpretación; no redondea a 2× o 3× por una pose encogida. Conserva el apoyo original de la animación, el reflejo lateral y las huellas del tablero. El menú **Neo → Arte → Aplicar tamaño mínimo de criaturas** actualiza prefabs y las cuatro escenas funcionales/revisables, con copias en `Temp/CreatureSizing`; excluye las escenas archivadas en `Assets/Scenes/Reference`.
+
+El ajuste del catálogo actual cambia la presencia visual; no produce detalle nuevo. Los diseños futuros deben usar la base de 16 píxeles por tile y cuadros suficientemente grandes, con margen para cada pose. Los generadores de criaturas originales y Visual32 aplican la misma regla al crear actores. La calibración de cámara se incluye en el mismo menú de actualización.
+
+## Primera entrega del 25 de octubre (histórica, antes de volver a la base de 16)
 
 - Una unidad de mundo por casilla; importación a 32 PPU, Point, sin compresión ni mipmaps.
 - Explorador de 32 × 48; tres criaturas de 32 × 32; Granugo de 64 × 64. Por indicación posterior del usuario, Granugo ocupa solamente las dos casillas inferiores (2 × 1), conservando el dibujo y su posición vertical.

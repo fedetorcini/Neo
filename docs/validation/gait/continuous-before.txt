@@ -1,0 +1,5 @@
+Right: Explorer_22,Explorer_23,Explorer_24,Explorer_25
+Up: Explorer_12,Explorer_13,Explorer_14,Explorer_15
+Down: Explorer_2,Explorer_3,Explorer_4,Explorer_5
+Left: Explorer_22,Explorer_23,Explorer_24,Explorer_25
+endPhase=4

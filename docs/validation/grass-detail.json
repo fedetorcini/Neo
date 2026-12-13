@@ -1,0 +1,22 @@
+{
+  "backup": "Backups/GrassDetail/20261027-201612",
+  "layout": "A7700F5295B9F31D769F0B3FB511166FC9E005355F62B106CB9B69E5EBF16073",
+  "pixelsChanged": 53236,
+  "cellsChanged": 262,
+  "files": [
+    "Assets/_Project/Art/Environment/Shared/Pallete1.png",
+    "Assets/_Project/Art/Environment/Shared/safari zzone part 1.png",
+    "Assets/_Project/Art/Environment/Sheets/Path32Pieces.asset",
+    "Assets/_Project/Art/Environment/Sheets/PathNarrow.png",
+    "Assets/_Project/Art/Environment/Water/Pond32Frames.asset",
+    "Assets/_Project/Art/Visual32/Terrain.png"
+  ],
+  "layoutUnchanged": true,
+  "sourceBordersPreserved": true,
+  "verifiedPngChangedPixels": 5563,
+  "allImportMetadataUnchanged": true,
+  "spriteReferencesAndRectsUnchanged": true,
+  "alphaAndPngTileEdgesUnchanged": true,
+  "visualReview": true,
+  "passed": true
+}

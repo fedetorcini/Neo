@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326fda6d9b9ab3043b86439aa35638cc, type: 3}
+  m_Name: 037_Pluvi
+  m_EditorClassIdentifier: Assembly-CSharp::NeoCreatureSpecies
+  number: 37
+  displayName: Pluvi
+  primaryKind: 9
+  secondaryKind: 0
+  sizeClass: 0
+  canvasPixels: {x: 32, y: 32}
+  footprint: {x: 1, y: 1}
+  silhouette: Bola con copete
+  description: "Pich\xF3n que anuncia la lluvia."
+  evolvesTo: {fileID: 11400000, guid: b35c2ff7068d83a4eb0323a04a6dcf8a, type: 2}
+  evolutionLevel: 25
+  evolutionMethod: 
+  frames:
+  - {fileID: 2932223683403742519, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: -840358010, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: -375677686, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: 985435918, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: 405238967, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: -1186057291, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: -2024665147, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: 795583854, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: 51743278, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: 1118489870, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: 919462181, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: -1254193021, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: -1386686043, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: 681362837, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: -1043387208, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: -746096318, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: -1754354456, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: -2087752100, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: -1440610102, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: -1577378003, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: -1359724210, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: 1795625793, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: 916276801, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: -707903093, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: -1648319021, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: 588199925, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: -52283364, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: 1477843430, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: 1774148469, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  - {fileID: 110978466, guid: bac19e4b0826e0546b669b707d32d6eb, type: 3}
+  controller: {fileID: 9100000, guid: de1fda6e5cb73f74bbe6abf51a7c7887, type: 2}
+  prefab: {fileID: 4326350588361390283, guid: 004b2bf01090d964e984f446e9e1e2e7, type: 3}

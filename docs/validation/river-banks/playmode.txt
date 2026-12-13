@@ -1,0 +1,22 @@
+PASS: 176.024 fotogramas avanzados, 11.00 ciclos, 16 frames distintos. Tiempo de juego observado: 17.602 segundos.
+Atlas RGBA: 7733248 bytes, sin crecimiento.
+0.521,frame=5,animationTime=5.208
+0.622,frame=6,animationTime=6.221
+0.722,frame=7,animationTime=7.219
+0.821,frame=8,animationTime=8.212
+0.922,frame=9,animationTime=9.220
+1.021,frame=10,animationTime=10.211
+1.121,frame=11,animationTime=11.214
+1.221,frame=12,animationTime=12.210
+1.322,frame=13,animationTime=13.218
+1.421,frame=14,animationTime=14.209
+1.521,frame=15,animationTime=15.210
+1.622,frame=0,animationTime=0.216
+1.721,frame=1,animationTime=1.207
+1.822,frame=2,animationTime=2.216
+1.921,frame=3,animationTime=3.213
+2.021,frame=4,animationTime=4.207
+PASS velocidad N0: 3.500 FPS (esperado 3.500).
+PASS velocidad N1: 5.500 FPS (esperado 5.500).
+PASS velocidad N2: 8.000 FPS (esperado 8.000).
+PASS velocidad N3: 10.000 FPS (esperado 10.000).

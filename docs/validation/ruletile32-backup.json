@@ -1,0 +1,13 @@
+{
+  "backup": "Backups\\RuleTile32-20261026-154909",
+  "files": [
+    "Assets/Sprites/AniamtedTiles/PathTile.asset",
+    "Assets/Sprites/AniamtedTiles/Mountain.asset",
+    "Assets/Sprites/AniamtedTiles/EscaleraMontana.asset",
+    "Assets/Sprites/AniamtedTiles/PathNarrow.png",
+    "Assets/Sprites/AniamtedTiles/PathExtras.png",
+    "Assets/Sprites/AniamtedTiles/MountainNarrow.png",
+    "Assets/Sprites/AniamtedTiles/MountainStairs.png",
+    "Assets/Sprites/AniamtedTiles/Pallete1.png"
+  ]
+}

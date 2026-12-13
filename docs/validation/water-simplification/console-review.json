@@ -1,0 +1,68 @@
+{
+  "compilationFailed": false,
+  "waterErrorsAfterBaseline": [],
+  "baselineCursor": 2071,
+  "finalCursor": 2531,
+  "otherErrors": [
+    {
+      "seq": 2075,
+      "message": "InvalidOperationException: Insecure connection not allowed"
+    },
+    {
+      "seq": 2207,
+      "message": "InvalidOperationException: Insecure connection not allowed"
+    },
+    {
+      "seq": 2276,
+      "message": "InvalidOperationException: Insecure connection not allowed"
+    },
+    {
+      "seq": 2315,
+      "message": "InvalidOperationException: Insecure connection not allowed"
+    },
+    {
+      "seq": 2354,
+      "message": "InvalidOperationException: Insecure connection not allowed"
+    },
+    {
+      "seq": 2397,
+      "message": "InvalidOperationException: Insecure connection not allowed"
+    },
+    {
+      "seq": 2435,
+      "message": "InvalidOperationException: Insecure connection not allowed"
+    },
+    {
+      "seq": 2440,
+      "message": "InvalidOperationException: Insecure connection not allowed"
+    },
+    {
+      "seq": 2443,
+      "message": "ArgumentException: SceneManager.SetActiveScene failed; the internal DontDestroyOnLoad scene cannot be set active."
+    },
+    {
+      "seq": 2480,
+      "message": "InvalidOperationException: Insecure connection not allowed"
+    },
+    {
+      "seq": 2484,
+      "message": "InvalidOperationException: Insecure connection not allowed"
+    },
+    {
+      "seq": 2523,
+      "message": "InvalidOperationException: Insecure connection not allowed"
+    },
+    {
+      "seq": 2524,
+      "message": "Screen position out of view frustum (screen pos 1060.000000, 336.000000, 0.000000) (Camera rect 0 0 1911 913)"
+    },
+    {
+      "seq": 2525,
+      "message": "Screen position out of view frustum (screen pos 1060.000000, 336.000000, 0.000000) (Camera rect 0 0 1911 913)"
+    },
+    {
+      "seq": 2529,
+      "message": "InvalidOperationException: Insecure connection not allowed"
+    }
+  ]
+}

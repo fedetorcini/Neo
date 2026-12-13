@@ -1,5 +1,7 @@
 # Criaturas originales
 
+Regla vigente desde el 26 de octubre de 2026: base de 16 píxeles por tile, con cuadros mayores cuando hagan falta. Pedrugo debe verse del mismo tamaño que el Machop original (una casilla de altura de pie y un pequeño excedente lateral), sin ampliaciones automáticas a dos o tres casillas. `NeoCreatureVisualSizing` mantiene una escala proporcional por hoja y conserva las huellas del tablero. Las resoluciones de la tabla siguiente describen las hojas fuente iniciales, no un tamaño máximo en pantalla.
+
 Revisión visual del 25 de octubre de 2026. Los nombres son provisionales. Las especies anteriores siguen como identificadores internos para mantener las conexiones del juego.
 
 | Identificador anterior | Diseño nuevo | Resolución por pose | Rasgos |

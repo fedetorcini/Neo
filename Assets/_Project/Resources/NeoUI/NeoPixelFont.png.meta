@@ -1,0 +1,2160 @@
+fileFormatVersion: 2
+guid: 6ee1a910ae2b1504089efc7b59c7fbee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3438879542204144536
+    second: NeoPixelFont_0
+  - first:
+      213: 5959321654428787889
+    second: NeoPixelFont_1
+  - first:
+      213: -2930371314409231089
+    second: NeoPixelFont_2
+  - first:
+      213: 5981679176052472530
+    second: NeoPixelFont_3
+  - first:
+      213: -4702610883518702193
+    second: NeoPixelFont_4
+  - first:
+      213: -1158249402913771929
+    second: NeoPixelFont_5
+  - first:
+      213: 9056983498184814850
+    second: NeoPixelFont_6
+  - first:
+      213: -124521096341513504
+    second: NeoPixelFont_7
+  - first:
+      213: -4108992941824123566
+    second: NeoPixelFont_8
+  - first:
+      213: -6513380465689335288
+    second: NeoPixelFont_9
+  - first:
+      213: 3140195810183813993
+    second: NeoPixelFont_10
+  - first:
+      213: 6496632066371367268
+    second: NeoPixelFont_11
+  - first:
+      213: 6870598118218129758
+    second: NeoPixelFont_12
+  - first:
+      213: -3146859647092855060
+    second: NeoPixelFont_13
+  - first:
+      213: 3867974428866113476
+    second: NeoPixelFont_14
+  - first:
+      213: -5620040979847788528
+    second: NeoPixelFont_15
+  - first:
+      213: 2552168234596086552
+    second: NeoPixelFont_16
+  - first:
+      213: 5732543581702456924
+    second: NeoPixelFont_17
+  - first:
+      213: 1319201403937449078
+    second: NeoPixelFont_18
+  - first:
+      213: -6886132724054958831
+    second: NeoPixelFont_19
+  - first:
+      213: -9032488592493985628
+    second: NeoPixelFont_20
+  - first:
+      213: -4500995591820655940
+    second: NeoPixelFont_21
+  - first:
+      213: 7940939331434937555
+    second: NeoPixelFont_22
+  - first:
+      213: 1365392537536275884
+    second: NeoPixelFont_23
+  - first:
+      213: -7170912931100767121
+    second: NeoPixelFont_24
+  - first:
+      213: 8399484230825147038
+    second: NeoPixelFont_25
+  - first:
+      213: 3624595166472754755
+    second: NeoPixelFont_26
+  - first:
+      213: -1572674650516186417
+    second: NeoPixelFont_27
+  - first:
+      213: 5388354178376580504
+    second: NeoPixelFont_28
+  - first:
+      213: -4655954588421185281
+    second: NeoPixelFont_29
+  - first:
+      213: -2454272393043222894
+    second: NeoPixelFont_30
+  - first:
+      213: -3283619207312553529
+    second: NeoPixelFont_31
+  - first:
+      213: 499661139977772695
+    second: NeoPixelFont_32
+  - first:
+      213: 4899038632493336365
+    second: NeoPixelFont_33
+  - first:
+      213: 3748499238394584253
+    second: NeoPixelFont_34
+  - first:
+      213: -2370200751332802892
+    second: NeoPixelFont_35
+  - first:
+      213: -2858776117560851576
+    second: NeoPixelFont_36
+  - first:
+      213: 6045264579022466434
+    second: NeoPixelFont_37
+  - first:
+      213: -2716541495945582978
+    second: NeoPixelFont_38
+  - first:
+      213: 6525331326891432204
+    second: NeoPixelFont_39
+  - first:
+      213: -5472925110448680624
+    second: NeoPixelFont_40
+  - first:
+      213: 3568865089279913141
+    second: NeoPixelFont_41
+  - first:
+      213: -6093857652377957347
+    second: NeoPixelFont_42
+  - first:
+      213: -1467129829208998713
+    second: NeoPixelFont_43
+  - first:
+      213: 4345234883379660998
+    second: NeoPixelFont_44
+  - first:
+      213: 8522029198525529618
+    second: NeoPixelFont_45
+  - first:
+      213: 4895854425383523979
+    second: NeoPixelFont_46
+  - first:
+      213: -7269897265013046206
+    second: NeoPixelFont_47
+  - first:
+      213: 5798549720221862266
+    second: NeoPixelFont_48
+  - first:
+      213: -8831474468799400168
+    second: NeoPixelFont_49
+  - first:
+      213: 1278955751849500316
+    second: NeoPixelFont_50
+  - first:
+      213: -1363167526260352424
+    second: NeoPixelFont_51
+  - first:
+      213: -5647433185024791080
+    second: NeoPixelFont_52
+  - first:
+      213: -7442508897430614881
+    second: NeoPixelFont_53
+  - first:
+      213: 4549763351295489793
+    second: NeoPixelFont_54
+  - first:
+      213: 3516914711143627944
+    second: NeoPixelFont_55
+  - first:
+      213: 1321296481923630949
+    second: NeoPixelFont_56
+  - first:
+      213: 9175304421776815855
+    second: NeoPixelFont_57
+  - first:
+      213: 4199175371862605129
+    second: NeoPixelFont_58
+  - first:
+      213: -6706709766173922945
+    second: NeoPixelFont_59
+  - first:
+      213: -6375816181164768707
+    second: NeoPixelFont_60
+  - first:
+      213: -5304549907378157156
+    second: NeoPixelFont_61
+  - first:
+      213: -525721841031072111
+    second: NeoPixelFont_62
+  - first:
+      213: 3483253516313954059
+    second: NeoPixelFont_63
+  - first:
+      213: -4217761530218247160
+    second: NeoPixelFont_64
+  - first:
+      213: 5781207526155842974
+    second: NeoPixelFont_65
+  - first:
+      213: 3686884574872124577
+    second: NeoPixelFont_66
+  - first:
+      213: 8087030004398090865
+    second: NeoPixelFont_67
+  - first:
+      213: 5128197308494355802
+    second: NeoPixelFont_68
+  - first:
+      213: 6491676293754853490
+    second: NeoPixelFont_69
+  - first:
+      213: -4792727335663497920
+    second: NeoPixelFont_70
+  - first:
+      213: 7399280417404425970
+    second: NeoPixelFont_71
+  - first:
+      213: 1853371971822494790
+    second: NeoPixelFont_72
+  - first:
+      213: 228119200689580881
+    second: NeoPixelFont_73
+  - first:
+      213: 3716252184852855235
+    second: NeoPixelFont_74
+  - first:
+      213: 2072298557215697186
+    second: NeoPixelFont_75
+  - first:
+      213: 9008430386340599657
+    second: NeoPixelFont_76
+  - first:
+      213: 2895927659624447626
+    second: NeoPixelFont_77
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NeoPixelFont_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 117
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 864609db645a640d0800000000000000
+      internalID: -3438879542204144536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_1
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 117
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b4658a8873c3b250800000000000000
+      internalID: 5959321654428787889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_2
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 117
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0da4a8b0da3557d0800000000000000
+      internalID: -2930371314409231089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_3
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 117
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da75f0b481330350800000000000000
+      internalID: 5981679176052472530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_4
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 117
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d5bf22158fcbeb0800000000000000
+      internalID: -4702610883518702193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_5
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 117
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e24020e421defe0800000000000000
+      internalID: -1158249402913771929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_6
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 117
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20171e1718ed0bd70800000000000000
+      internalID: 9056983498184814850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_7
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 117
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea958df8bc954ef0800000000000000
+      internalID: -124521096341513504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_8
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 105
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d5cf590bce9f6c0800000000000000
+      internalID: -4108992941824123566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_9
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 117
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a6e9fc9f2db95a0800000000000000
+      internalID: -6513380465689335288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_10
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 117
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96b1d2fa377349b20800000000000000
+      internalID: 3140195810183813993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_11
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 117
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4613a78917ca82a50800000000000000
+      internalID: 6496632066371367268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_12
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 117
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51ebd62694495f50800000000000000
+      internalID: 6870598118218129758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_13
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 117
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceee401e2db1454d0800000000000000
+      internalID: -3146859647092855060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_14
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 117
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cfebd8ef3ecda530800000000000000
+      internalID: 3867974428866113476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_15
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 117
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018c80d418a9102b0800000000000000
+      internalID: -5620040979847788528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 105
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813b226cc7f1b6320800000000000000
+      internalID: 2552168234596086552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_17
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 105
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5602d6e3061e8f40800000000000000
+      internalID: 5732543581702456924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_18
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 93
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67463ecffaebe4210800000000000000
+      internalID: 1319201403937449078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_19
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 91
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11dd28295ca8f60a0800000000000000
+      internalID: -6886132724054958831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_20
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 105
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0c0a63b7726a280800000000000000
+      internalID: -9032488592493985628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_21
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 81
+        width: 7
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb24ee54b504981c0800000000000000
+      internalID: -4500995591820655940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_22
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 105
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc7b11cf32e33e60800000000000000
+      internalID: 7940939331434937555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_23
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 105
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5a1da5749d2f210800000000000000
+      internalID: 1365392537536275884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_24
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 105
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ccb7aaeaccb7c90800000000000000
+      internalID: -7170912931100767121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_25
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 105
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9af3d2d766f09470800000000000000
+      internalID: 8399484230825147038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_26
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 105
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346d43899162d4230800000000000000
+      internalID: 3624595166472754755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_27
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 105
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca98bcdcbcbc2ae0800000000000000
+      internalID: -1572674650516186417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_28
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 105
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89db026939747ca40800000000000000
+      internalID: 5388354178376580504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_29
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 105
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff02eca58f9b26fb0800000000000000
+      internalID: -4655954588421185281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_30
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 105
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e5c96034ca0fdd0800000000000000
+      internalID: -2454272393043222894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 91
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c94c727abd3e62d0800000000000000
+      internalID: -3283619207312553529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_32
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 93
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e1174d8272fe600800000000000000
+      internalID: 499661139977772695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_33
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 93
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d274ea61ea1ecf340800000000000000
+      internalID: 4899038632493336365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_34
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 93
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbcd4596238550430800000000000000
+      internalID: 3748499238394584253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_35
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 93
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4beb17a79fa5b1fd0800000000000000
+      internalID: -2370200751332802892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_36
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 93
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8834a6c74469358d0800000000000000
+      internalID: -2858776117560851576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_37
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 91
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28da2edfa1815e350800000000000000
+      internalID: 6045264579022466434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_38
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 91
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e762e8cf6e7ec4ad0800000000000000
+      internalID: -2716541495945582978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_39
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 93
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c099715e442ae8a50800000000000000
+      internalID: 6525331326891432204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_40
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 93
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 051146ddb934c04b0800000000000000
+      internalID: -5472925110448680624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_41
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 81
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc62d9d3e7278130800000000000000
+      internalID: 3568865089279913141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_42
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 93
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c473670c44e6ba0800000000000000
+      internalID: -6093857652377957347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_43
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 93
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc3e9a8135b3abe0800000000000000
+      internalID: -1467129829208998713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 69
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c80b79ba106d4c30800000000000000
+      internalID: 4345234883379660998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_45
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 58
+        width: 7
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21efe978764544670800000000000000
+      internalID: 8522029198525529618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_46
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 69
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86520919a191f340800000000000000
+      internalID: 4895854425383523979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_47
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 69
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 244405d74f22c1b90800000000000000
+      internalID: -7269897265013046206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_48
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 81
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79c34e9f36987050800000000000000
+      internalID: 5798549720221862266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_49
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 74
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817b74403cc407580800000000000000
+      internalID: -8831474468799400168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_50
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 74
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9e9e68ea73cfb110800000000000000
+      internalID: 1278955751849500316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_51
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 57
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a57e37b5e051de0800000000000000
+      internalID: -1363167526260352424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_52
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 81
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd28d9807940a1b0800000000000000
+      internalID: -5647433185024791080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_53
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 69
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9cc6f20795e6b890800000000000000
+      internalID: -7442508897430614881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_54
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 81
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107fe0e89a1042f30800000000000000
+      internalID: 4549763351295489793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_55
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 81
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8acbf0fdb479ec030800000000000000
+      internalID: 3516914711143627944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_56
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 57
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56708085620365210800000000000000
+      internalID: 1321296481923630949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_57
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 45
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe6f31e32ca355f70800000000000000
+      internalID: 9175304421776815855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_58
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 58
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d7075a0c7764a30800000000000000
+      internalID: 4199175371862605129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_59
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 57
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f796f87500bfce2a0800000000000000
+      internalID: -6706709766173922945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_60
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 60
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d328c78b6fc8487a0800000000000000
+      internalID: -6375816181164768707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_61
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 69
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99c465c6f37266b0800000000000000
+      internalID: -5304549907378157156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_62
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 45
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196bdae55c244b8f0800000000000000
+      internalID: -525721841031072111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_63
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 45
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0706863e90075030800000000000000
+      internalID: 3483253516313954059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_64
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 58
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c88042c308775c0800000000000000
+      internalID: -4217761530218247160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_65
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 57
+        width: 6
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9575596d99fa3050800000000000000
+      internalID: 5781207526155842974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_66
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 69
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1acbe15acf17a2330800000000000000
+      internalID: 3686884574872124577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_67
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 58
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ae21c21f6ea3070800000000000000
+      internalID: 8087030004398090865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_68
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 69
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d9bee18440b2740800000000000000
+      internalID: 5128197308494355802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_69
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 57
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278151ed131171a50800000000000000
+      internalID: 6491676293754853490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_70
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 57
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d097491efcc7db0800000000000000
+      internalID: -4792727335663497920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_71
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 45
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f615e826568fa660800000000000000
+      internalID: 7399280417404425970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_72
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 45
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64425212dff78b910800000000000000
+      internalID: 1853371971822494790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_73
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 45
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b6c8354317a2300800000000000000
+      internalID: 228119200689580881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_74
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 45
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c97ced2ca7c29330800000000000000
+      internalID: 3716252184852855235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_75
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 45
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229656bee8842cc10800000000000000
+      internalID: 2072298557215697186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_76
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 45
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9679aa925bf540d70800000000000000
+      internalID: 9008430386340599657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NeoPixelFont_77
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 45
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8eb427fcd6603820800000000000000
+      internalID: 2895927659624447626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NeoPixelFont_0: -3438879542204144536
+      NeoPixelFont_1: 5959321654428787889
+      NeoPixelFont_10: 3140195810183813993
+      NeoPixelFont_11: 6496632066371367268
+      NeoPixelFont_12: 6870598118218129758
+      NeoPixelFont_13: -3146859647092855060
+      NeoPixelFont_14: 3867974428866113476
+      NeoPixelFont_15: -5620040979847788528
+      NeoPixelFont_16: 2552168234596086552
+      NeoPixelFont_17: 5732543581702456924
+      NeoPixelFont_18: 1319201403937449078
+      NeoPixelFont_19: -6886132724054958831
+      NeoPixelFont_2: -2930371314409231089
+      NeoPixelFont_20: -9032488592493985628
+      NeoPixelFont_21: -4500995591820655940
+      NeoPixelFont_22: 7940939331434937555
+      NeoPixelFont_23: 1365392537536275884
+      NeoPixelFont_24: -7170912931100767121
+      NeoPixelFont_25: 8399484230825147038
+      NeoPixelFont_26: 3624595166472754755
+      NeoPixelFont_27: -1572674650516186417
+      NeoPixelFont_28: 5388354178376580504
+      NeoPixelFont_29: -4655954588421185281
+      NeoPixelFont_3: 5981679176052472530
+      NeoPixelFont_30: -2454272393043222894
+      NeoPixelFont_31: -3283619207312553529
+      NeoPixelFont_32: 499661139977772695
+      NeoPixelFont_33: 4899038632493336365
+      NeoPixelFont_34: 3748499238394584253
+      NeoPixelFont_35: -2370200751332802892
+      NeoPixelFont_36: -2858776117560851576
+      NeoPixelFont_37: 6045264579022466434
+      NeoPixelFont_38: -2716541495945582978
+      NeoPixelFont_39: 6525331326891432204
+      NeoPixelFont_4: -4702610883518702193
+      NeoPixelFont_40: -5472925110448680624
+      NeoPixelFont_41: 3568865089279913141
+      NeoPixelFont_42: -6093857652377957347
+      NeoPixelFont_43: -1467129829208998713
+      NeoPixelFont_44: 4345234883379660998
+      NeoPixelFont_45: 8522029198525529618
+      NeoPixelFont_46: 4895854425383523979
+      NeoPixelFont_47: -7269897265013046206
+      NeoPixelFont_48: 5798549720221862266
+      NeoPixelFont_49: -8831474468799400168
+      NeoPixelFont_5: -1158249402913771929
+      NeoPixelFont_50: 1278955751849500316
+      NeoPixelFont_51: -1363167526260352424
+      NeoPixelFont_52: -5647433185024791080
+      NeoPixelFont_53: -7442508897430614881
+      NeoPixelFont_54: 4549763351295489793
+      NeoPixelFont_55: 3516914711143627944
+      NeoPixelFont_56: 1321296481923630949
+      NeoPixelFont_57: 9175304421776815855
+      NeoPixelFont_58: 4199175371862605129
+      NeoPixelFont_59: -6706709766173922945
+      NeoPixelFont_6: 9056983498184814850
+      NeoPixelFont_60: -6375816181164768707
+      NeoPixelFont_61: -5304549907378157156
+      NeoPixelFont_62: -525721841031072111
+      NeoPixelFont_63: 3483253516313954059
+      NeoPixelFont_64: -4217761530218247160
+      NeoPixelFont_65: 5781207526155842974
+      NeoPixelFont_66: 3686884574872124577
+      NeoPixelFont_67: 8087030004398090865
+      NeoPixelFont_68: 5128197308494355802
+      NeoPixelFont_69: 6491676293754853490
+      NeoPixelFont_7: -124521096341513504
+      NeoPixelFont_70: -4792727335663497920
+      NeoPixelFont_71: 7399280417404425970
+      NeoPixelFont_72: 1853371971822494790
+      NeoPixelFont_73: 228119200689580881
+      NeoPixelFont_74: 3716252184852855235
+      NeoPixelFont_75: 2072298557215697186
+      NeoPixelFont_76: 9008430386340599657
+      NeoPixelFont_77: 2895927659624447626
+      NeoPixelFont_8: -4108992941824123566
+      NeoPixelFont_9: -6513380465689335288
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

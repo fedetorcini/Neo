@@ -1,0 +1,2 @@
+1024 changed pixels, all inside Pallete1_116. Other rock pieces, pond and paths unchanged.
+Layout conservado; 1825 sprites conservan GUID, fileID, nombre y tamaño físico.

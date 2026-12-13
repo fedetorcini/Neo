@@ -1,0 +1,17 @@
+Cannot return before pickup
+Quest-first pickup is unique
+Return consumes medallion once
+Completed state valid
+Pickup before meeting elder
+Early pickup can complete quest directly
+Old saves default to a fresh quest
+Save round-trip prevents duplicate pickup and reward
+Unrequested pickup survives save round-trip
+Inconsistent completed state rejected
+Prefab components present: MedallonPerdido
+Interaction layer and trigger: MedallonPerdido
+Sprite assigned: MedallonPerdido
+Prefab components present: AncianoDelColgante
+Interaction layer and trigger: AncianoDelColgante
+Sprite assigned: AncianoDelColgante
+Elder facing poses and reward hook configured

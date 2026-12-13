@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326fda6d9b9ab3043b86439aa35638cc, type: 3}
+  m_Name: 002_Ramolo
+  m_EditorClassIdentifier: Assembly-CSharp::NeoCreatureSpecies
+  number: 2
+  displayName: Ramolo
+  primaryKind: 2
+  secondaryKind: 0
+  sizeClass: 1
+  canvasPixels: {x: 32, y: 32}
+  footprint: {x: 1, y: 1}
+  silhouette: Corona de ramas
+  description: Corre entre los arbustos.
+  evolvesTo: {fileID: 11400000, guid: c90b6ce17d12052488749049e795a4a4, type: 2}
+  evolutionLevel: 34
+  evolutionMethod: 
+  frames:
+  - {fileID: 7461911118027307480, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: 2001374789, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: -1772812338, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: -1515447215, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: 63671438, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: -610700597, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: 865265594, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: -235215374, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: 915388074, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: -1617425669, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: -96677547, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: 2134269498, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: 384673023, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: 1591033138, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: -1866124836, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: -2049552053, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: -1165017233, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: 1922975943, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: -399588449, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: 1258435008, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: 826903215, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: 88655639, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: -1852694300, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: -7183048, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: 1431264842, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: 140588936, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: 608468002, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: -949586894, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: -791655101, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  - {fileID: 159362516, guid: ee8ab3155a9f9714fbbdf59b87eada1a, type: 3}
+  controller: {fileID: 9100000, guid: cc8c55351cef3174a80487ecd88947b0, type: 2}
+  prefab: {fileID: 776784905972306922, guid: 5d5646db0ca25304abbd4ce38e68586e, type: 3}
