@@ -64,3 +64,9 @@ Con Node 24 y PowerShell 7 en Windows, desde la raíz del proyecto, ejecutá só
 `pwsh -File NeoWeb/verify.ps1` ejecuta la batería integrada. Incluye rutas narrativas, evolución, afinidades, navegación de campaña, guardado al retomar, mapas y simulaciones de combate. La prueba de campaña usa las reglas reales con entradas programadas y reemplaza las vistas de los tableros. La verificación de C# compila las reglas fuera del editor con .NET. El importador y la biblioteca gráfica requieren Unity para la prueba definitiva.
 
 La [guía anterior](INTEGRACION_UNITY.md) conserva detalles del bosque físico, pruebas de migración y referencias de escenas existentes.
+
+### Control visual y de interacción
+
+Ejecutá `node NeoWeb/browser.test.mjs` desde la raíz con Node 24 y Chrome. Si Chrome está instalado en otra ubicación, definí `NEO_CHROME` con la ruta del ejecutable. La prueba usa un perfil temporal, recorre las nueve regiones a 390 × 844 y 1366 × 768, resuelve los 36 mapas mediante eventos de teclado y comprueba la suspensión de mapas y combates. Los duelos completos se simulan por separado en `verify.ps1`. Esta última prueba también reanuda en C# las partidas web parciales y compara el turno siguiente.
+
+En Jardines del Sur, la casilla de fila 3, columna 6 pasó de manantial a suelo común. Para trasladar el ajuste a Unity, volvé a importar el contenido. El terreno de combate usa el mismo `battle/bosses.json` en ambas versiones.

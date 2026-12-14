@@ -32,7 +32,7 @@ const capture=(_,options)=>{pendingTest=options;return ()=>{}};
 const rules=WORLD, Fight=BATTLE.Combat;
 window.WORLD={start:capture};window.BATTLE={start:capture};
 home();press('Nueva partida');press('Aventura',modal);
-const scores=[];
+const scores=[], checkpoints={maps:[],battles:[],swaps:[]};
 for(let i=0;i<9;i++){
   assert.equal(game.i,i);
   press('Entrar en');
@@ -46,6 +46,7 @@ for(let i=0;i<9;i++){
     const half=actions.length>>1;
     for(const a of actions.slice(0,half)) rules.step(map,s,a,effect);
     pendingTest.onSave(s);pendingTest.onEnd('exit');
+    checkpoints.maps.push({save:structuredClone(portable(saved)),actions:actions.slice(half),effect});
     game=structuredClone(saved);play();press(q.title);
     const resume=pendingTest.state;
     for(const a of actions.slice(half)) rules.step(map,resume,a,effect);
@@ -60,6 +61,7 @@ for(let i=0;i<9;i++){
   press('Desafiar al guardián');
   fight.start(i,pendingTest.team);
   fight.auto(); pendingTest.onSave(fight.state); pendingTest.onEnd('exit');
+  checkpoints.battles.push(structuredClone(portable(saved)));
   game=structuredClone(saved);play();press('Retomar duelo');
   fight.resume(pendingTest.state);
   for(let turn=0;!fight.state.result&&turn<500;turn++)fight.auto();
@@ -69,6 +71,7 @@ for(let i=0;i<9;i++){
     pendingTest.onEnd('lose');
     assert(!app.innerHTML.includes('Cerrar capítulo'));
     const ids=i===8?[148,149,150]:[6,40,44];
+    checkpoints.swaps.push({chapter:i,ids});
     ids.forEach((value,slot)=>{
       modal.querySelector=()=>({value});
       teamPanel(slot);
@@ -89,5 +92,6 @@ assert.equal(game.rpg.wins.length,9);
 `);
 assert.equal(JSON.parse(disk).stage,'end');
 const json=run('JSON.stringify(portable(game))');
-if(process.argv.includes('--save'))process.stdout.write(json);
+if(process.argv.includes('--checkpoints'))process.stdout.write(run('JSON.stringify({...checkpoints,end:portable(game)})'));
+else if(process.argv.includes('--save'))process.stdout.write(json);
 else console.log('9 capítulos, 27 puzzles retomados, 9 duelos retomados. Resultados automáticos',run('scores.join(" ")'));

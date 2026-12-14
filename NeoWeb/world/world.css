@@ -1,5 +1,5 @@
 .neo-world{position:fixed;inset:0;z-index:60;display:flex;flex-direction:column;align-items:center;gap:clamp(9px,2vh,24px);padding:clamp(10px,2.3vh,24px) 2vw;overflow:auto;background:linear-gradient(105deg,#05232990,#061e25e0),var(--scenery) 50% var(--horizon)/auto 300%;color:#fff4d7;isolation:isolate;font:16px/1.45 'Segoe UI',sans-serif}
-.neo-world button,.neo-world select{font:600 15px/1.22 'Segoe UI',sans-serif;min-height:40px;padding:8px 12px;background:#103938;color:#f8efce;border:1px solid #477168;letter-spacing:0;text-transform:none;white-space:normal}
+.neo-world button,.neo-world select{font:600 15px/1.22 'Segoe UI',sans-serif;min-height:44px;min-width:44px;touch-action:manipulation;padding:8px 12px;background:#103938;color:#f8efce;border:1px solid #477168;letter-spacing:0;text-transform:none;white-space:normal}
 .neo-world button:hover,.neo-world select:hover{background:#24504b;border-color:#ffcf77}
 .neo-world button:disabled{opacity:.45;cursor:auto}
 .neo-world button:active{transform:translateY(1px)}
@@ -47,7 +47,8 @@
 .nw-cross button{font:21px/1.1 sans-serif;padding:4px}
 .nw-cross button:first-child{grid-column:2}
 .nw-cross button:nth-child(2){grid-column:1}
-.nw-help{font-size:13px;color:#a6bfb9}
+.nw-help,.nw-touch{font-size:13px;color:#bddad3}.nw-touch{display:none}
+@media(any-pointer:coarse){.nw-touch{display:block}.nw-help{display:none}}
 .nw-win .nw-map{box-shadow:0 0 42px #ffcf77}
 @media(max-height:720px){
  .nw-panel{padding:13px;gap:9px;font-size:15px}
@@ -58,9 +59,11 @@
 @media(max-width:850px) and (orientation:portrait), (max-width:710px){
  .neo-world{padding:10px 12px 20px;gap:13px}
  .nw-toolbar,.nw-main{width:100%;min-width:0}
- .nw-main{flex-direction:column;gap:13px}
+ .nw-main{flex-direction:column;gap:13px;margin:0}
  .nw-map,.nw-panel{width:100%}
  .nw-map{flex:none}
+ .nw-touch{display:block;text-align:center}
+ .nw-toolbar button{flex:none}
  .nw-toolbar h2{font-size:21px}
  .nw-toolbar small{font-size:10px}
  .nw-steps,.nw-help,.nw-party small{display:none}
@@ -71,8 +74,23 @@
  .nw-party select{margin-top:0}
  .nw-message{min-height:28px;padding-top:4px}
  .nw-foot>div:last-child{grid-template-columns:1fr 1fr}
- .nw-cross{grid-template-columns:repeat(3,41px)}
+ .nw-cross{grid-template-columns:repeat(3,46px)}
  .neo-world button{font-size:14px;padding:7px 8px}
+ .neo-world .nw-cross button{font-size:21px}
+ .nw-party,.nw-party select{min-width:0}
+ .neo-world select{font-size:16px}
 }
-@media(max-width:390px){.nw-foot>div:last-child{grid-template-columns:1fr}}
+@media(max-width:410px){.nw-foot>div:last-child{grid-template-columns:1fr}}
+@media(min-width:711px) and (orientation:landscape) and (max-height:530px){
+ .neo-world{padding:8px 12px;gap:10px}
+ .nw-toolbar,.nw-main{width:100%;min-width:0}
+ .nw-toolbar h2{font-size:19px}
+ .nw-toolbar>div{display:flex;align-items:center;gap:10px}
+ .nw-main{min-height:0;flex:1}
+ .nw-map{width:auto;flex:0 1 auto;height:100%;max-width:calc(100% - 350px);max-height:calc((100vw - 374px)*11/15)}
+ .nw-panel{max-height:100%;overflow:auto}
+}
+@media(min-width:711px) and (max-width:885px) and (orientation:landscape){
+ .nw-toolbar,.nw-main{width:100%;min-width:0}
+}
 @media(prefers-reduced-motion:reduce){.nw-person,.nw-pet,.nw-pointer{transition:none}.nw-pointer:after{animation:none}}

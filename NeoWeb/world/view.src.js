@@ -19,7 +19,9 @@ function start(container,{chapter,team=[],state,quest='',onSave=()=>{},onEnd=()=
  <div class="nw-map" role="group" aria-label="Mapa de quince por once casillas" style="background-image:url(world/maps/${m.quest||'f'+chapter}.png)">
  <div class="nw-things"></div><div class="nw-person"></div><div class="nw-pet"></div><div class="nw-pointer"></div>
  </div>
- <div class="nw-panel"><div class="nw-task"><small>${m.quest?'Prueba de campo':'Exploración libre'}</small>
+ <div class="nw-panel">
+ <div class="nw-touch">Tocá el destino para caminar y tu casilla para actuar.</div>
+ <div class="nw-task"><small>${m.quest?'Prueba de campo':'Exploración libre'}</small>
  <p>${m.goal}</p><div class="nw-meter"></div></div>
  <div class="nw-party">
  <small>Compañero</small>

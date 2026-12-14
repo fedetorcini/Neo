@@ -24,7 +24,7 @@ function page(cls) {
   window.scrollTo(0,0);
 }
 function popup(title, html) {
-  modal.innerHTML = `<div class="bar"><h2>${title}</h2>${button('Cerrar ×',()=>modal.close())}</div>${html}`;
+  modal.innerHTML = `<div class="bar"><h2 id="modal-title">${title}</h2>${button('Cerrar ×',()=>modal.close())}</div>${html}`;
   modal.showModal();
   modal.scrollTop = 0;
 }
@@ -73,12 +73,13 @@ function home() {
 }
 function chapterSelect() {
   page('library');
-  app.innerHTML = header('Capítulos') + `<p class="note">Explorá cualquier escena en una partida de prueba. Tu partida principal queda guardada.</p>
+  app.innerHTML = header('Capítulos') + `<p class="note" tabindex="-1">Explorá cualquier escena en una partida de prueba. Tu partida principal queda guardada.</p>
     <div class="chapters">${chapters.map((c,i)=>button(`${landscape(i)}<div><small>${pad(i+1)} · ${c.place}</small><h3>${c.title}</h3></div>`,()=>{
       preview=true;
       game={i,rpg:expedition(i),state:STORY.init(),drops:0,stage:'intro',log:[]};
       play();
     },'chapter')).join('')}</div>`;
+  app.querySelector?.('.note')?.focus();
 }
 function archive() {
   page('library');
@@ -131,7 +132,7 @@ function play() {
   }
   stage(mode==='intro'||mode==='end');
   if(mode==='intro') {
-    app.insertAdjacentHTML('beforeend', `<section class="intro"><small>Capítulo ${pad(i+1)}</small><h2>${c.title}</h2><p>${c.intro}</p>
+    app.insertAdjacentHTML('beforeend', `<section class="intro"><small>Capítulo ${pad(i+1)}</small><h2 tabindex="-1">${c.title}</h2><p>${c.intro}</p>
     ${button('Entrar en '+c.place,()=>go('hub'),'primary')}</section>`);
   } else if(mode==='hub') {
     const active = STORY.available(state,i);
@@ -141,7 +142,7 @@ function play() {
       if(!group.length) return '';
       return `<small>${title}</small>`+group.map(q=>button(`${face(q.who)}<span><strong>${q.title}</strong><em>${q.goal}</em></span>›`,()=>openQuest(q),'quest')).join('');
     }).join('');
-    app.insertAdjacentHTML('beforeend',`<section class="hub"><h2>${c.title}</h2>${toolbar(ready)}${ready&&(!game.rpg||game.rpg.wins.includes(i))?button('Cerrar capítulo →',()=>{
+    app.insertAdjacentHTML('beforeend',`<section class="hub"><h2 tabindex="-1">${c.title}</h2>${toolbar(ready)}${ready&&(!game.rpg||game.rpg.wins.includes(i))?button('Cerrar capítulo →',()=>{
       popup('¿Dejar '+c.place+'?',`<p>Las historias pendientes de este lugar se cerrarán con tus decisiones actuales.</p>${button('Seguir viaje',()=>{
         game.outro=STORY.close(state,i);
         go('outro');
@@ -149,9 +150,9 @@ function play() {
     },'primary'):''}${list}</section>`);
   } else if(mode==='result') {
     const last = game.log.at(-1);
-    app.insertAdjacentHTML('beforeend',`<section class="dialogue"><small>${last.title} · +${last.reward} ◇</small><p>${last.text}</p>${button('Volver a '+c.place,()=>go('hub'),'primary')}</section>`);
+    app.insertAdjacentHTML('beforeend',`<section class="dialogue"><small tabindex="-1">${last.title} · +${last.reward} ◇</small><p>${last.text}</p>${button('Volver a '+c.place,()=>go('hub'),'primary')}</section>`);
   } else if(mode==='outro') {
-    app.insertAdjacentHTML('beforeend',`<section class="intro"><small>Fin del capítulo ${i+1}</small><h2>${c.place}</h2>${game.outro.map(x=>`<p>${x}</p>`).join('')}${button('Continuar',()=>{
+    app.insertAdjacentHTML('beforeend',`<section class="intro"><small>Fin del capítulo ${i+1}</small><h2 tabindex="-1">${c.place}</h2>${game.outro.map(x=>`<p>${x}</p>`).join('')}${button('Continuar',()=>{
       if(i===chapters.length-1) go('end');
       else {game.i++;
         if(game.rpg) {
@@ -163,8 +164,9 @@ function play() {
     },'primary')}</section>`);
   } else {
     const ending = STORY.ending(state);
-    app.insertAdjacentHTML('beforeend',`<section class="intro"><small>Desenlace · ${game.drops} ◇</small><h2>${ending.title}</h2><p>${ending.text}</p>${ending.epilogue.map(x=>`<p>${x}</p>`).join('')}${button('Volver al inicio',home,'primary')}</section>`);
+    app.insertAdjacentHTML('beforeend',`<section class="intro"><small>Desenlace · ${game.drops} ◇</small><h2 tabindex="-1">${ending.title}</h2><p>${ending.text}</p>${ending.epilogue.map(x=>`<p>${x}</p>`).join('')}${button('Volver al inicio',home,'primary')}</section>`);
   }
+  app.querySelector?.('section [tabindex="-1"]')?.focus();
 }
 function face(id,expression=0) {
   const person = cast(id);
@@ -199,13 +201,15 @@ function scene(q,step,reading=false) {
   app.insertAdjacentHTML('beforeend',`<section class="conversation">
   <div class="actors">${actors}</div>
   <div class="dialogue"><div class="bar"><small>${q.title}</small>${reading?'':button('Volver',()=>go('hub'))}</div>
-  <div class="speech">${face(who,emotion)}<div><h3>${cast(who)?.name||''}</h3><p>${line}</p></div></div>
+  <div class="speech" tabindex="-1">${face(who,emotion)}<div><h3>${cast(who)?.name||''}</h3><p>${line}</p></div></div>
   <div class="actions">${step?button('‹ Atrás',()=>advance(step-1)):''}${actions}</div></div></section>`);
+  app.querySelector?.('.speech')?.focus();
 }
 document.addEventListener('keydown',e=>{
   if(modal.open || e.target.matches('input,select,button')) return;
-  if(e.key===' '||e.key==='Enter') {
+  const next = document.querySelector('.next');
+  if(next && (e.key===' '||e.key==='Enter')) {
     e.preventDefault();
-    document.querySelector('.next')?.click();
+    next.click();
   }
 });

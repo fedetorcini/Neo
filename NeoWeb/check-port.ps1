@@ -40,9 +40,42 @@ foreach ($route in $routes) {
 Write-Output 'C# y navegador · 4 rutas, 384 decisiones, diálogos y epílogos coincidentes'
 
 $units = Read-CauceJson 'abilities/units.json' ([NeoCauce.Roster])
-$reference = node (Join-Path $PSScriptRoot 'journey.test.cjs') --save
+$reference = node (Join-Path $PSScriptRoot 'journey.test.cjs') --checkpoints
 if ($LASTEXITCODE) { throw 'Falló la travesía web' }
-$export = [System.Text.Json.JsonSerializer]::Deserialize($reference,[NeoCauce.JourneySave],$options)
+$checks = $reference | ConvertFrom-Json -Depth 64
+function Read-CauceSave($data) {
+    $json = ConvertTo-Json -InputObject $data -Compress -Depth 64
+    return [System.Text.Json.JsonSerializer]::Deserialize($json,[NeoCauce.JourneySave],$options)
+}
+$export = Read-CauceSave $checks.end
+$world = Read-CauceJson 'world/world.json' ([NeoCauce.WorldData])
+$bosses = Read-CauceJson 'battle/bosses.json' ([NeoCauce.BossBook])
+Assert-CauceValue $checks.maps.Count 27 'Mapas suspendidos'
+foreach ($item in $checks.maps) {
+    $resume = Read-CauceSave $item.save
+    $state = $resume.party.maps.FindLast([Predicate[NeoCauce.WorldState]]{param($s) $s.quest -ne ''})
+    $map = $world.regions[$resume.chapter].maps | Where-Object quest -eq $state.quest
+    $effect = [NeoCauce.Growth]::Find($units,$state.selected).field.effect
+    Assert-CauceValue $effect $item.effect $state.quest
+    foreach ($action in $item.actions.ToCharArray()) {
+        [void][NeoCauce.WorldRules]::Step($map,$state,[string]$action,$effect)
+    }
+    if (![NeoCauce.WorldRules]::Solved($map,$state)) {throw "Reanudación $($state.quest)"}
+}
+Assert-CauceValue $checks.battles.Count 9 'Duelos suspendidos'
+foreach ($item in $checks.battles) {
+    $resume = Read-CauceSave $item
+    $snapshot = [System.Text.Json.JsonSerializer]::Deserialize($resume.party.battle,[NeoCauce.BattleState],$options)
+    $fresh = [NeoCauce.Combat]::new($units,$bosses)
+    [void]$fresh.Start($resume.chapter,$resume.party.team)
+    $fresh.Auto()
+    $restored = [NeoCauce.Combat]::new($units,$bosses)
+    $restored.Resume($snapshot)
+    $fresh.Auto()
+    $restored.Auto()
+    Assert-CauceValue $restored.state $fresh.state "Reanudar duelo $($resume.chapter)"
+}
+Write-Output 'C# retomó 27 puzzles y 9 duelos desde partidas web parciales'
 $journey = [NeoCauce.Journey]::new($book,$units,$null)
 foreach ($decision in $export.story.done) {
     $id = $decision.id
@@ -50,8 +83,8 @@ foreach ($decision in $export.story.done) {
     if (!$journey.Solve($id) -or $journey.Solve($id)) { throw "Premio duplicado $id" }
     if (!$journey.Open($id) -or !$journey.Choose($decision.choice)) { throw "Escena $id" }
     if ($journey.story.Ready($journey.save.chapter)) {
-        if ($journey.save.chapter -in 6,8) {
-            $ids = if ($journey.save.chapter -eq 6) { 6,40,44 } else { 148,149,150 }
+        foreach ($swap in ($checks.swaps | Where-Object chapter -eq $journey.save.chapter)) {
+            $ids = $swap.ids
             for ($slot=0; $slot -lt 3; $slot++) {
                 if (!$journey.Swap($slot,$ids[$slot])) {throw "Relevo $slot"}
             }

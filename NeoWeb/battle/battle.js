@@ -275,8 +275,8 @@
       const m=pic(u);
       return sprite(m,clip,u.enemy?2:3,size/max(m.w,m.h));
     }
-    function btn(key,label,extra='',off=false,title=''){
-      return `<button type="button" data-bt="${key}" class="${extra}" ${off?'disabled':''} title="${title}">${label}</button>`;
+    function btn(key,label,extra='',off=false,title='',accessible=''){
+      return `<button type="button" data-bt="${key}" class="${extra}" ${off?'disabled':''} title="${title}" ${accessible?'aria-label="'+accessible+'"':''}>${label}</button>`;
     }
     function fit(){
       const cell=host.querySelector('.bt-cell');
@@ -290,6 +290,7 @@
     const sizing=new ResizeObserver(fit);
     sizing.observe(host);
     function draw(){
+      const focused=host.contains(document.activeElement)?document.activeElement.dataset.bt:null;
       const a=c.active, info=get(a),k=info.skills[skill],idx=s.order[s.cursor];
       const ready=!a.enemy&&!locked&&!s.result;
       const moves=ready&&skill<0?c.moves():[], targets=ready&&k?c.targets(skill):[];
@@ -307,6 +308,11 @@
           v==='#'?'rock':'',t&&t.enemy?'foe':'',t===a?'current':''].join(' ');
         const value=legal?(friendly(k)?'+':'−')+c.preview(skill,j)+(k.effect==='haste'?'%':''):'';
         const title=terrain[v]+(t?' · '+detail(t):'')+(danger?' · '+b.pulse:'')+(value?' · '+value:'');
+        const accessible=['Fila '+(floor(p/7)+1)+', columna '+(p%7+1),terrain[v],
+          t?(t.leader?'Guardián':t.enemy?'Rival':'Aliado')+' '+detail(t):'Vacía',
+          t===a?'Turno actual':'',danger?'Peligro, '+b.pulse+', '+labels[b.effect]:'',
+          move?'Movimiento disponible':'',legal?'Objetivo de '+k.name+', '+value:
+            range?'En alcance, sin objetivo válido':k?'Fuera de alcance':''].filter(Boolean).join(' · ');
         return btn('p'+p,`
           <em>${danger?'!':glyph[v]}</em>
           ${move?'<i class="bt-step"></i>':''}
@@ -314,7 +320,7 @@
             <span class="bt-health">${life(t)}${t.hp}${t.shield?' +'+t.shield:''}</span>
             ${t.leader?'<b class="bt-crown">♛</b>':''}
             ${status(t)?'<b class="bt-condition">'+status(t).split(' · ').map(l=>l.charAt(0)).join('')+'</b>':''}` : ''}
-          ${value?'<strong>'+value+'</strong>':''}`,css,!t&&!move,title);
+          ${value?'<strong>'+value+'</strong>':''}`,css,!t&&!move,title,accessible);
       }).join('');
       const skills=info.skills.map((sk,i)=>{
         const label=a.level<sk.level?'Nv. '+sk.level:a.cd[i]?'En '+a.cd[i]+' t.':'◆ '+sk.cost;
@@ -345,8 +351,16 @@
         </aside></div></div>`;
       fit();
       if(page) panel();
+      else if(focused){
+        const prior=host.querySelector('[data-bt="'+focused+'"]:enabled');
+        const target=k&&focused.startsWith('s')&&host.querySelector('.bt-cell.mark');
+        (target||prior||host.querySelector('.bt-cell.current')).focus({preventScroll:true});
+      }
     }
+    let opener;
     function panel(){
+      opener=document.activeElement;
+      host.querySelector('.bt-frame').inert=true;
       const info=page.startsWith('info')?c.units[+page.slice(4)]:null;
       let content='';
       if(page==='exit') content='<h2>¿Salir del combate?</h2><p>Vas a volver al viaje.</p>'+btn('quit','Salir al viaje');
@@ -366,8 +380,9 @@
         <p>Recuperás 2 de energía por turno, hasta 6. Descansar suma 1 y da escudo. El manantial (+) cura al cerrar el turno. La estrella (✦) da más daño.</p>
         <p>Cuando al guardián le quede 60% de vida o menos, va a marcar el suelo al final de cada turno. Salí antes de su próximo turno para evitar ${b.pulse} (12% de vida y ${labels[b.effect].toLowerCase()}).</p>
         <h3>Últimas jugadas</h3><p>${s.log.join('<br>')||'Empieza la primera ronda.'}</p>`;
-      host.insertAdjacentHTML('beforeend',`<div class="bt-veil"><div role="dialog" aria-modal="true">${content}
+      host.insertAdjacentHTML('beforeend',`<div class="bt-veil"><div role="dialog" aria-modal="true" aria-labelledby="bt-heading">${content}
         ${page==='result'?'':btn('close','Volver','current')}</div></div>`);
+      host.querySelector('.bt-veil h2').id='bt-heading';
       host.querySelector('.bt-veil button.current').focus();
     }
     function turn(){
@@ -390,7 +405,7 @@
       hint='';
       draw();
       const token=host.querySelector('[data-u="'+s.order[s.cursor]+'"]');
-      if(!token) return;
+      if(!token||window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
       const pos=n=>host.querySelector('[data-bt="p'+n+'"]').getBoundingClientRect();
       const u=pos(old),v=pos(p);
       token.innerHTML=image(c.active,token.querySelector('.sprite').offsetWidth,'walk');
@@ -418,6 +433,12 @@
       host.querySelector('.bt-hint').textContent=c.events[0]||'';
       later(turn,730);
     }
+    host.addEventListener('keydown',e=>{
+      if(e.key==='Escape'){
+        const button=host.querySelector(page?'[data-bt="close"]':'[data-bt="cancel"]:enabled');
+        if(button){e.preventDefault();e.stopPropagation();button.click();}
+      }
+    });
     host.addEventListener('click',e=>{
       const target=e.target.closest('[data-bt]');
       if(!target||target.disabled||ended) return;
@@ -428,6 +449,8 @@
         if(key==='close'){
           page='';
           host.querySelector('.bt-veil').remove();
+          host.querySelector('.bt-frame').inert=false;
+          if(host.contains(opener)) opener.focus();
           if(resume){const f=resume;resume=null;f();}
         }
         return;
