@@ -1,0 +1,893 @@
+{
+  "cases": [
+    {
+      "quest": "",
+      "chapter": 0,
+      "actions": "dwwaweddddsssdsssedddddwwwwwwe",
+      "state": {
+        "chapter": 0,
+        "quest": "",
+        "player": 42,
+        "pet": 57,
+        "selected": 5,
+        "active": 0,
+        "direction": 3,
+        "stones": [],
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "progress": 0,
+        "moves": 30,
+        "found": 3
+      }
+    },
+    {
+      "quest": "",
+      "chapter": 1,
+      "actions": "dwwaeddddsssdsedddddwwwwe",
+      "state": {
+        "chapter": 1,
+        "quest": "",
+        "player": 57,
+        "pet": 72,
+        "selected": 39,
+        "active": 0,
+        "direction": 3,
+        "stones": [],
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "progress": 0,
+        "moves": 25,
+        "found": 3
+      }
+    },
+    {
+      "quest": "",
+      "chapter": 2,
+      "actions": "dwwawedssdddsssdsedddwwddwwe",
+      "state": {
+        "chapter": 2,
+        "quest": "",
+        "player": 72,
+        "pet": 87,
+        "selected": 31,
+        "active": 0,
+        "direction": 3,
+        "stones": [],
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "progress": 0,
+        "moves": 28,
+        "found": 3
+      }
+    },
+    {
+      "quest": "",
+      "chapter": 3,
+      "actions": "dwwaeddssdddssedwwdddde",
+      "state": {
+        "chapter": 3,
+        "quest": "",
+        "player": 87,
+        "pet": 86,
+        "selected": 12,
+        "active": 0,
+        "direction": 0,
+        "stones": [],
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "progress": 0,
+        "moves": 23,
+        "found": 3
+      }
+    },
+    {
+      "quest": "",
+      "chapter": 4,
+      "actions": "dwwawedssssddddsseddwwwwdddwwe",
+      "state": {
+        "chapter": 4,
+        "quest": "",
+        "player": 42,
+        "pet": 57,
+        "selected": 47,
+        "active": 0,
+        "direction": 3,
+        "stones": [],
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "progress": 0,
+        "moves": 30,
+        "found": 3
+      }
+    },
+    {
+      "quest": "",
+      "chapter": 5,
+      "actions": "dwwaeddssssdddedddwwwwdde",
+      "state": {
+        "chapter": 5,
+        "quest": "",
+        "player": 57,
+        "pet": 56,
+        "selected": 16,
+        "active": 0,
+        "direction": 0,
+        "stones": [],
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "progress": 0,
+        "moves": 25,
+        "found": 3
+      }
+    },
+    {
+      "quest": "",
+      "chapter": 6,
+      "actions": "dwwaweddddsssdsssedddddwwwwe",
+      "state": {
+        "chapter": 6,
+        "quest": "",
+        "player": 72,
+        "pet": 87,
+        "selected": 1,
+        "active": 0,
+        "direction": 3,
+        "stones": [],
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "progress": 0,
+        "moves": 28,
+        "found": 3
+      }
+    },
+    {
+      "quest": "",
+      "chapter": 7,
+      "actions": "dwwaeddddsssdsedddddwwe",
+      "state": {
+        "chapter": 7,
+        "quest": "",
+        "player": 87,
+        "pet": 102,
+        "selected": 45,
+        "active": 0,
+        "direction": 3,
+        "stones": [],
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "progress": 0,
+        "moves": 23,
+        "found": 3
+      }
+    },
+    {
+      "quest": "",
+      "chapter": 8,
+      "actions": "dwwawedssdddsssdsedddwwddwwwwe",
+      "state": {
+        "chapter": 8,
+        "quest": "",
+        "player": 42,
+        "pet": 57,
+        "selected": 42,
+        "active": 0,
+        "direction": 3,
+        "stones": [],
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "progress": 0,
+        "moves": 30,
+        "found": 3
+      }
+    },
+    {
+      "quest": "m11",
+      "chapter": 0,
+      "actions": "cdddddd",
+      "state": {
+        "chapter": 0,
+        "quest": "m11",
+        "player": 82,
+        "pet": 83,
+        "selected": 5,
+        "active": 1,
+        "direction": 0,
+        "stones": [
+          84
+        ],
+        "values": [],
+        "progress": 0,
+        "moves": 6,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m12",
+      "chapter": 0,
+      "actions": "cddsdddwddssawwdddwwwasssasd",
+      "state": {
+        "chapter": 0,
+        "quest": "m12",
+        "player": 99,
+        "pet": 100,
+        "selected": 5,
+        "active": 1,
+        "direction": 0,
+        "stones": [
+          68,
+          101
+        ],
+        "values": [],
+        "progress": 0,
+        "moves": 27,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m13",
+      "chapter": 0,
+      "actions": "cdwwddwdssdssddsaaaddddddwwwasaww",
+      "state": {
+        "chapter": 0,
+        "quest": "m13",
+        "player": 70,
+        "pet": 55,
+        "selected": 5,
+        "active": 1,
+        "direction": 3,
+        "stones": [
+          81,
+          110,
+          40
+        ],
+        "values": [],
+        "progress": 0,
+        "moves": 32,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m21",
+      "chapter": 1,
+      "actions": "cddedddeewwwe",
+      "state": {
+        "chapter": 1,
+        "quest": "m21",
+        "player": 52,
+        "pet": 37,
+        "selected": 39,
+        "active": 1,
+        "direction": 3,
+        "stones": [],
+        "values": [
+          0,
+          3,
+          0
+        ],
+        "progress": 0,
+        "moves": 12,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m22",
+      "chapter": 1,
+      "actions": "cdsseeddddwwwwesssseeedddde",
+      "state": {
+        "chapter": 1,
+        "quest": "m22",
+        "player": 115,
+        "pet": 116,
+        "selected": 39,
+        "active": 1,
+        "direction": 0,
+        "stones": [],
+        "values": [
+          3,
+          0,
+          1,
+          0,
+          3
+        ],
+        "progress": 0,
+        "moves": 26,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m23",
+      "chapter": 1,
+      "actions": "cdwweeeddddddddessssseeaaaaaawwwedddee",
+      "state": {
+        "chapter": 1,
+        "quest": "m23",
+        "player": 82,
+        "pet": 83,
+        "selected": 39,
+        "active": 1,
+        "direction": 0,
+        "stones": [],
+        "values": [
+          0,
+          1,
+          2,
+          3,
+          0,
+          1
+        ],
+        "progress": 0,
+        "moves": 37,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m31",
+      "chapter": 2,
+      "actions": "cdssedwwwwdddweddsssssddddwwe",
+      "state": {
+        "chapter": 2,
+        "quest": "m31",
+        "player": 103,
+        "pet": 88,
+        "selected": 31,
+        "active": 1,
+        "direction": 3,
+        "stones": [],
+        "values": [
+          1,
+          1
+        ],
+        "progress": 1,
+        "moves": 27,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m32",
+      "chapter": 2,
+      "actions": "cdwwwesssssdddsedwwwwwwdddsssesssdddwwwe",
+      "state": {
+        "chapter": 2,
+        "quest": "m32",
+        "player": 103,
+        "pet": 88,
+        "selected": 31,
+        "active": 1,
+        "direction": 3,
+        "stones": [],
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "progress": 1,
+        "moves": 38,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m33",
+      "chapter": 2,
+      "actions": "csssewwwwwddwedsssssddwwwwedsddssssedwwwwwwddssse",
+      "state": {
+        "chapter": 2,
+        "quest": "m33",
+        "player": 73,
+        "pet": 88,
+        "selected": 31,
+        "active": 1,
+        "direction": 1,
+        "stones": [],
+        "values": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "progress": 1,
+        "moves": 47,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m41",
+      "chapter": 3,
+      "actions": "cdwewddwddddddsessaaaassewwddddwwe",
+      "state": {
+        "chapter": 3,
+        "quest": "m41",
+        "player": 71,
+        "pet": 56,
+        "selected": 12,
+        "active": 1,
+        "direction": 3,
+        "stones": [],
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "progress": 4,
+        "moves": 33,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m42",
+      "chapter": 3,
+      "actions": "cddsedwwwweeddddddssesssae",
+      "state": {
+        "chapter": 3,
+        "quest": "m42",
+        "player": 116,
+        "pet": 115,
+        "selected": 12,
+        "active": 1,
+        "direction": 2,
+        "stones": [],
+        "values": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "progress": 5,
+        "moves": 25,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m43",
+      "chapter": 3,
+      "actions": "cdddsddwdddddwwessaaaaasssaaaaeddddsddwwwewaasaawwewwdddddddseaaaaawaasse",
+      "state": {
+        "chapter": 3,
+        "quest": "m43",
+        "player": 50,
+        "pet": 65,
+        "selected": 12,
+        "active": 1,
+        "direction": 1,
+        "stones": [],
+        "values": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "progress": 6,
+        "moves": 72,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m51",
+      "chapter": 4,
+      "actions": "cddedddddde",
+      "state": {
+        "chapter": 4,
+        "quest": "m51",
+        "player": 84,
+        "pet": 85,
+        "selected": 47,
+        "active": 1,
+        "direction": 0,
+        "stones": [],
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "progress": 0,
+        "moves": 10,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m52",
+      "chapter": 4,
+      "actions": "cdddwwedddessse",
+      "state": {
+        "chapter": 4,
+        "quest": "m52",
+        "player": 83,
+        "pet": 98,
+        "selected": 47,
+        "active": 1,
+        "direction": 1,
+        "stones": [],
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "progress": 0,
+        "moves": 14,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m53",
+      "chapter": 4,
+      "actions": "cddwwweddddddesssaaaaaaedddssseddde",
+      "state": {
+        "chapter": 4,
+        "quest": "m53",
+        "player": 129,
+        "pet": 130,
+        "selected": 47,
+        "active": 1,
+        "direction": 0,
+        "stones": [],
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "progress": 0,
+        "moves": 34,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m61",
+      "chapter": 5,
+      "actions": "cdewede",
+      "state": {
+        "chapter": 5,
+        "quest": "m61",
+        "player": 38,
+        "pet": 42,
+        "selected": 16,
+        "active": 1,
+        "direction": 0,
+        "stones": [],
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "progress": 0,
+        "moves": 6,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m62",
+      "chapter": 5,
+      "actions": "cdsedeweae",
+      "state": {
+        "chapter": 5,
+        "quest": "m62",
+        "player": 71,
+        "pet": 68,
+        "selected": 16,
+        "active": 1,
+        "direction": 2,
+        "stones": [],
+        "values": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "progress": 0,
+        "moves": 9,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m63",
+      "chapter": 5,
+      "actions": "cdwedeseaewede",
+      "state": {
+        "chapter": 5,
+        "quest": "m63",
+        "player": 66,
+        "pet": 72,
+        "selected": 16,
+        "active": 1,
+        "direction": 0,
+        "stones": [],
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "progress": 0,
+        "moves": 13,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m71",
+      "chapter": 6,
+      "actions": "cdddededewedesede",
+      "state": {
+        "chapter": 6,
+        "quest": "m71",
+        "player": 83,
+        "pet": 84,
+        "selected": 1,
+        "active": 1,
+        "direction": 0,
+        "stones": [],
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "progress": 7,
+        "moves": 16,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m72",
+      "chapter": 6,
+      "actions": "cdddwededesedeseaeaeweae",
+      "state": {
+        "chapter": 6,
+        "quest": "m72",
+        "player": 81,
+        "pet": 80,
+        "selected": 1,
+        "active": 1,
+        "direction": 2,
+        "stones": [],
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "progress": 10,
+        "moves": 23,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m73",
+      "chapter": 6,
+      "actions": "cdddsewewededewededeseseaeaeaesedede",
+      "state": {
+        "chapter": 6,
+        "quest": "m73",
+        "player": 97,
+        "pet": 98,
+        "selected": 1,
+        "active": 1,
+        "direction": 0,
+        "stones": [],
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "progress": 16,
+        "moves": 35,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m81",
+      "chapter": 7,
+      "actions": "cdddwedsdddssewwwesaaassae",
+      "state": {
+        "chapter": 7,
+        "quest": "m81",
+        "player": 111,
+        "pet": 110,
+        "selected": 45,
+        "active": 1,
+        "direction": 2,
+        "stones": [],
+        "values": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "progress": 0,
+        "moves": 25,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m82",
+      "chapter": 7,
+      "actions": "cddddddwwessaassaaewwwweddssdddddssewwwwessssaaae",
+      "state": {
+        "chapter": 7,
+        "quest": "m82",
+        "player": 114,
+        "pet": 113,
+        "selected": 45,
+        "active": 1,
+        "direction": 2,
+        "stones": [],
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "progress": 0,
+        "moves": 48,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m83",
+      "chapter": 7,
+      "actions": "cddddwwessddddssewwwwessssaaewwaaaawweddssssewwddwwessaassaae",
+      "state": {
+        "chapter": 7,
+        "quest": "m83",
+        "player": 110,
+        "pet": 109,
+        "selected": 45,
+        "active": 1,
+        "direction": 2,
+        "stones": [],
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "progress": 0,
+        "moves": 60,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m91",
+      "chapter": 8,
+      "actions": "cdddsddddweddsse",
+      "state": {
+        "chapter": 8,
+        "quest": "m91",
+        "player": 101,
+        "pet": 116,
+        "selected": 42,
+        "active": 1,
+        "direction": 1,
+        "stones": [
+          81
+        ],
+        "values": [
+          1,
+          1,
+          1
+        ],
+        "progress": 0,
+        "moves": 15,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m92",
+      "chapter": 8,
+      "actions": "cdssddsdwwwdddwweddde",
+      "state": {
+        "chapter": 8,
+        "quest": "m92",
+        "player": 56,
+        "pet": 57,
+        "selected": 42,
+        "active": 1,
+        "direction": 0,
+        "stones": [
+          66
+        ],
+        "values": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "progress": 0,
+        "moves": 20,
+        "found": 0
+      }
+    },
+    {
+      "quest": "m93",
+      "chapter": 8,
+      "actions": "cdwwddwdssassdsaasawddwwwddddwesssedddde",
+      "state": {
+        "chapter": 8,
+        "quest": "m93",
+        "player": 102,
+        "pet": 103,
+        "selected": 42,
+        "active": 1,
+        "direction": 0,
+        "stones": [
+          81,
+          93
+        ],
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "progress": 0,
+        "moves": 39,
+        "found": 0
+      }
+    }
+  ]
+}

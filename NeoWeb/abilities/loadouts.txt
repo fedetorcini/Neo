@@ -1,0 +1,150 @@
+1 grow C hsd|Dos hojitas|Savia tierna
+2 grow R sht|Espinas de zarza|Corona de ramas
+3 grow G dsh|Abrazo del roble|Corteza vieja
+4 push A wgb|Cascote directo|Puños de piedra
+5 push G gwb|Empuje de cantera|Granito vivo
+6 push G gsb|Avalancha verde|Musgo de altura
+7 grow R sgd|Muda de brote|Piel de tallo
+8 echo G wgs|Telar vibrante|Hilo de seda
+9 link T swb|Lluvia de polen|Alas de otoño
+10 tide R stb|Cola de tirabuzón|Piel de charco
+11 tide R tsg|Escudo de nenúfar|Patas de resorte
+12 echo A gtb|Coro de la laguna|Pecho de tambor
+13 light A fgb|Brasa triple|Sangre caliente
+14 light A tfw|Mirada del mediodía|Escamas solares
+15 push G gfb|Torrente de basalto|Corona volcánica
+16 ice T swb|Estrella de nieve|Cristal eterno
+17 ice R tsw|Vaho de invierno|Pelaje de escarcha
+18 ice C hsg|Manto boreal|Cola de aurora
+19 link R twd|Botín brillante|Ojo de coleccionista
+20 echo T wst|Voz de campana|Oído de cuervo
+21 link T wtb|Vendaval de plumas|Capa nocturna
+22 tide A sgb|Salto de cascada|Cuernos nacientes
+23 tide A gsd|Mordida de jade|Aletas de poza
+24 light A tsb|Ciclón de escamas|Vuelo en espiral
+25 memory T wsd|Bocado de sueño|Niebla tibia
+26 memory C hwt|Viaje en sueños|Gorro de estrellas
+27 memory C gwh|Luna de descanso|Sueño liviano
+28 circuit G gsw|Vuelta de rosca|Temple de hierro
+29 circuit G gtb|Ruedas gemelas|Motor de cobre
+30 circuit G sgt|Despertar del molino|Ojo mecánico
+31 tide C hsb|Eco del remo|Memoria de lluvia
+32 tide C shg|Cúpula de remanso|Branquias nuevas
+33 light R ftb|Fogata de piñones|Ascua escondida
+34 light A sfw|Rugido de brasas|Melena encendida
+35 push G sgh|Bálsamo de raíces|Sombrero de musgo
+36 push A gsb|Temblor de cantera|Casco mineral
+37 echo C htw|Silbido de tormenta|Plumón de lluvia
+38 light T twb|Picada desde el risco|Mirada de cumbre
+39 circuit R tsb|Orejas de tormenta|Cosquilleo
+40 circuit R stb|Relámpago en zigzag|Salto de centella
+41 link R twd|Sorbito de néctar|Zumbido alerta
+42 link C gth|Banquete de jalea|Instinto de reina
+43 grow T swg|Escondite de juncos|Plumaje verde
+44 grow C hsg|Nido de cañas|Cuello de junco
+45 memory T swd|Recuerdo sumergido|Aletas sensibles
+46 tide A gsb|Crecida del río|Bigotes de corriente
+47 light C hwt|Sendero de faroles|Pulso de luz
+48 light T wsd|Trampa de reflejos|Farol de cola
+49 grow T sgb|Lluvia de púas|Reserva de agua
+50 grow C dsh|Rocío del desierto|Esperanza de flor
+51 tide G gsw|Cierre de nácar|Reflejo de concha
+52 light G wgh|Brillo de perla|Capas de nácar
+53 push A gtb|Nuez partida|Piedra de bolsillo
+54 tide G tgh|Descanso en balsa|Cola de remo
+55 grow R tgh|Despensa secreta|Cola rizada
+56 link R stw|Sombra planeadora|Membrana de vuelo
+57 light T wsf|Polvo de fogata|Antenas de pluma
+58 light T swd|Mirada prestada|Manchas de luna
+59 push R stg|Pinza de costado|Andar lateral
+60 push G gsb|Chasquido de piedra|Tenaza de roca
+61 push A tsb|Túnel ramificado|Olfato de cueva
+62 push G wgt|Turno de guardia|Franja de valor
+63 push G gsw|Ovillo espinoso|Sueño redondo
+64 circuit G sgb|Tronar de púas|Erizado de acero
+65 light R tsw|Parpadeo en ronda|Cola de luciérnaga
+66 light C gth|Senda iluminada|Luz de enjambre
+67 light G sgd|Rastro de plata|Espiral brillante
+68 push G wgb|Caída de la torre|Concha de muralla
+69 grow R swd|Colmillo oculto|Piel de pasto
+70 memory T dsw|Ojo de pesadilla|Capucha de sombra
+71 tide R tsb|Salto de los rápidos|Escama inquieta
+72 tide A gtb|Cascada dorada|Aletas de oro
+73 tide T swb|Picotazo del delta|Pulso quieto
+74 light C twh|Alba sobre el río|Plumas de seda
+75 grow R stw|Hojas al viento|Brisa de valle
+76 push T tsb|Embudo de follaje|Centro en calma
+77 echo C hwt|Compás de pradera|Patas cantoras
+78 echo C twh|Acorde de verano|Cuerdas de ala
+79 link R stg|Manto de manchas|Paso de cervatillo
+80 grow C gth|Pétalos de primavera|Astas en flor
+81 tide G sgd|Barro envolvente|Charco vivo
+82 tide T dsw|Vapores de pantano|Piel de turba
+83 circuit G sgb|Lluvia de limaduras|Curva de herradura
+84 circuit T wst|Cambio de polos|Atracción mutua
+85 light T wsg|Velo de cuarzo|Frente de cristal
+86 light C gwh|Arco de ópalo|Corazón de geoda
+87 memory R twd|Arañazo fugaz|Ojos amarillos
+88 memory A swd|Acecho de medianoche|Pelaje de sombra
+89 light R fwt|Chispa de campamento|Leña seca
+90 memory T wfd|Recuerdo de cera|Llama azul
+91 link R tsw|Pirueta de liana|Cola de gancho
+92 grow A gtb|Sacudón de la copa|Abrigo de hiedra
+93 echo C hwt|Canto flotante|Piel de espuma
+94 light C tgh|Lluvia de colores|Pompas gemelas
+95 push A tsb|Bajada de grava|Impulso de ladera
+96 push G gsb|Alud de caliza|Grieta profunda
+97 memory T wsg|Aviso del futuro|Ojos de pinar
+98 memory C gwh|Consejo del roble|Cejas de sabio
+99 echo R twd|Aullido de luna|Orejas en punta
+100 link A wtb|Carga de la manada|Melena de plata
+101 grow T dsw|Esporas del humus|Sombrero moteado
+102 ice C hsg|Abrigo de nube|Vellón de vapor
+103 push G gtb|Empuje de horquilla|Caparazón de hierro
+104 light T wfd|Fogón de ánimas|Alma en vela
+105 echo C wgh|Campanada serena|Son de brisa
+106 grow A tsd|Corte de helecho|Brazos de hoja
+107 grow G gsh|Agua de nenúfar|Laguna a cuestas
+108 circuit R tsb|Ráfaga de voltaje|Giro de aspas
+109 memory G wgt|Tercera sonrisa|Tres miradas
+110 memory T swd|Firma de tinta|Pulso de escriba
+111 memory T wsb|Bandada de paja|Quietud de campo
+112 link G ghd|Interés de alcancía|Lomo de cobre
+113 circuit A stb|Relámpago del lecho|Piel cargada
+114 ice G sgb|Rodada de nieve|Nariz de piedra
+115 push A swd|Aguijón de arena|Cola arqueada
+116 light C tfh|Deseo fugaz|Cola de cometa
+117 link C htg|Refugio de papel|Plumas plegadas
+118 push G gsb|Rebote metálico|Bandas de acero
+119 tide T swd|Abrazo de medusa|Velo de lago
+120 grow R tsd|Espiral de patas|Ritmo de rama
+121 memory C wgh|Siesta compartida|Burbuja de sueño
+122 push G gwb|Vuelo de piedra|Alas plegadas
+123 grow R sth|Beso de pelusa|Semilla viajera
+124 push G sgt|Apertura del dique|Dientes de sauce
+125 link R tsb|Remolino de cuatro alas|Vuelo en cruz
+126 echo T wst|Canto en punto|Reloj interno
+127 light A wfb|Estallido del cráter|Enojo humeante
+128 tide G swg|Techo de estalactitas|Punta de cal
+129 memory T wsd|Susurro del alba|Ojos de niebla
+130 grow G gdh|Reposo de siglos|Paciencia de liquen
+131 ice A tsb|Sacudón polar|Pelaje de cueva
+132 link T swg|Manto cambiante|Tono del entorno
+133 link R twd|Manotazo al bolso|Antifaz de ladrón
+134 push A gsb|Rodada de humus|Patas de empuje
+135 light C htg|Velo del amanecer|Alas de rocío
+136 push G wgb|Retumbo de ruinas|Musgo ancestral
+137 grow C twh|Caricia de algodón|Mota de trébol
+138 echo A wtb|Grito de madrugada|Cresta roja
+139 push R tsd|Bocado de duna|Nado de arena
+140 memory G wgd|Eco del espejo|Marco de acero
+141 ice R tsb|Tobogán de hielo|Panza de nieve
+142 link C gth|Baile del abanico|Cola de fiesta
+143 tide A swd|Dentellada abisal|Mandíbula saliente
+144 tide G gsb|Estallido de espinas|Piel inflable
+145 tide C wth|Aguacero de voces|Lomo de nube
+146 light C fth|Alas de ceniza|Primer vuelo
+147 circuit A tsb|Trueno sin silencio|Nubes cargadas
+148 memory G sgh|Memoria de las ramas|Melena de sauce
+149 grow C hgt|Promesa del jardín|Huellas en flor
+150 memory T swb|Sueño del mundo|Párpado del río
